@@ -1,0 +1,12 @@
+# Metadados dos temas. O id é o nome do CSV em words/<id>.csv.
+# Os CSVs entram na F8, com dicas revisadas por humano.
+themes:
+  - id: brasil-capitais
+    name: Brasil – capitais e estados
+    description: Capitais, estados e siglas do Brasil.
+  - id: culinaria-brasileira
+    name: Culinária brasileira
+    description: Pratos, ingredientes e utensílios da cozinha brasileira.
+  - id: fauna-flora
+    name: Fauna e flora
+    description: Animais e plantas do Brasil.

@@ -1,0 +1,15 @@
+name: cruzatema_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - apps/cruzatema
+  - packages/crossword_domain
+  - packages/monetization
+  - packages/consent
+  - packages/ui_kit
+
+dev_dependencies:
+  very_good_analysis: ^11.0.0

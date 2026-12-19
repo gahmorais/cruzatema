@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  dart:
+    name: Dart / Flutter
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.0
+
+      - name: Dependências (workspace)
+        run: flutter pub get
+
+      - name: Formatação
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Análise estática
+        run: flutter analyze
+
+      - name: Testes
+        run: |
+          set -e
+          for dir in apps/* packages/*; do
+            [ -d "$dir/test" ] || continue
+            echo "::group::$dir"
+            if grep -q "sdk: flutter" "$dir/pubspec.yaml"; then
+              (cd "$dir" && flutter test --coverage)
+            else
+              (cd "$dir" && dart test)
+            fi
+            echo "::endgroup::"
+          done
+
+  go:
+    name: Gerador (Go)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/crossword-gen
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: tools/crossword-gen/go.mod
+          cache-dependency-path: tools/crossword-gen/go.mod
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Lint
+        uses: golangci/golangci-lint-action@v8
+        with:
+          version: v2.16.0
+          working-directory: tools/crossword-gen
+
+      - name: Testes
+        run: go test -race ./...

@@ -1,0 +1,11 @@
+{
+  "@@locale": "pt",
+  "appTitle": "CruzaTema",
+  "@appTitle": {
+    "description": "Nome do app exibido no título e na tela inicial."
+  },
+  "homeTagline": "Palavras cruzadas temáticas",
+  "@homeTagline": {
+    "description": "Subtítulo da tela inicial provisória."
+  }
+}
