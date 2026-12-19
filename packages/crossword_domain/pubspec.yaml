@@ -1,0 +1,11 @@
+name: crossword_domain
+description: Pure Dart domain for CruzaTema (entities, value objects, use cases, ports).
+publish_to: none
+version: 0.1.0
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  test: ^1.26.0

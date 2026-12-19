@@ -1,0 +1,25 @@
+# OS / editores
+.DS_Store
+*.swp
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Dart / Flutter
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/build/
+**/coverage/
+**/doc/api/
+.widget_preview/
+
+# Go
+tools/crossword-gen/bin/
+*.test
+*.out
+
+# Gerado pelo flutter gen-l10n (pub get / build)
+apps/cruzatema/lib/l10n/gen/
