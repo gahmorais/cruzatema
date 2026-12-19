@@ -35,10 +35,13 @@ jobs:
             if grep -q "sdk: flutter" "$dir/pubspec.yaml"; then
               (cd "$dir" && flutter test --coverage)
             else
-              (cd "$dir" && dart test)
+              (cd "$dir" && dart run coverage:test_with_coverage)
             fi
             echo "::endgroup::"
           done
+
+      - name: Cobertura do domínio (mínimo 95%)
+        run: tool/check_coverage.sh packages/crossword_domain/coverage/lcov.info 95
 
   go:
     name: Gerador (Go)
