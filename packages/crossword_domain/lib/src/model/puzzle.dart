@@ -176,7 +176,9 @@ final class Puzzle {
   /// clues; answers of at least [minAnswerLength] letters, inside the grid
   /// and only over letter squares; no repeated answer; crossings agree on
   /// the letter; no two entries of the same direction share a square; every
-  /// letter square belongs to an entry; in *diretas*, every entry is
+  /// letter square belongs to an entry; every run of two or more letter
+  /// squares in a row or column is exactly one entry, and every entry is a
+  /// whole run; in *diretas*, every entry is
   /// pointed to by exactly one clue whose arrow matches its start and
   /// direction; in *americanas*, no clue squares.
   static List<String> validate({
@@ -229,6 +231,8 @@ final class Puzzle {
       }
     }
 
+    problems.addAll(_runProblems(grid, entries));
+
     final cluedEntries = <String, int>{};
     final byId = {for (final e in entries) e.id: e};
     for (final position in grid.positions) {
@@ -266,6 +270,41 @@ final class Puzzle {
         if (count != 1) {
           problems.add('entry ${entry.id} has $count clue cells, expected 1');
         }
+      }
+    }
+    return problems;
+  }
+
+  /// Checks that runs of letter squares and entries match one to one, so
+  /// that no unclued "word" appears and numbering is unambiguous.
+  static List<String> _runProblems(Grid grid, List<Entry> entries) {
+    final problems = <String>[];
+    final byStart = {for (final e in entries) (e.direction, e.start): e};
+    bool isLetter(Position p) =>
+        grid.contains(p) && grid.cellAt(p) is LetterCell;
+    for (final direction in Direction.values) {
+      for (final position in grid.positions) {
+        if (!isLetter(position)) continue;
+        if (isLetter(position.step(direction, -1))) continue;
+        var length = 1;
+        while (isLetter(position.step(direction, length))) {
+          length++;
+        }
+        if (length < minAnswerLength) continue;
+        final entry = byStart[(direction, position)];
+        if (entry == null || entry.length != length) {
+          problems.add(
+            'run of $length letters at $position ${direction.name} '
+            'is not an entry',
+          );
+        }
+      }
+    }
+    for (final entry in entries) {
+      final before = entry.start.step(entry.direction, -1);
+      final after = entry.start.step(entry.direction, entry.length);
+      if (isLetter(before) || isLetter(after)) {
+        problems.add('entry ${entry.id} is not a whole run of letters');
       }
     }
     return problems;

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "frutas",
+      "name": "Frutas",
+      "description": "Tema de teste do gerador.",
+      "puzzles": [
+        {
+          "id": "frutas-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "frutas/frutas-001.json"
+        },
+        {
+          "id": "frutas-002",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "frutas/frutas-002.json"
+        },
+        {
+          "id": "frutas-003",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "frutas/frutas-003.json"
+        },
+        {
+          "id": "frutas-004",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "frutas/frutas-004.json"
+        },
+        {
+          "id": "frutas-005",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "frutas/frutas-005.json"
+        },
+        {
+          "id": "frutas-006",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "frutas/frutas-006.json"
+        }
+      ]
+    }
+  ],
+  "dailyPool": [
+    "frutas-006",
+    "frutas-002",
+    "frutas-004",
+    "frutas-005"
+  ]
+}

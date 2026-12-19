@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "id": "frutas-005",
+  "theme": "frutas",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 12,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "COCO",
+      "clue": "Fruta da água de beber"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "TAMARINDO",
+      "clue": "Fruta de vagem marrom"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "UMBU",
+      "clue": "Fruta do sertão"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SERIGUELA",
+      "clue": "Fruta pequena do Nordeste"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "CAJA",
+      "clue": "Fruta amarela azedinha"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 7,
+      "col": 10,
+      "answer": "UVA",
+      "clue": "Fruta do vinho"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NECTARINA",
+      "clue": "Pêssego de casca lisa"
+    },
+    {
+      "id": "a16",
+      "direction": "across",
+      "row": 11,
+      "col": 0,
+      "answer": "BURITI",
+      "clue": "Fruta de palmeira"
+    },
+    {
+      "id": "a17",
+      "direction": "across",
+      "row": 11,
+      "col": 8,
+      "answer": "CAQUI",
+      "clue": "Fruta alaranjada de outono"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "CUPUACU",
+      "clue": "Fruta amazônica do chocolate branco"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "CAJU",
+      "clue": "Fruta da castanha"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "JABUTICABA",
+      "clue": "Fruta que nasce no tronco"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "MARACUJA",
+      "clue": "Fruta do suco calmante"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "MIRTILO",
+      "clue": "Fruta azul pequena"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "answer": "ROMA",
+      "clue": "Fruta de muitas sementes"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 5,
+      "col": 12,
+      "answer": "ABACAXI",
+      "clue": "Fruta com coroa"
+    },
+    {
+      "id": "d13",
+      "direction": "down",
+      "row": 8,
+      "col": 3,
+      "answer": "ACAI",
+      "clue": "Fruta roxa da tigela"
+    },
+    {
+      "id": "d14",
+      "direction": "down",
+      "row": 8,
+      "col": 9,
+      "answer": "JACA",
+      "clue": "Fruta enorme de gomos"
+    }
+  ]
+}

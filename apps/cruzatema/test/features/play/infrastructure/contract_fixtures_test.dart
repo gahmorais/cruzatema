@@ -60,6 +60,8 @@ final _invalidPuzzles = <String, Matcher>{
   'clue-to-unknown-entry': _semantic('points to zz'),
   'arrow-mismatch': _semantic('does not match'),
   'diretas-entry-without-clue': _semantic('has 0 clue cells'),
+  'run-without-entry': _semantic('is not an entry'),
+  'entry-not-whole-run': _semantic('is not a whole run'),
 };
 
 final _invalidIndexes = <String, Matcher>{

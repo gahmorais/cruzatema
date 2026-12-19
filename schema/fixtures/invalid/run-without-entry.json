@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-americanas-001",
+  "theme": "teste",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 2,
+  "height": 2,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "OI",
+      "clue": "Saudação"
+    },
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "SE",
+      "clue": "Conjunção condicional"
+    }
+  ]
+}

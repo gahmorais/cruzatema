@@ -25,7 +25,7 @@ testam contra os mesmos arquivos desta pasta.
 
 ### Regras que o JSON Schema não expressa
 
-Gerador e app aplicam as duas:
+Gerador e app aplicam todas:
 
 1. `cells` tem exatamente `width * height` itens.
 2. Toda entrada fica dentro da grade e só sobre casas `L`.
@@ -35,6 +35,9 @@ Gerador e app aplicam as duas:
 6. Ids de entrada únicos; nenhuma resposta repetida no puzzle.
 7. Nas diretas, cada entrada é apontada por exatamente uma dica, com a seta
    coerente com o início e a direção da entrada. Nas americanas não há casas `C`.
+8. Toda sequência de 2 ou mais casas `L` seguidas numa linha ou coluna é
+   exatamente uma entrada daquela direção, e toda entrada ocupa uma sequência
+   inteira. Assim não aparece "palavra" sem dica e a numeração não é ambígua.
 
 No índice: ids de tema e de puzzle únicos; todo id do `dailyPool` está listado.
 
@@ -46,7 +49,8 @@ No índice: ids de tema e de puzzle únicos; todo id do `dailyPool` está listad
   (`cells-count-mismatch`, `entry-outside-grid`, `entry-over-block`,
   `crossing-mismatch`, `uncovered-letter-cell`, `duplicate-entry-id`,
   `duplicate-answer`, `clue-cell-in-americanas`, `clue-to-unknown-entry`,
-  `arrow-mismatch`, `diretas-entry-without-clue`) passam no schema e falham nas
+  `arrow-mismatch`, `diretas-entry-without-clue`, `run-without-entry`,
+  `entry-not-whole-run`) passam no schema e falham nas
   regras acima.
 - `fixtures/index/`: o mesmo para o manifesto.
 

@@ -1,0 +1,8 @@
+# Dataset de teste do gerador. Não é conteúdo do app.
+themes:
+  - id: frutas
+    name: Frutas
+    description: Tema de teste do gerador.
+  - id: sem-palavras
+    name: Sem palavras
+    description: Tema sem CSV, que deve ser ignorado.
