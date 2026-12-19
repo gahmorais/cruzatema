@@ -32,10 +32,10 @@ dataset/
 Regra de dependência: `apps/cruzatema` → `packages/*`; `crossword_domain` não depende de Flutter nem de nenhum outro pacote do repo.
 
 ### `crossword_domain` (Dart puro)
-- **Entidades**: `Puzzle`, `Grid`, `Cell` (letra, bloqueada ou célula de dica no formato diretas), `Entry` (direção, dica, resposta, posição inicial), `Theme`, `PuzzleProgress`.
+- **Entidades**: `Puzzle`, `Grid`, `Cell` (letra, bloqueada ou célula de dica no formato diretas), `Entry` (direção, dica, resposta, posição inicial), `PuzzleTheme` (não `Theme`, para não colidir com o `Theme` do Flutter), `PuzzleProgress`.
 - **Value objects**: `Position`, `Direction`, `NormalizedAnswer` (maiúsculas, sem acentos: Ç→C, Ã→A).
 - **Casos de uso**: `FillCell`, `ClearCell`, `CheckEntry`, `RevealLetter`, `RevealEntry`, `ComputeProgress`, `GetDailyPuzzle`.
-- **Portas**: `PuzzleRepository`, `ProgressRepository`, `HintPolicy`, `Clock`, `Random` (semente injetável).
+- **Portas**: `PuzzleRepository`, `ProgressRepository`, `HintPolicy`, `Clock`, `RandomSource` (semente injetável; não `Random`, para não colidir com `dart:math`).
 - Imutável (`freezed` ou classes `final` com `copyWith`), sem I/O e 100% coberto por testes unitários.
 
 ### App (`apps/cruzatema`)
