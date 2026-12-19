@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-diretas-001",
+  "theme": "teste",
+  "format": "diretas",
+  "difficulty": 2,
+  "width": 3,
+  "height": 3,
+  "cells": [
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a1",
+          "arrow": "up"
+        },
+        {
+          "entry": "d1",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "OI",
+      "clue": "Saudação informal"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "PE",
+      "clue": "Membro que toca o chão"
+    }
+  ]
+}

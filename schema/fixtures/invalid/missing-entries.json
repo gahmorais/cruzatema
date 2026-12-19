@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-americanas-001",
+  "theme": "teste",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 3,
+  "height": 3,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ]
+}

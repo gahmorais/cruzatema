@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-diretas-002",
+  "theme": "teste",
+  "format": "diretas",
+  "difficulty": 3,
+  "width": 3,
+  "height": 2,
+  "cells": [
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a1",
+          "arrow": "downThenRight"
+        },
+        {
+          "entry": "d1",
+          "arrow": "rightThenDown"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "SOL",
+      "clue": "Estrela do sistema solar"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "NO",
+      "clue": "Laço apertado"
+    }
+  ]
+}

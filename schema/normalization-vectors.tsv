@@ -1,0 +1,42 @@
+# Answer normalization vectors shared by tools/crossword-gen (Go) and
+# crossword_domain (Dart). Columns: input<TAB>expected. An empty expected
+# value means the input is invalid.
+#
+# Rule: trim; drop spaces, hyphens and apostrophes (' and ’); map a-z to A-Z;
+# fold the accented letters listed below (both cases); any other character
+# makes the whole input invalid. Input must be NFC (combining marks are
+# invalid). An empty result is invalid.
+Recife	RECIFE
+São Paulo	SAOPAULO
+açaí	ACAI
+Pão-de-queijo	PAODEQUEIJO
+pau-d'arco	PAUDARCO
+olho d’água	OLHODAGUA
+ Maçã 	MACA
+jabuticaba	JABUTICABA
+JABUTICABA	JABUTICABA
+áàâãä	AAAAA
+ÁÀÂÃÄ	AAAAA
+éèêë	EEEE
+ÉÈÊË	EEEE
+íìîï	IIII
+ÍÌÎÏ	IIII
+óòôõö	OOOOO
+ÓÒÔÕÖ	OOOOO
+úùûü	UUUU
+ÚÙÛÜ	UUUU
+çÇñÑ	CCNN
+	
+   	
+-	
+' -’	
+R2D2	
+café!	
+ß	
+straße	
+ÿ	
+æ	
+ø	
+αβ	
+ação	ACAO
+á	
