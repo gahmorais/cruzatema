@@ -241,6 +241,26 @@ void main() {
         ),
         'does not match',
       ),
+      'run without entry': (
+        problemsOf(
+          grid: Grid(width: 2, height: 2, cells: const [l, l, l, l]),
+          entries: [
+            entry('a1', Direction.across, 0, 0, 'OI'),
+            entry('a2', Direction.across, 1, 0, 'SE'),
+          ],
+        ),
+        'run of 2 letters at Position(0, 0) down is not an entry',
+      ),
+      'entry not a whole run': (
+        problemsOf(
+          grid: Grid(width: 3, height: 2, cells: const [l, l, l, b, b, l]),
+          entries: [
+            entry('a1', Direction.across, 0, 0, 'MA'),
+            entry('d1', Direction.down, 0, 2, 'RU'),
+          ],
+        ),
+        'entry a1 is not a whole run',
+      ),
       'diretas entry without clue': (
         problemsOf(
           format: PuzzleFormat.diretas,
