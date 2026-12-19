@@ -9,6 +9,11 @@ linters:
     - revive
     - unconvert
     - unparam
+  settings:
+    misspell:
+      # Portuguese domain terms ("americanas" is a puzzle format).
+      ignore-rules:
+        - americanas
 
 formatters:
   enable:
