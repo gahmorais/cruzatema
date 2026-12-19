@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 1,
+  "id": "frutas-017",
+  "theme": "frutas",
+  "format": "diretas",
+  "difficulty": 3,
+  "width": 11,
+  "height": 17,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d1",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d4",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a3",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a5",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a6",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d8",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a7",
+          "arrow": "right"
+        },
+        {
+          "entry": "d9",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a10",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a11",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d12",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d13",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a12",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a14",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d15",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a16",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a17",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a18",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "PESSEGO",
+      "clue": "Fruta de casca aveludada"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 3,
+      "col": 8,
+      "answer": "UVA",
+      "clue": "Fruta do vinho"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BURITI",
+      "clue": "Fruta de palmeira"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "PERA",
+      "clue": "Fruta em forma de gota"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "CAJU",
+      "clue": "Fruta da castanha"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "PITANGA",
+      "clue": "Fruta vermelha de gomos"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 11,
+      "col": 4,
+      "answer": "LICHIA",
+      "clue": "Fruta de casca rugosa"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 12,
+      "col": 1,
+      "answer": "ACAI",
+      "clue": "Fruta roxa da tigela"
+    },
+    {
+      "id": "a16",
+      "direction": "across",
+      "row": 14,
+      "col": 4,
+      "answer": "ACEROLA",
+      "clue": "Fruta rica em vitamina C"
+    },
+    {
+      "id": "a17",
+      "direction": "across",
+      "row": 15,
+      "col": 1,
+      "answer": "FIGO",
+      "clue": "Fruta da figueira"
+    },
+    {
+      "id": "a18",
+      "direction": "across",
+      "row": 16,
+      "col": 6,
+      "answer": "AMORA",
+      "clue": "Fruta escura de arbusto"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PEQUI",
+      "clue": "Fruta do cerrado com espinhos"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "NECTARINA",
+      "clue": "Pêssego de casca lisa"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "MARACUJA",
+      "clue": "Fruta do suco calmante"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "TAMARINDO",
+      "clue": "Fruta de vagem marrom"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "CUPUACU",
+      "clue": "Fruta amazônica do chocolate branco"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 11,
+      "col": 4,
+      "answer": "LIMAO",
+      "clue": "Fruta azeda da caipirinha"
+    },
+    {
+      "id": "d13",
+      "direction": "down",
+      "row": 11,
+      "col": 6,
+      "answer": "CEREJA",
+      "clue": "Fruta do topo do bolo"
+    },
+    {
+      "id": "d15",
+      "direction": "down",
+      "row": 13,
+      "col": 10,
+      "answer": "CAJA",
+      "clue": "Fruta amarela azedinha"
+    }
+  ]
+}

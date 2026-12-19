@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "frutas",
+      "name": "Frutas (provisório)",
+      "description": "Conteúdo provisório para desenvolver a tela de jogo. Substituído na F8.",
+      "puzzles": [
+        {
+          "id": "frutas-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "frutas/frutas-001.json"
+        },
+        {
+          "id": "frutas-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "frutas/frutas-002.json"
+        },
+        {
+          "id": "frutas-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "frutas/frutas-003.json"
+        },
+        {
+          "id": "frutas-004",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "frutas/frutas-004.json"
+        },
+        {
+          "id": "frutas-005",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "frutas/frutas-005.json"
+        },
+        {
+          "id": "frutas-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "frutas/frutas-006.json"
+        },
+        {
+          "id": "frutas-007",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "frutas/frutas-007.json"
+        },
+        {
+          "id": "frutas-008",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "frutas/frutas-008.json"
+        },
+        {
+          "id": "frutas-009",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "frutas/frutas-009.json"
+        },
+        {
+          "id": "frutas-010",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "frutas/frutas-010.json"
+        },
+        {
+          "id": "frutas-011",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "frutas/frutas-011.json"
+        },
+        {
+          "id": "frutas-012",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "frutas/frutas-012.json"
+        },
+        {
+          "id": "frutas-013",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "frutas/frutas-013.json"
+        },
+        {
+          "id": "frutas-014",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "frutas/frutas-014.json"
+        },
+        {
+          "id": "frutas-015",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "frutas/frutas-015.json"
+        },
+        {
+          "id": "frutas-016",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "frutas/frutas-016.json"
+        },
+        {
+          "id": "frutas-017",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "frutas/frutas-017.json"
+        },
+        {
+          "id": "frutas-018",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "frutas/frutas-018.json"
+        }
+      ]
+    }
+  ],
+  "dailyPool": [
+    "frutas-013",
+    "frutas-016",
+    "frutas-011",
+    "frutas-018",
+    "frutas-008",
+    "frutas-014",
+    "frutas-010",
+    "frutas-006",
+    "frutas-017",
+    "frutas-015"
+  ]
+}

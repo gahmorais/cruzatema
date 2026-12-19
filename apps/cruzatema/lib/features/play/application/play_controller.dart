@@ -1,0 +1,183 @@
+import 'dart:async';
+
+import 'package:crossword_domain/crossword_domain.dart';
+import 'package:cruzatema/app/domain_events.dart';
+import 'package:cruzatema/app/ports.dart';
+import 'package:cruzatema/features/play/application/play_state.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+part 'play_controller.g.dart';
+
+/// Drives one puzzle: turns taps and key presses into domain use cases,
+/// saves progress and publishes domain events.
+@riverpod
+class PlayController extends _$PlayController {
+  late Duration _elapsedBefore;
+  late DateTime _sessionStart;
+
+  Clock get _clock => ref.read(clockProvider);
+
+  @override
+  Future<PlayState> build(String puzzleId) async {
+    final puzzle = await ref.watch(puzzleRepositoryProvider).byId(puzzleId);
+    final saved = await ref.watch(progressRepositoryProvider).load(puzzleId);
+    final progress = saved ?? PuzzleProgress(puzzleId: puzzleId);
+    _elapsedBefore = progress.elapsed;
+    _sessionStart = _clock.now();
+    if (!progress.isCompleted) {
+      ref.read(domainEventBusProvider).publish(PuzzleStarted(puzzleId));
+    }
+    return PlayState.initial(puzzle, progress);
+  }
+
+  PlayState? get _current {
+    final s = state.value;
+    return s == null || s.isCompleted ? null : s;
+  }
+
+  /// Progress with the play time counted up to now.
+  PuzzleProgress _timed(PlayState s) => s.progress.copyWith(
+    elapsed: _elapsedBefore + _clock.now().difference(_sessionStart),
+  );
+
+  void _apply(PlayState s, ProgressUpdate update, {Position? select}) {
+    state = AsyncData(
+      s.copyWith(progress: update.progress, selected: select ?? s.selected),
+    );
+    unawaited(ref.read(progressRepositoryProvider).save(update.progress));
+    final bus = ref.read(domainEventBusProvider);
+    update.events.forEach(bus.publish);
+  }
+
+  /// Selects a square. Tapping the selected letter square switches
+  /// direction; tapping a clue square selects its entry (the other one, if
+  /// it holds two and one is active).
+  void tapCell(Position position) {
+    final s = _current;
+    if (s == null) return;
+    switch (s.puzzle.grid.cellAt(position)) {
+      case BlockCell():
+        return;
+      case ClueCell(:final clues):
+        final active = clues.indexWhere((c) => c.entryId == s.activeEntry.id);
+        final ref = clues[active >= 0 ? (active + 1) % clues.length : 0];
+        selectEntry(s.puzzle.entryById(ref.entryId));
+      case LetterCell():
+        state = AsyncData(
+          s.copyWith(
+            selected: position,
+            direction: directionAfterTap(
+              s.puzzle,
+              position,
+              current: s.selected,
+              direction: s.direction,
+            ),
+          ),
+        );
+    }
+  }
+
+  /// Makes [entry] active, at its first empty square.
+  void selectEntry(Entry entry) {
+    final s = _current;
+    if (s == null) return;
+    state = AsyncData(
+      s.copyWith(
+        selected: firstEmptyPosition(entry, s.progress),
+        direction: entry.direction,
+      ),
+    );
+  }
+
+  /// Moves to the next (or previous) entry with empty squares.
+  void moveToEntry({bool backwards = false}) {
+    final s = _current;
+    if (s == null) return;
+    selectEntry(
+      nextEntry(s.puzzle, s.activeEntry, s.progress, backwards: backwards),
+    );
+  }
+
+  /// Switches direction if an entry runs the other way at the selection.
+  void toggleDirection() {
+    final s = _current;
+    if (s == null) return;
+    if (s.puzzle.entryAt(s.selected, s.direction.other) != null) {
+      state = AsyncData(s.copyWith(direction: s.direction.other));
+    }
+  }
+
+  /// Writes [letter] in the selected square and advances.
+  void typeLetter(String letter) {
+    final s = _current;
+    if (s == null) return;
+    final update = FillCell(_clock)(s.puzzle, _timed(s), s.selected, letter);
+    _apply(s, update, select: _advance(s, update.progress));
+  }
+
+  /// Square after typing: the next empty one in the entry, else the first
+  /// empty one before it, else the next unfinished entry.
+  Position _advance(PlayState s, PuzzleProgress progress) {
+    final entry = s.activeEntry;
+    final next = nextEmptyPosition(entry, s.selected, progress);
+    if (next != null) return next;
+    if (!entry.positions.every(progress.filled.containsKey)) {
+      return firstEmptyPosition(entry, progress);
+    }
+    final following = nextEntry(s.puzzle, entry, progress);
+    if (following.direction != s.direction) {
+      // The direction changes with the entry; set it before selecting.
+      state = AsyncData(s.copyWith(direction: following.direction));
+    }
+    return firstEmptyPosition(following, progress);
+  }
+
+  /// Erases the selected square, or the previous one if it is empty.
+  void backspace() {
+    final s = _current;
+    if (s == null) return;
+    const clear = ClearCell();
+    if (s.progress.filled.containsKey(s.selected) &&
+        !s.progress.revealed.contains(s.selected)) {
+      _apply(s, clear(s.puzzle, _timed(s), s.selected));
+      return;
+    }
+    final previous = previousPosition(s.activeEntry, s.selected);
+    if (previous == null) return;
+    _apply(s, clear(s.puzzle, _timed(s), previous), select: previous);
+  }
+
+  /// Marks the wrong letters of the active entry.
+  void checkEntry() {
+    final s = _current;
+    if (s == null) return;
+    _apply(s, const CheckEntry()(s.puzzle, _timed(s), s.activeEntry.id));
+  }
+
+  /// Asks the hint policy for a hint and, if granted, reveals the selected
+  /// letter. Returns whether the hint was granted.
+  Future<bool> revealLetter() => _hint(HintKind.letter);
+
+  /// Like [revealLetter], for the whole active entry.
+  Future<bool> revealEntry() => _hint(HintKind.entry);
+
+  Future<bool> _hint(HintKind kind) async {
+    final before = _current;
+    if (before == null) return false;
+    final request = HintRequested(before.puzzle.id, kind);
+    ref.read(domainEventBusProvider).publish(request);
+    final decision = await ref.read(hintPolicyProvider).requestHint(request);
+    final s = _current;
+    if (decision is! HintGranted || s == null || !ref.mounted) return false;
+    final update = switch (kind) {
+      HintKind.letter => RevealLetter(_clock)(s.puzzle, _timed(s), s.selected),
+      HintKind.entry => RevealEntry(_clock)(
+        s.puzzle,
+        _timed(s),
+        s.activeEntry.id,
+      ),
+    };
+    _apply(s, update, select: _advance(s, update.progress));
+    return true;
+  }
+}

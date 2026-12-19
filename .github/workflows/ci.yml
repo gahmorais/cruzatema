@@ -20,6 +20,10 @@ jobs:
       - name: Dependências (workspace)
         run: flutter pub get
 
+      - name: Código gerado (Riverpod)
+        working-directory: apps/cruzatema
+        run: dart run build_runner build -d
+
       - name: Formatação
         run: dart format --output=none --set-exit-if-changed .
 
@@ -68,3 +72,6 @@ jobs:
 
       - name: Testes
         run: go test -race ./...
+
+      - name: Conteúdo do app é válido
+        run: go run ./cmd/crossword-gen --out ../../apps/cruzatema/assets/puzzles --validate-only

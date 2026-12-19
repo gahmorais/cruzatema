@@ -23,3 +23,6 @@ tools/crossword-gen/bin/
 
 # Gerado pelo flutter gen-l10n (pub get / build)
 apps/cruzatema/lib/l10n/gen/
+
+# Código gerado (build_runner); o CI gera antes de analisar
+*.g.dart

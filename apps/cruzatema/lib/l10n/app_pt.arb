@@ -1,11 +1,67 @@
 {
   "@@locale": "pt",
   "appTitle": "CruzaTema",
-  "@appTitle": {
-    "description": "Nome do app exibido no título e na tela inicial."
-  },
+  "@appTitle": { "description": "Nome do app exibido no título e na tela inicial." },
   "homeTagline": "Palavras cruzadas temáticas",
-  "@homeTagline": {
-    "description": "Subtítulo da tela inicial provisória."
-  }
+  "@homeTagline": { "description": "Subtítulo da tela inicial." },
+  "homeEmpty": "Nenhum puzzle disponível ainda.",
+  "@homeEmpty": { "description": "Tela inicial quando não há conteúdo." },
+  "homeLoadError": "Não foi possível carregar os puzzles.",
+  "@homeLoadError": { "description": "Erro ao ler o índice de puzzles." },
+  "formatDiretas": "Diretas",
+  "@formatDiretas": { "description": "Nome do formato com dicas dentro da grade." },
+  "formatAmericanas": "Americanas",
+  "@formatAmericanas": { "description": "Nome do formato com grade numerada." },
+  "puzzleSubtitle": "{format} · {difficulty, plural, =1{fácil} =2{médio} other{difícil}}",
+  "@puzzleSubtitle": {
+    "description": "Formato e dificuldade de um puzzle na lista.",
+    "placeholders": { "format": { "type": "String" }, "difficulty": { "type": "int" } }
+  },
+  "puzzleTitle": "Puzzle {number}",
+  "@puzzleTitle": {
+    "description": "Título de um puzzle na lista e na tela de jogo.",
+    "placeholders": { "number": { "type": "int" } }
+  },
+  "playLoadError": "Não foi possível abrir o puzzle.",
+  "@playLoadError": { "description": "Erro ao abrir um puzzle." },
+  "playAcross": "Horizontal",
+  "@playAcross": { "description": "Direção horizontal na barra de dica." },
+  "playDown": "Vertical",
+  "@playDown": { "description": "Direção vertical na barra de dica." },
+  "playPreviousClue": "Dica anterior",
+  "@playPreviousClue": { "description": "Botão para ir à dica anterior." },
+  "playNextClue": "Próxima dica",
+  "@playNextClue": { "description": "Botão para ir à próxima dica." },
+  "playActions": "Ajuda",
+  "@playActions": { "description": "Menu com conferir e revelar." },
+  "playCheckEntry": "Conferir palavra",
+  "@playCheckEntry": { "description": "Marca as letras erradas da palavra ativa." },
+  "playRevealLetter": "Revelar letra",
+  "@playRevealLetter": { "description": "Dica: revela a letra selecionada." },
+  "playRevealEntry": "Revelar palavra",
+  "@playRevealEntry": { "description": "Dica: revela a palavra ativa." },
+  "playHintDenied": "Dica indisponível agora.",
+  "@playHintDenied": { "description": "Aviso quando a dica não foi concedida." },
+  "playCompletedTitle": "Parabéns!",
+  "@playCompletedTitle": { "description": "Título ao completar um puzzle." },
+  "playCompletedBody": "Você completou o puzzle em {time}, {hints, plural, =0{sem usar dicas} =1{usando 1 dica} other{usando {hints} dicas}}.",
+  "@playCompletedBody": {
+    "description": "Resumo ao completar um puzzle.",
+    "placeholders": { "time": { "type": "String" }, "hints": { "type": "int" } }
+  },
+  "playCompletedBack": "Voltar",
+  "@playCompletedBack": { "description": "Fecha o resumo e volta à lista." },
+  "keyboardBackspace": "Apagar",
+  "@keyboardBackspace": { "description": "Tecla de apagar do teclado do jogo." },
+  "cellLetter": "Linha {row}, coluna {col}, {content}",
+  "@cellLetter": {
+    "description": "Leitor de tela: casa de letra.",
+    "placeholders": { "row": { "type": "int" }, "col": { "type": "int" }, "content": { "type": "String" } }
+  },
+  "cellEmpty": "vazia",
+  "@cellEmpty": { "description": "Leitor de tela: casa sem letra." },
+  "cellBlocked": "casa bloqueada",
+  "@cellBlocked": { "description": "Leitor de tela: casa preta." },
+  "cellClue": "casa de dica",
+  "@cellClue": { "description": "Leitor de tela: casa com dica (diretas)." }
 }
