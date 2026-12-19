@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-americanas-001",
+  "theme": "teste",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 3,
+  "height": 3,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "MAR",
+      "clue": "Água salgada"
+    },
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "MAR",
+      "clue": "Oceano"
+    }
+  ]
+}

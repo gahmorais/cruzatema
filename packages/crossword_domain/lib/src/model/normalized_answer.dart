@@ -27,28 +27,46 @@ final class NormalizedAnswer {
   /// The letter at [index].
   String letterAt(int index) => value[index];
 
-  static const _foldMap = {
-    'Á': 'A', 'À': 'A', 'Â': 'A', 'Ã': 'A', 'Ä': 'A', //
-    'É': 'E', 'È': 'E', 'Ê': 'E', 'Ë': 'E', //
-    'Í': 'I', 'Ì': 'I', 'Î': 'I', 'Ï': 'I', //
-    'Ó': 'O', 'Ò': 'O', 'Ô': 'O', 'Õ': 'O', 'Ö': 'O', //
-    'Ú': 'U', 'Ù': 'U', 'Û': 'U', 'Ü': 'U', //
-    'Ç': 'C', 'Ñ': 'N',
+  static const _accents = {
+    'A': 'ÁÀÂÃÄáàâãä',
+    'E': 'ÉÈÊËéèêë',
+    'I': 'ÍÌÎÏíìîï',
+    'O': 'ÓÒÔÕÖóòôõö',
+    'U': 'ÚÙÛÜúùûü',
+    'C': 'Çç',
+    'N': 'Ññ',
+  };
+
+  static final Map<String, String> _foldMap = {
+    for (final MapEntry(key: base, value: variants) in _accents.entries)
+      for (final variant in variants.split('')) variant: base,
   };
 
   static const _ignored = {' ', '-', "'", '’'};
 
-  static final _letter = RegExp(r'^[A-Z]$');
+  static final _upper = RegExp(r'^[A-Z]$');
+  static final _lower = RegExp(r'^[a-z]$');
 
   /// Normalizes [raw], or returns `null` if it is empty after normalization
-  /// or has a character outside letters, accents and ignored separators.
+  /// or has a character outside ASCII letters, the Portuguese accented
+  /// letters and the ignored separators.
+  ///
+  /// Uses an explicit table instead of `toUpperCase`, so that the result is
+  /// the same in the Go generator (`ß`, for example, is invalid in both).
+  /// The shared vectors live in `schema/normalization-vectors.tsv`.
   static String? tryNormalize(String raw) {
     final buffer = StringBuffer();
-    for (final char in raw.trim().toUpperCase().split('')) {
+    for (final char in raw.trim().split('')) {
       if (_ignored.contains(char)) continue;
-      final folded = _foldMap[char] ?? char;
-      if (!_letter.hasMatch(folded)) return null;
-      buffer.write(folded);
+      if (_upper.hasMatch(char)) {
+        buffer.write(char);
+      } else if (_lower.hasMatch(char)) {
+        buffer.write(char.toUpperCase());
+      } else {
+        final folded = _foldMap[char];
+        if (folded == null) return null;
+        buffer.write(folded);
+      }
     }
     return buffer.isEmpty ? null : buffer.toString();
   }

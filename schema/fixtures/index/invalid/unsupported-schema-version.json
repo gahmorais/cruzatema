@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "themes": [
+    {
+      "id": "teste",
+      "name": "Teste",
+      "description": "Puzzles de teste do contrato.",
+      "puzzles": [
+        {
+          "id": "teste-americanas-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "teste/teste-americanas-001.json"
+        },
+        {
+          "id": "teste-diretas-001",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "teste/teste-diretas-001.json"
+        },
+        {
+          "id": "teste-diretas-002",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "teste/teste-diretas-002.json"
+        }
+      ]
+    },
+    {
+      "id": "vazio",
+      "name": "Tema sem puzzles",
+      "description": "",
+      "puzzles": []
+    }
+  ],
+  "dailyPool": [
+    "teste-diretas-001",
+    "teste-americanas-001"
+  ]
+}
