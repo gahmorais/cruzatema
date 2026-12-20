@@ -11,6 +11,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../support/fakes.dart';
 import '../../../support/in_memory_progress_repository.dart';
+import '../../../support/monetization_fakes.dart';
 
 Future<ProviderContainer> pumpPlay(WidgetTester tester, String id) async {
   final container = ProviderContainer(
@@ -25,6 +26,7 @@ Future<ProviderContainer> pumpPlay(WidgetTester tester, String id) async {
         InMemoryProgressRepository(),
       ),
       hintPolicyProvider.overrideWithValue(FakeHintPolicy()),
+      ...MonetizationFakes().overrides,
       clockProvider.overrideWithValue(FakeClock(DateTime(2026))),
     ],
   );

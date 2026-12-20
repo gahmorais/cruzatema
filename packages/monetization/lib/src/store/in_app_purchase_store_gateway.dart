@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/billing_client_wrappers.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
@@ -29,6 +30,21 @@ final class InAppPurchaseStoreGateway implements StoreGateway {
       (purchases) => unawaited(_onPurchases(purchases)),
       onError: (Object error, StackTrace stack) =>
           log('purchaseStream error', error: error, stackTrace: stack),
+    );
+  }
+
+  /// The gateway for [productId] on this device: Play Billing's past
+  /// purchases on Android, the purchase stream on iOS.
+  factory forDevice(String productId) {
+    final store = InAppPurchase.instance;
+    return InAppPurchaseStoreGateway(
+      store,
+      productId: productId,
+      queryPastPurchases: defaultTargetPlatform == TargetPlatform.android
+          ? store
+                .getPlatformAddition<InAppPurchaseAndroidPlatformAddition>()
+                .queryPastPurchases
+          : null,
     );
   }
 

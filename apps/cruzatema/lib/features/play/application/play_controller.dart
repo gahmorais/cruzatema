@@ -215,20 +215,22 @@ class PlayController extends _$PlayController {
   }
 
   /// Asks the hint policy for a hint and, if granted, reveals the selected
-  /// letter. Returns whether the hint was granted.
-  Future<bool> revealLetter() => _hint(HintKind.letter);
+  /// letter. Returns the policy's decision.
+  Future<HintDecision> revealLetter() => _hint(HintKind.letter);
 
   /// Like [revealLetter], for the whole active entry.
-  Future<bool> revealEntry() => _hint(HintKind.entry);
+  Future<HintDecision> revealEntry() => _hint(HintKind.entry);
 
-  Future<bool> _hint(HintKind kind) async {
+  static const _notPlaying = HintDenied(HintDenialReason.adUnavailable);
+
+  Future<HintDecision> _hint(HintKind kind) async {
     final before = _current;
-    if (before == null) return false;
+    if (before == null) return _notPlaying;
     final request = HintRequested(before.puzzle.id, kind);
     ref.read(domainEventBusProvider).publish(request);
     final decision = await ref.read(hintPolicyProvider).requestHint(request);
     final s = _current;
-    if (decision is! HintGranted || s == null || !ref.mounted) return false;
+    if (decision is! HintGranted || s == null || !ref.mounted) return decision;
     final update = switch (kind) {
       HintKind.letter => RevealLetter(_clock)(s.puzzle, _timed(s), s.selected),
       HintKind.entry => RevealEntry(_clock)(
@@ -238,6 +240,6 @@ class PlayController extends _$PlayController {
       ),
     };
     _apply(s, update, select: _advance(s, update.progress));
-    return true;
+    return decision;
   }
 }

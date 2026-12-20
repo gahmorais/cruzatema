@@ -179,10 +179,10 @@ void main() {
   test('granted hints reveal; denied hints change nothing', () async {
     await open(americanasId);
     final c = controllerOf(americanasId);
-    expect(await c.revealLetter(), isTrue);
+    expect(await c.revealLetter(), isA<HintGranted>());
     expect(stateOf(americanasId).progress.revealed, {const Position(0, 0)});
     expect(stateOf(americanasId).selected, const Position(0, 1));
-    expect(await c.revealEntry(), isTrue);
+    expect(await c.revealEntry(), isA<HintGranted>());
     expect(stateOf(americanasId).progress.hintsUsed, 2);
     expect(hints.requests.map((r) => r.kind), [
       HintKind.letter,
@@ -191,7 +191,7 @@ void main() {
 
     hints.decision = const HintDenied(HintDenialReason.adUnavailable);
     final before = stateOf(americanasId).progress;
-    expect(await c.revealLetter(), isFalse);
+    expect(await c.revealLetter(), hints.decision);
     expect(stateOf(americanasId).progress, before);
   });
 

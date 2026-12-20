@@ -197,7 +197,10 @@ class _AdMobBannerState extends State<_AdMobBanner> {
         }
         final banner = _banner;
         if (banner == null || !_loaded) return const SizedBox.shrink();
+        // heightFactor: as tall as the ad, even in a slot with unbounded
+        // height such as Scaffold.bottomNavigationBar.
         return Center(
+          heightFactor: 1,
           child: SizedBox(
             width: banner.size.width.toDouble(),
             height: banner.size.height.toDouble(),

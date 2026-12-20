@@ -1,8 +1,11 @@
+import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/app/labels.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
 import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/presentation/clue_bar.dart';
 import 'package:cruzatema/features/play/presentation/crossword_grid.dart';
+import 'package:cruzatema/features/store/application/ad_coordinator.dart';
+import 'package:cruzatema/features/store/application/app_hint_policy.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -167,21 +170,26 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
 
   Future<void> _onAction(BuildContext context, _Action action) async {
     final controller = ref.read(playControllerProvider(session).notifier);
-    final denied = AppLocalizations.of(context).playHintDenied;
+    final l10n = AppLocalizations.of(context);
     final messenger = ScaffoldMessenger.of(context);
-    final granted = switch (action) {
-      _Action.check => _check(controller),
+    final decision = switch (action) {
+      _Action.check => null,
       _Action.revealLetter => await controller.revealLetter(),
       _Action.revealEntry => await controller.revealEntry(),
     };
-    if (!granted) {
-      messenger.showSnackBar(SnackBar(content: Text(denied)));
+    if (action == _Action.check) controller.checkEntry();
+    final message = switch (decision) {
+      HintDenied(reason: HintDenialReason.quotaExhausted) =>
+        l10n.hintQuotaExhausted(dailyFreeHints),
+      HintDenied(reason: HintDenialReason.adUnavailable) =>
+        l10n.hintAdUnavailable,
+      HintDenied(reason: HintDenialReason.adNotCompleted) =>
+        l10n.hintAdNotCompleted,
+      HintGranted() || null => null,
+    };
+    if (message != null) {
+      messenger.showSnackBar(SnackBar(content: Text(message)));
     }
-  }
-
-  static bool _check(PlayController controller) {
-    controller.checkEntry();
-    return true;
   }
 
   void _showCompleted(BuildContext context, Duration elapsed, int hints) {
@@ -193,8 +201,12 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
         content: Text(l10n.playCompletedBody(formatElapsed(elapsed), hints)),
         actions: [
           TextButton(
-            onPressed: () {
+            onPressed: () async {
               Navigator.of(dialogContext).pop();
+              // The only moment an interstitial may appear: after a solved
+              // puzzle, never in the middle of one.
+              await ref.read(adCoordinatorProvider).leavingSolvedPuzzle();
+              if (!context.mounted) return;
               if (context.canPop()) {
                 context.pop();
               } else {

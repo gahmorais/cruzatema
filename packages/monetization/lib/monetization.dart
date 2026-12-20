@@ -9,6 +9,7 @@ export 'src/ads/ad_unit_ids.dart';
 export 'src/ads/admob_ads_gateway.dart';
 export 'src/ads/ads_gateway.dart';
 export 'src/ads/fake_ads_gateway.dart';
+export 'src/ads/no_ads_gateway.dart';
 export 'src/store/fake_store_gateway.dart';
 export 'src/store/in_app_purchase_store_gateway.dart';
 export 'src/store/store_gateway.dart';

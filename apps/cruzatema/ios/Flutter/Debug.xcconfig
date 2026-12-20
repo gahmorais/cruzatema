@@ -1,1 +1,3 @@
 #include "Generated.xcconfig"
+// Written by the scheme pre-action (ios/scripts/dart_defines_xcconfig.sh).
+#include? "DartDefines.xcconfig"

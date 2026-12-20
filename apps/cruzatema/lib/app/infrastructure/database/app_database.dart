@@ -43,12 +43,43 @@ class ProgressEntries extends Table {
   Set<Column<Object>> get primaryKey => {puzzleId, day};
 }
 
+/// Store products the player owns, saved locally so they apply offline
+/// and reconciled with the store on launch. Added in schema version 3.
+@DataClassName('EntitlementRow')
+class Entitlements extends Table {
+  /// Store product id, for example `remove_ads`.
+  TextColumn get productId => text()();
+
+  /// Whether the store last confirmed the purchase.
+  BoolColumn get owned => boolean()();
+
+  /// Last change.
+  DateTimeColumn get updatedAt => dateTime()();
+
+  @override
+  Set<Column<Object>> get primaryKey => {productId};
+}
+
+/// Free hints used per local day by players who removed ads. Added in
+/// schema version 3.
+@DataClassName('FreeHintRow')
+class FreeHints extends Table {
+  /// Local day (`YYYY-MM-DD`).
+  TextColumn get day => text()();
+
+  /// Hints used that day.
+  IntColumn get used => integer()();
+
+  @override
+  Set<Column<Object>> get primaryKey => {day};
+}
+
 /// The app's SQLite database.
 ///
 /// Bump [schemaVersion] for every schema change, run
 /// `dart run drift_dev make-migrations` and add the step in [migration];
 /// the generated tests in `test/drift/` check every upgrade path.
-@DriftDatabase(tables: [ProgressEntries])
+@DriftDatabase(tables: [ProgressEntries, Entitlements, FreeHints])
 class AppDatabase extends _$AppDatabase {
   /// Opens the database on the query executor [e].
   new(super.e);
@@ -57,7 +88,7 @@ class AppDatabase extends _$AppDatabase {
   factory open() => AppDatabase(driftDatabase(name: 'cruzatema'));
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -71,6 +102,11 @@ class AppDatabase extends _$AppDatabase {
           newColumns: [schema.progressEntries.day],
         ),
       ),
+      // v3: purchases and the daily free-hint quota.
+      from2To3: (m, schema) async {
+        await m.createTable(schema.entitlements);
+        await m.createTable(schema.freeHints);
+      },
     ),
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');

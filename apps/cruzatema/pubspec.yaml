@@ -8,6 +8,7 @@ environment:
   sdk: ^3.14.0
 
 dependencies:
+  consent: any
   crossword_domain: any
   cupertino_ui: ^1.1.7
   drift: ^2.36.0
@@ -21,6 +22,7 @@ dependencies:
   intl: any
   material_ui: ^1.11.1
   meta: ^1.19.0
+  monetization: any
   riverpod_annotation: ^4.0.8
   ui_kit: any
 

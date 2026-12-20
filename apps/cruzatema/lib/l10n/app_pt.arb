@@ -81,10 +81,6 @@
   "@playRevealEntry": {
     "description": "Dica: revela a palavra ativa."
   },
-  "playHintDenied": "Dica indisponível agora.",
-  "@playHintDenied": {
-    "description": "Aviso quando a dica não foi concedida."
-  },
   "playCompletedTitle": "Parabéns!",
   "@playCompletedTitle": {
     "description": "Título ao completar um puzzle."
@@ -211,5 +207,84 @@
   "dailyUnavailable": "O desafio do dia não está disponível.",
   "@dailyUnavailable": {
     "description": "Erro ao carregar o desafio do dia."
+  },
+  "hintQuotaExhausted": "Você já usou as {count} dicas grátis de hoje.",
+  "@hintQuotaExhausted": {
+    "description": "Dica negada: cota diária acabou.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hintAdUnavailable": "Nenhum anúncio disponível agora. Tente de novo em instantes.",
+  "@hintAdUnavailable": {
+    "description": "Dica negada: sem anúncio carregado."
+  },
+  "hintAdNotCompleted": "Assista ao anúncio até o fim para ganhar a dica.",
+  "@hintAdNotCompleted": {
+    "description": "Dica negada: anúncio fechado antes da recompensa."
+  },
+  "storeTitle": "Remover anúncios",
+  "@storeTitle": {
+    "description": "Título da tela de compra e tooltip do botão na tela inicial."
+  },
+  "storeHeadline": "CruzaTema sem anúncios",
+  "@storeHeadline": {
+    "description": "Chamada da compra."
+  },
+  "storeBenefitNoAds": "Sem banners e sem anúncios entre os puzzles",
+  "@storeBenefitNoAds": {
+    "description": "Benefício da compra."
+  },
+  "storeBenefitHints": "{count} dicas grátis por dia, sem assistir anúncio",
+  "@storeBenefitHints": {
+    "description": "Benefício da compra.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storeBenefitOnce": "Compra única, vale para sempre nesta conta",
+  "@storeBenefitOnce": {
+    "description": "Benefício da compra."
+  },
+  "storeBuy": "Comprar por {price}",
+  "@storeBuy": {
+    "description": "Botão de compra.",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "storeOwned": "Anúncios removidos. Obrigado pelo apoio!",
+  "@storeOwned": {
+    "description": "Compra já feita."
+  },
+  "storeUnavailable": "A loja não está disponível agora.",
+  "@storeUnavailable": {
+    "description": "Preço não carregou."
+  },
+  "storePending": "Pagamento pendente. Os anúncios saem assim que a loja aprovar.",
+  "@storePending": {
+    "description": "Compra aguardando pagamento."
+  },
+  "storeFailed": "A compra não foi concluída.",
+  "@storeFailed": {
+    "description": "Compra falhou."
+  },
+  "storeNotFound": "Nenhuma compra encontrada nesta conta.",
+  "@storeNotFound": {
+    "description": "Restaurar não achou compra."
+  },
+  "storeRestore": "Restaurar compras",
+  "@storeRestore": {
+    "description": "Botão obrigatório pela Apple."
+  },
+  "storePrivacy": "Opções de privacidade",
+  "@storePrivacy": {
+    "description": "Reabre o formulário de consentimento (só onde a lei exige)."
   }
 }

@@ -1,6 +1,9 @@
 import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/features/catalog/application/catalog_providers.dart';
 import 'package:cruzatema/features/daily/presentation/daily_card.dart';
+import 'package:cruzatema/features/store/application/ad_policy.dart';
+import 'package:cruzatema/features/store/application/remove_ads_controller.dart';
+import 'package:cruzatema/features/store/presentation/ad_banner.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -17,7 +20,18 @@ class HomeScreen extends ConsumerWidget {
     final catalog = ref.watch(catalogProvider);
     final saved = ref.watch(savedProgressProvider).value ?? const {};
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.appTitle)),
+      appBar: AppBar(
+        title: Text(l10n.appTitle),
+        actions: [
+          if (!ref.watch(removeAdsControllerProvider.select((s) => s.owned)))
+            IconButton(
+              tooltip: l10n.storeTitle,
+              icon: const Icon(Icons.workspace_premium_outlined),
+              onPressed: () => context.push('/store'),
+            ),
+        ],
+      ),
+      bottomNavigationBar: const AdBanner(AdScreen.home),
       body: switch (catalog) {
         AsyncData(:final value) when value.isEmpty => Center(
           child: Text(l10n.homeEmpty),

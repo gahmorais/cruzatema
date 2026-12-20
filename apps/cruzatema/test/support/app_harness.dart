@@ -7,15 +7,20 @@ import 'package:material_ui/material_ui.dart';
 
 import 'fakes.dart';
 import 'in_memory_progress_repository.dart';
+import 'monetization_fakes.dart';
 
 /// Pumps the whole app over fakes and returns the progress store.
 Future<InMemoryProgressRepository> pumpApp(
   WidgetTester tester,
   List<Puzzle> puzzles, {
   DateTime? now,
+  FakeClock? clock,
   InMemoryProgressRepository? progress,
+  MonetizationFakes? monetization,
+  HintPolicy? hints,
 }) async {
   final store = progress ?? InMemoryProgressRepository();
+  final fakes = monetization ?? MonetizationFakes();
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
@@ -23,9 +28,10 @@ Future<InMemoryProgressRepository> pumpApp(
           FakePuzzleRepository(puzzles),
         ),
         progressRepositoryProvider.overrideWithValue(store),
-        hintPolicyProvider.overrideWithValue(FakeHintPolicy()),
+        hintPolicyProvider.overrideWithValue(hints ?? FakeHintPolicy()),
+        ...fakes.overrides,
         clockProvider.overrideWithValue(
-          FakeClock(now ?? DateTime(2026, 12, 20, 9)),
+          clock ?? FakeClock(now ?? DateTime(2026, 12, 20, 9)),
         ),
       ],
       child: const CruzaTemaApp(),
