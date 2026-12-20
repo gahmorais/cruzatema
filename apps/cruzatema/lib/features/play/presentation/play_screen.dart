@@ -1,5 +1,6 @@
-import 'package:cruzatema/features/catalog/presentation/home_screen.dart';
+import 'package:cruzatema/app/labels.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/presentation/clue_bar.dart';
 import 'package:cruzatema/features/play/presentation/crossword_grid.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
@@ -13,11 +14,15 @@ enum _Action { check, revealLetter, revealEntry }
 
 /// Plays one puzzle: grid, clue bar and keyboard.
 class PlayScreen extends ConsumerStatefulWidget {
-  /// Creates the screen for [puzzleId].
-  const new({required this.puzzleId, super.key});
+  /// Creates the screen for [session]; [title] replaces the default
+  /// "format · difficulty".
+  const new({required this.session, this.title, super.key});
 
-  /// Puzzle to play.
-  final String puzzleId;
+  /// What to play.
+  final PlaySession session;
+
+  /// App bar title, if not the default.
+  final String? title;
 
   @override
   ConsumerState<PlayScreen> createState() => _PlayScreenState();
@@ -28,10 +33,10 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
 
   late final AppLifecycleListener _lifecycle;
 
-  String get puzzleId => widget.puzzleId;
+  PlaySession get session => widget.session;
 
   PlayController get _controller =>
-      ref.read(playControllerProvider(puzzleId).notifier);
+      ref.read(playControllerProvider(session).notifier);
 
   @override
   void initState() {
@@ -52,7 +57,7 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final provider = playControllerProvider(puzzleId);
+    final provider = playControllerProvider(session);
     final controller = ref.read(provider.notifier);
 
     ref.listen(provider.select((s) => s.value?.isCompleted ?? false), (
@@ -71,7 +76,7 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
       ),
     );
 
-    final title = ref.watch(
+    final defaultTitle = ref.watch(
       provider.select(
         (s) => s.value == null
             ? null
@@ -84,7 +89,10 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: title == null ? null : Text(title),
+        title: switch (widget.title ?? defaultTitle) {
+          final String title => Text(title),
+          null => null,
+        },
         actions: [
           PopupMenuButton<_Action>(
             tooltip: l10n.playActions,
@@ -131,14 +139,14 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
                     padding: const EdgeInsets.all(8),
                     child: Center(
                       child: CrosswordGrid(
-                        puzzleId: puzzleId,
+                        session: session,
                         width: width,
                         height: height,
                       ),
                     ),
                   ),
                 ),
-                ClueBar(puzzleId: puzzleId),
+                ClueBar(session: session),
                 Padding(
                   padding: const EdgeInsets.fromLTRB(4, 6, 4, 4),
                   child: LetterKeyboard(
@@ -158,7 +166,7 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
   }
 
   Future<void> _onAction(BuildContext context, _Action action) async {
-    final controller = ref.read(playControllerProvider(puzzleId).notifier);
+    final controller = ref.read(playControllerProvider(session).notifier);
     final denied = AppLocalizations.of(context).playHintDenied;
     final messenger = ScaffoldMessenger.of(context);
     final granted = switch (action) {
@@ -187,7 +195,11 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
           TextButton(
             onPressed: () {
               Navigator.of(dialogContext).pop();
-              context.go('/');
+              if (context.canPop()) {
+                context.pop();
+              } else {
+                context.go('/');
+              }
             },
             child: Text(l10n.playCompletedBack),
           ),
@@ -195,15 +207,4 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
       ),
     );
   }
-}
-
-/// [elapsed] as `m:ss`, or `h:mm:ss` from one hour on.
-String formatElapsed(Duration elapsed) {
-  String two(int n) => n.toString().padLeft(2, '0');
-  final hours = elapsed.inHours;
-  final minutes = elapsed.inMinutes.remainder(60);
-  final seconds = elapsed.inSeconds.remainder(60);
-  return hours > 0
-      ? '$hours:${two(minutes)}:${two(seconds)}'
-      : '$minutes:${two(seconds)}';
 }

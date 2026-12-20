@@ -7,4 +7,5 @@ analyzer:
     - "**/*.g.dart"
     - "**/l10n/gen/**"
     - "**/test/drift/**/generated/**"
+    - "**/*.steps.dart"
     - "tools/**"

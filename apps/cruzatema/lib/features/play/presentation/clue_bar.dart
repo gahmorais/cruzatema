@@ -1,5 +1,6 @@
 import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -7,15 +8,15 @@ import 'package:material_ui/material_ui.dart';
 /// Shows the clue of the active entry. Arrows move between entries;
 /// tapping the clue switches direction.
 class ClueBar extends ConsumerWidget {
-  /// Creates the bar for [puzzleId].
-  const new({required this.puzzleId, super.key});
+  /// Creates the bar for [session].
+  const new({required this.session, super.key});
 
-  /// Puzzle shown.
-  final String puzzleId;
+  /// Session shown.
+  final PlaySession session;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final provider = playControllerProvider(puzzleId);
+    final provider = playControllerProvider(session);
     final info = ref.watch(
       provider.select((s) {
         final state = s.value;

@@ -3,6 +3,7 @@ import 'dart:ui' show PointMode;
 
 import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/application/play_state.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,16 +12,16 @@ import 'package:material_ui/material_ui.dart';
 /// One square of the grid. Watches only its own [CellView], so typing a
 /// letter rebuilds just the squares that changed.
 class GridCell extends ConsumerWidget {
-  /// Creates the square at [position] of [puzzleId].
+  /// Creates the square at [position] of [session].
   const new({
-    required this.puzzleId,
+    required this.session,
     required this.position,
     required this.size,
     super.key,
   });
 
-  /// Puzzle shown.
-  final String puzzleId;
+  /// Session shown.
+  final PlaySession session;
 
   /// Square shown.
   final Position position;
@@ -30,7 +31,7 @@ class GridCell extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final provider = playControllerProvider(puzzleId);
+    final provider = playControllerProvider(session);
     final view = ref.watch(provider.select((s) => s.value?.cellView(position)));
     if (view == null) return SizedBox.square(dimension: size);
     final l10n = AppLocalizations.of(context);

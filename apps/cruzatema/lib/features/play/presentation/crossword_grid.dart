@@ -1,21 +1,22 @@
 import 'dart:math' as math;
 
 import 'package:crossword_domain/crossword_domain.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/presentation/grid_cell.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The grid, scaled to fit the space available.
 class CrosswordGrid extends StatelessWidget {
-  /// Creates the grid of [puzzleId], [width] x [height] squares.
+  /// Creates the grid of [session], [width] x [height] squares.
   const new({
-    required this.puzzleId,
+    required this.session,
     required this.width,
     required this.height,
     super.key,
   });
 
-  /// Puzzle shown.
-  final String puzzleId;
+  /// Session shown.
+  final PlaySession session;
 
   /// Columns.
   final int width;
@@ -49,7 +50,7 @@ class CrosswordGrid extends StatelessWidget {
                   for (var col = 0; col < width; col++)
                     GridCell(
                       key: ValueKey('cell-$row-$col'),
-                      puzzleId: puzzleId,
+                      session: session,
                       position: Position(row, col),
                       size: size,
                     ),

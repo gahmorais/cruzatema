@@ -1,25 +1,12 @@
 import 'package:crossword_domain/crossword_domain.dart';
-import 'package:cruzatema/app/ports.dart';
+import 'package:cruzatema/features/catalog/application/catalog_providers.dart';
+import 'package:cruzatema/features/daily/presentation/daily_card.dart';
 import 'package:cruzatema/l10n/gen/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:riverpod_annotation/riverpod_annotation.dart';
 
-part 'home_screen.g.dart';
-
-/// Themes with their puzzles, in display order.
-@riverpod
-Future<List<(PuzzleTheme, List<PuzzleSummary>)>> catalog(Ref ref) async {
-  final repository = ref.watch(puzzleRepositoryProvider);
-  return [
-    for (final theme in await repository.themes())
-      (theme, await repository.puzzlesOf(theme.id)),
-  ];
-}
-
-/// Provisional home: every puzzle grouped by theme. Replaced by the real
-/// catalog and daily challenge in phase F6.
+/// Home: the daily challenge and the themes.
 class HomeScreen extends ConsumerWidget {
   /// Creates the screen.
   const new({super.key});
@@ -28,6 +15,7 @@ class HomeScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final catalog = ref.watch(catalogProvider);
+    final saved = ref.watch(savedProgressProvider).value ?? const {};
     return Scaffold(
       appBar: AppBar(title: Text(l10n.appTitle)),
       body: switch (catalog) {
@@ -35,28 +23,27 @@ class HomeScreen extends ConsumerWidget {
           child: Text(l10n.homeEmpty),
         ),
         AsyncData(:final value) => ListView(
+          padding: const EdgeInsets.only(bottom: 16),
           children: [
-            for (final (theme, puzzles) in value) ...[
-              ListTile(
-                title: Text(
-                  theme.name,
-                  style: Theme.of(context).textTheme.titleLarge,
-                ),
-                subtitle: Text(theme.description),
+            const DailyCard(),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+              child: Text(
+                l10n.homeThemes,
+                style: Theme.of(context).textTheme.titleMedium,
               ),
-              for (final (i, puzzle) in puzzles.indexed)
-                ListTile(
-                  title: Text(l10n.puzzleTitle(i + 1)),
-                  subtitle: Text(
-                    l10n.puzzleSubtitle(
-                      formatName(l10n, puzzle.format),
-                      puzzle.difficulty,
-                    ),
-                  ),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () => context.go('/play/${puzzle.id}'),
-                ),
-            ],
+            ),
+            for (final entry in value)
+              _ThemeCard(
+                entry: entry,
+                done: entry.puzzles
+                    .where(
+                      (p) =>
+                          PuzzleStatus.of(saved, ProgressKey.puzzle(p.id))
+                              is Completed,
+                    )
+                    .length,
+              ),
           ],
         ),
         AsyncError() => Center(child: Text(l10n.homeLoadError)),
@@ -66,9 +53,44 @@ class HomeScreen extends ConsumerWidget {
   }
 }
 
-/// Localized name of a puzzle format.
-String formatName(AppLocalizations l10n, PuzzleFormat format) =>
-    switch (format) {
-      PuzzleFormat.diretas => l10n.formatDiretas,
-      PuzzleFormat.americanas => l10n.formatAmericanas,
-    };
+class _ThemeCard extends ConsumerWidget {
+  const new({required this.entry, required this.done});
+
+  final ThemeEntry entry;
+  final int done;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final total = entry.puzzles.length;
+    final text = Theme.of(context).textTheme;
+    return Card(
+      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () async {
+          await context.push('/theme/${entry.theme.id}');
+          ref.invalidate(savedProgressProvider);
+        },
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(entry.theme.name, style: text.titleLarge),
+              if (entry.theme.description.isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(top: 4),
+                  child: Text(entry.theme.description, style: text.bodyMedium),
+                ),
+              const SizedBox(height: 12),
+              LinearProgressIndicator(value: total == 0 ? 0 : done / total),
+              const SizedBox(height: 4),
+              Text(l10n.themeProgress(done, total), style: text.labelMedium),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

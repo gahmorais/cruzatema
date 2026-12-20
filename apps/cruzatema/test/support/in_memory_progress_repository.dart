@@ -4,15 +4,15 @@ import 'package:crossword_domain/crossword_domain.dart';
 ///
 /// Test fake.
 final class InMemoryProgressRepository implements ProgressRepository {
-  final _store = <String, PuzzleProgress>{};
+  final _store = <ProgressKey, PuzzleProgress>{};
 
   @override
-  Future<PuzzleProgress?> load(String puzzleId) async => _store[puzzleId];
+  Future<PuzzleProgress?> load(ProgressKey key) async => _store[key];
 
   @override
-  Future<void> save(PuzzleProgress progress) async =>
-      _store[progress.puzzleId] = progress;
+  Future<void> save(ProgressKey key, PuzzleProgress progress) async =>
+      _store[key] = progress;
 
   @override
-  Future<List<PuzzleProgress>> all() async => _store.values.toList();
+  Future<Map<ProgressKey, PuzzleProgress>> all() async => Map.of(_store);
 }

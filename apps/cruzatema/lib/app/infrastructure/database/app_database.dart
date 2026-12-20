@@ -1,9 +1,11 @@
+import 'package:cruzatema/app/infrastructure/database/app_database.steps.dart';
 import 'package:drift/drift.dart';
 import 'package:drift_flutter/drift_flutter.dart';
 
 part 'app_database.g.dart';
 
-/// Saved progress, one row per started puzzle.
+/// Saved progress: one row per started puzzle and one per daily challenge
+/// attempt.
 ///
 /// Grid state (letters, revealed and wrong squares) is stored as JSON text:
 /// it is always read and written as a whole and never queried.
@@ -11,6 +13,10 @@ part 'app_database.g.dart';
 class ProgressEntries extends Table {
   /// Puzzle id.
   TextColumn get puzzleId => text()();
+
+  /// Local day (`YYYY-MM-DD`) of a daily challenge attempt; empty for the
+  /// puzzle's own progress. Added in schema version 2.
+  TextColumn get day => text().withDefault(const Constant(''))();
 
   /// Letters by square, as JSON (`{"row,col": "A"}`).
   TextColumn get filled => text()();
@@ -34,7 +40,7 @@ class ProgressEntries extends Table {
   DateTimeColumn get updatedAt => dateTime()();
 
   @override
-  Set<Column<Object>> get primaryKey => {puzzleId};
+  Set<Column<Object>> get primaryKey => {puzzleId, day};
 }
 
 /// The app's SQLite database.
@@ -51,11 +57,21 @@ class AppDatabase extends _$AppDatabase {
   factory open() => AppDatabase(driftDatabase(name: 'cruzatema'));
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onCreate: (m) => m.createAll(),
+    onUpgrade: stepByStep(
+      // v2: daily attempts get their own rows. The primary key changes, so
+      // the table is rebuilt; existing rows keep an empty day.
+      from1To2: (m, schema) => m.alterTable(
+        TableMigration(
+          schema.progressEntries,
+          newColumns: [schema.progressEntries.day],
+        ),
+      ),
+    ),
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
     },

@@ -2,6 +2,7 @@ import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/app/domain_events.dart';
 import 'package:cruzatema/app/ports.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/application/play_state.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -42,15 +43,18 @@ void main() {
   });
 
   Future<PlayState> open(String id) async {
-    container.listen(playControllerProvider(id), (_, _) {});
-    return await container.read(playControllerProvider(id).future);
+    container.listen(playControllerProvider(PlaySession.theme(id)), (_, _) {});
+    return await container.read(
+      playControllerProvider(PlaySession.theme(id)).future,
+    );
   }
 
-  PlayState stateOf(String id) =>
-      container.read(playControllerProvider(id)).requireValue;
+  PlayState stateOf(String id) => container
+      .read(playControllerProvider(PlaySession.theme(id)))
+      .requireValue;
 
   PlayController controllerOf(String id) =>
-      container.read(playControllerProvider(id).notifier);
+      container.read(playControllerProvider(PlaySession.theme(id)).notifier);
 
   test('starts at the first entry and announces the puzzle', () async {
     final s = await open(americanasId);
@@ -63,6 +67,7 @@ void main() {
 
   test('resumes saved progress at the first unfinished entry', () async {
     await progress.save(
+      const ProgressKey.puzzle(americanasId),
       PuzzleProgress(
         puzzleId: americanasId,
         filled: {
@@ -101,7 +106,12 @@ void main() {
     expect(s.progress.letterAt(const Position(0, 1)), 'A');
     expect(s.selected, const Position(0, 2));
     await pumpEventQueue();
-    expect((await progress.load(americanasId))?.filled.length, 2);
+    expect(
+      (await progress.load(const ProgressKey.puzzle(americanasId)))
+          ?.filled
+          .length,
+      2,
+    );
   });
 
   test('finishing an entry jumps to the next unfinished one', () async {
@@ -149,7 +159,11 @@ void main() {
     expect(s.progress.elapsed, const Duration(minutes: 3));
     await pumpEventQueue();
     expect(events.last, isA<PuzzleCompleted>());
-    expect((await progress.load(americanasId))?.isCompleted, isTrue);
+    expect(
+      (await progress.load(const ProgressKey.puzzle(americanasId)))
+          ?.isCompleted,
+      isTrue,
+    );
     c.typeLetter('X');
     expect(stateOf(americanasId).progress, s.progress);
   });
@@ -242,7 +256,7 @@ void main() {
       );
       await pumpEventQueue();
       expect(
-        (await progress.load(americanasId))?.elapsed,
+        (await progress.load(const ProgressKey.puzzle(americanasId)))?.elapsed,
         const Duration(minutes: 1),
       );
       clock.current = clock.current.add(const Duration(hours: 1));
@@ -260,33 +274,40 @@ void main() {
 
     test('closing the screen saves the time of a started puzzle', () async {
       final sub = container.listen(
-        playControllerProvider(americanasId),
+        playControllerProvider(const PlaySession.theme(americanasId)),
         (_, _) {},
       );
-      await container.read(playControllerProvider(americanasId).future);
+      await container.read(
+        playControllerProvider(const PlaySession.theme(americanasId)).future,
+      );
       controllerOf(americanasId).typeLetter('M');
       clock.current = clock.current.add(const Duration(minutes: 2));
       sub.close();
       await pumpEventQueue();
       expect(
-        (await progress.load(americanasId))?.elapsed,
+        (await progress.load(const ProgressKey.puzzle(americanasId)))?.elapsed,
         const Duration(minutes: 2),
       );
     });
 
     test('opening without playing does not create progress', () async {
       final sub = container.listen(
-        playControllerProvider(americanasId),
+        playControllerProvider(const PlaySession.theme(americanasId)),
         (_, _) {},
       );
-      await container.read(playControllerProvider(americanasId).future);
+      await container.read(
+        playControllerProvider(const PlaySession.theme(americanasId)).future,
+      );
       clock.current = clock.current.add(const Duration(minutes: 2));
       controllerOf(americanasId)
         ..pause()
         ..resume();
       sub.close();
       await pumpEventQueue();
-      expect(await progress.load(americanasId), isNull);
+      expect(
+        await progress.load(const ProgressKey.puzzle(americanasId)),
+        isNull,
+      );
     });
 
     test('moving the cursor alone saves nothing', () async {
@@ -295,7 +316,48 @@ void main() {
         ..tapCell(const Position(0, 2))
         ..moveToEntry();
       await pumpEventQueue();
-      expect(await progress.load(americanasId), isNull);
+      expect(
+        await progress.load(const ProgressKey.puzzle(americanasId)),
+        isNull,
+      );
     });
   });
+
+  test('a daily attempt keeps its own progress', () async {
+    await progress.save(
+      const ProgressKey.puzzle(americanasId),
+      filledCompletely(),
+    );
+    const daily = PlaySession.daily(americanasId, '2026-12-19');
+    container.listen(playControllerProvider(daily), (_, _) {});
+    final s = await container.read(playControllerProvider(daily).future);
+    expect(s.isCompleted, isFalse);
+    expect(s.progress.filled, isEmpty);
+    container.read(playControllerProvider(daily).notifier).typeLetter('M');
+    await pumpEventQueue();
+    expect((await progress.load(daily.progressKey))?.filled.length, 1);
+    expect(
+      (await progress.load(const ProgressKey.puzzle(americanasId)))
+          ?.isCompleted,
+      isTrue,
+    );
+  });
 }
+
+PuzzleProgress filledCompletely() => PuzzleProgress(
+  puzzleId: americanasId,
+  filled: {
+    for (final (i, letter) in 'MAREUUVA'.split('').indexed)
+      [
+        const Position(0, 0),
+        const Position(0, 1),
+        const Position(0, 2),
+        const Position(1, 0),
+        const Position(1, 2),
+        const Position(2, 0),
+        const Position(2, 1),
+        const Position(2, 2),
+      ][i]: letter,
+  },
+  completedAt: DateTime(2026, 12),
+);

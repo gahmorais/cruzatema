@@ -16,10 +16,11 @@ void main() {
   setUpAll(() => verifier = SchemaVerifier(GeneratedHelper()));
 
   test('a new database matches the latest snapshot', () async {
-    final connection = await verifier.startAt(1);
+    final latest = GeneratedHelper.versions.last;
+    final connection = await verifier.startAt(latest);
     final db = AppDatabase(connection);
     addTearDown(db.close);
-    await verifier.migrateAndValidate(db, 1);
+    await verifier.migrateAndValidate(db, latest);
   });
 
   test('schemaVersion has a snapshot', () {

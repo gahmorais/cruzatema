@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:crossword_domain/crossword_domain.dart';
 import 'package:cruzatema/app/domain_events.dart';
 import 'package:cruzatema/app/ports.dart';
+import 'package:cruzatema/features/play/application/play_session.dart';
 import 'package:cruzatema/features/play/application/play_state.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
@@ -27,11 +28,13 @@ class PlayController extends _$PlayController {
   Clock get _clock => ref.read(clockProvider);
 
   @override
-  Future<PlayState> build(String puzzleId) async {
+  Future<PlayState> build(PlaySession session) async {
+    final puzzleId = session.puzzleId;
+    final key = session.progressKey;
     final repository = ref.watch(progressRepositoryProvider);
     final clock = ref.watch(clockProvider);
     final puzzle = await ref.watch(puzzleRepositoryProvider).byId(puzzleId);
-    final saved = await repository.load(puzzleId);
+    final saved = await repository.load(key);
     final progress = saved ?? PuzzleProgress(puzzleId: puzzleId);
     _elapsedBefore = progress.elapsed;
     _sessionStart = clock.now();
@@ -40,7 +43,9 @@ class PlayController extends _$PlayController {
     ref.onDispose(() {
       final latest = _latest;
       if (latest != null && _worthSaving && !latest.isCompleted) {
-        unawaited(repository.save(latest.copyWith(elapsed: _elapsed(clock))));
+        unawaited(
+          repository.save(key, latest.copyWith(elapsed: _elapsed(clock))),
+        );
       }
     });
     if (!progress.isCompleted) {
@@ -64,7 +69,11 @@ class PlayController extends _$PlayController {
     _latest = progress;
     state = AsyncData(s.copyWith(progress: progress));
     if (_worthSaving) {
-      unawaited(ref.read(progressRepositoryProvider).save(progress));
+      unawaited(
+        ref
+            .read(progressRepositoryProvider)
+            .save(session.progressKey, progress),
+      );
     }
   }
 
@@ -91,7 +100,11 @@ class PlayController extends _$PlayController {
     if (update.progress == s.progress) return;
     _latest = update.progress;
     _worthSaving = true;
-    unawaited(ref.read(progressRepositoryProvider).save(update.progress));
+    unawaited(
+      ref
+          .read(progressRepositoryProvider)
+          .save(session.progressKey, update.progress),
+    );
     final bus = ref.read(domainEventBusProvider);
     update.events.forEach(bus.publish);
   }
