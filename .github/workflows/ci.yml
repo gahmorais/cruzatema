@@ -82,3 +82,6 @@ jobs:
 
       - name: Conteúdo do app é válido
         run: go run ./cmd/crossword-gen --out ../../apps/cruzatema/assets/puzzles --validate-only
+
+      - name: Dataset é válido (fontes, dicas, rascunhos fora de words/)
+        run: go run ./cmd/crossword-gen --dataset ../../dataset --out "$(mktemp -d)"
