@@ -1,0 +1,149 @@
+palavra;dica;dificuldade;fonte
+Feijoada;Prato de feijão-preto com carnes de porco, servido aos sábados;1;llm-rascunho
+Moqueca;Ensopado de peixe em panela de barro, à baiana ou à capixaba;1;llm-rascunho
+Acarajé;Bolinho de feijão-fradinho frito no dendê;1;llm-rascunho
+Abará;Bolinho de feijão-fradinho cozido na folha de bananeira;3;llm-rascunho
+Vatapá;Creme de pão, camarão seco, amendoim e dendê;2;llm-rascunho
+Caruru;Prato baiano de quiabo com camarão seco;2;llm-rascunho
+Bobó;Creme de mandioca com camarão;2;llm-rascunho
+Xinxim;Galinha baiana com amendoim, castanha e dendê;3;llm-rascunho
+Tapioca;Panqueca feita com a goma da mandioca;1;llm-rascunho
+Cuscuz;Prato de flocos de milho cozido no vapor;1;llm-rascunho
+Pamonha;Massa de milho verde cozida na palha;1;llm-rascunho
+Canjica;Doce de milho branco cozido no leite;1;llm-rascunho
+Curau;Creme doce de milho verde, típico das festas juninas;2;llm-rascunho
+Mungunzá;Nome nordestino do doce de milho branco com leite;3;llm-rascunho
+Quindim;Doce amarelo de gema e coco;1;llm-rascunho
+Brigadeiro;Docinho de chocolate e leite condensado;1;llm-rascunho
+Beijinho;Docinho de coco enrolado com um cravo;1;llm-rascunho
+Cajuzinho;Docinho de amendoim em forma de caju;2;llm-rascunho
+Cocada;Doce de coco ralado com açúcar;1;llm-rascunho
+Paçoca;Doce de amendoim moído com açúcar;1;llm-rascunho
+Pé de moleque;Doce duro de amendoim com rapadura;1;llm-rascunho
+Rapadura;Tijolo de açúcar mascavo de cana;1;llm-rascunho
+Pudim;Sobremesa de leite condensado com calda de caramelo;1;llm-rascunho
+Goiabada;Doce de goiaba em barra;1;llm-rascunho
+Romeu e Julieta;Goiabada com queijo, servidos juntos;2;llm-rascunho
+Doce de leite;Doce cremoso de leite cozido com açúcar;1;llm-rascunho
+Ambrosia;Doce de ovos e leite com aspecto talhado;3;llm-rascunho
+Sagu;Bolinhas de tapioca cozidas no vinho;2;llm-rascunho
+Maria-mole;Doce fofo coberto de coco ralado;2;llm-rascunho
+Arroz-doce;Sobremesa de arroz cozido no leite com canela;1;llm-rascunho
+Bolo de rolo;Rocambole fino de goiabada, típico de Pernambuco;2;llm-rascunho
+Cartola;Sobremesa pernambucana de banana frita com queijo e canela;3;llm-rascunho
+Queijadinha;Docinho de queijo ralado e coco;2;llm-rascunho
+Bom-bocado;Docinho assado de coco, queijo e ovos;3;llm-rascunho
+Olho de sogra;Ameixa recheada com doce de coco;2;llm-rascunho
+Baba de moça;Creme de gemas, açúcar e leite de coco;3;llm-rascunho
+Farofa;Farinha de mandioca torrada na manteiga;1;llm-rascunho
+Pirão;Papa de farinha de mandioca com caldo de peixe;2;llm-rascunho
+Baião de dois;Arroz com feijão-de-corda e queijo coalho;2;llm-rascunho
+Tacacá;Caldo paraense de tucupi, goma e jambu servido na cuia;2;llm-rascunho
+Tucupi;Caldo amarelo extraído da mandioca brava;2;llm-rascunho
+Jambu;Erva amazônica que deixa a boca dormente;2;llm-rascunho
+Maniçoba;Feijoada paraense feita com folhas de mandioca;3;llm-rascunho
+Pato no tucupi;Prato do Círio de Nazaré, em Belém;3;llm-rascunho
+Açaí;Fruto roxo da palmeira amazônica, servido na tigela;1;llm-rascunho
+Cupuaçu;Fruto amazônico parente do cacau;2;llm-rascunho
+Pequi;Fruto do cerrado com espinhos no caroço;2;llm-rascunho
+Galinhada;Arroz com frango e açafrão, típico de Goiás;2;llm-rascunho
+Carreteiro;Arroz com charque, comida dos tropeiros do Sul;2;llm-rascunho
+Tutu;Pasta de feijão engrossada com farinha;2;llm-rascunho
+Tropeiro;Feijão com farinha, torresmo e linguiça;2;llm-rascunho
+Torresmo;Pedaço de toucinho frito e crocante;1;llm-rascunho
+Virado;Prato paulista de feijão com farinha, couve e ovo;3;llm-rascunho
+Buchada;Prato nordestino feito com o estômago do bode;3;llm-rascunho
+Sarapatel;Prato de miúdos de porco cozidos no sangue;3;llm-rascunho
+Carne de sol;Carne salgada e seca ao vento, típica do sertão;2;llm-rascunho
+Charque;Carne salgada e seca ao sol, comum no Sul;2;llm-rascunho
+Paçoca de carne;Carne-seca socada no pilão com farinha;3;llm-rascunho
+Churrasco;Carnes assadas na brasa, tradição gaúcha;1;llm-rascunho
+Picanha;Corte bovino nobre com capa de gordura;1;llm-rascunho
+Maminha;Corte bovino macio da alcatra;2;llm-rascunho
+Fraldinha;Corte bovino da parte baixa do boi;2;llm-rascunho
+Cupim;Corte da corcova do boi zebu;2;llm-rascunho
+Linguiça;Embutido de carne de porco temperada;1;llm-rascunho
+Costela;Corte assado por horas no fogo de chão;1;llm-rascunho
+Coxinha;Salgado de frango em forma de gota;1;llm-rascunho
+Pastel;Massa frita recheada, vendida na feira;1;llm-rascunho
+Empada;Salgadinho de massa podre recheada;1;llm-rascunho
+Esfirra;Salgado assado de origem árabe, aberto ou fechado;1;llm-rascunho
+Quibe;Bolinho árabe de trigo com carne moída;1;llm-rascunho
+Pão de queijo;Quitute mineiro de polvilho e queijo;1;llm-rascunho
+Polvilho;Fécula de mandioca usada no pão de queijo;2;llm-rascunho
+Biscoito;Quitute de polvilho em forma de argola;1;llm-rascunho
+Broa;Pão rústico de fubá;2;llm-rascunho
+Fubá;Farinha fina de milho;1;llm-rascunho
+Bolo de fubá;Bolo simples de milho do café da tarde;1;llm-rascunho
+Requeijão;Queijo cremoso de passar no pão;1;llm-rascunho
+Queijo coalho;Queijo assado no espeto na praia;1;llm-rascunho
+Queijo minas;Queijo branco fresco e suave;1;llm-rascunho
+Canastra;Serra mineira de queijo artesanal famoso;3;llm-rascunho
+Mandioca;Raiz também chamada aipim ou macaxeira;1;llm-rascunho
+Aipim;Nome da mandioca no Rio e no Sul;2;llm-rascunho
+Macaxeira;Nome da mandioca no Nordeste;2;llm-rascunho
+Dendê;Azeite alaranjado da culinária baiana;1;llm-rascunho
+Quiabo;Legume verde e babento do caruru;1;llm-rascunho
+Maxixe;Fruto verde e espinhento cozido no Nordeste;3;llm-rascunho
+Jerimum;Nome nordestino da abóbora;2;llm-rascunho
+Couve;Folha refogada em tiras, acompanha a feijoada;1;llm-rascunho
+Chuchu;Legume verde e aguado, de sabor suave;1;llm-rascunho
+Ora-pro-nóbis;Folha rica em proteína, comum em Minas;3;llm-rascunho
+Taioba;Folha verde larga, refogada em Minas;3;llm-rascunho
+Palmito;Miolo macio de palmeira, usado em tortas;1;llm-rascunho
+Feijão;Grão que acompanha o arroz de todo dia;1;llm-rascunho
+Fradinho;Feijão claro de olho preto, base do acarajé;2;llm-rascunho
+Arroz;Grão branco de todo prato feito;1;llm-rascunho
+Ovo frito;Vai por cima do bife no prato feito;1;llm-rascunho
+Bife;Fatia de carne frita, presença no prato feito;1;llm-rascunho
+Marmita;Comida levada de casa para o trabalho;1;llm-rascunho
+Quentinha;Refeição pronta vendida em embalagem de alumínio;2;llm-rascunho
+Rodízio;Sistema em que o garçom passa servindo carnes à vontade;1;llm-rascunho
+Boteco;Bar simples de petiscos e cerveja gelada;1;llm-rascunho
+Petisco;Porção pequena servida com a bebida;1;llm-rascunho
+Caipirinha;Drinque de cachaça, limão, açúcar e gelo;1;llm-rascunho
+Cachaça;Aguardente de cana brasileira;1;llm-rascunho
+Pinga;Nome popular da cachaça;1;llm-rascunho
+Quentão;Bebida quente de festa junina com gengibre;2;llm-rascunho
+Garapa;Caldo de cana moída na hora;2;llm-rascunho
+Cajuína;Bebida clarificada de caju, orgulho do Piauí;3;llm-rascunho
+Guaraná;Fruto amazônico que dá nome a refrigerante;1;llm-rascunho
+Chimarrão;Mate quente tomado na cuia, no Sul;1;llm-rascunho
+Tereré;Mate gelado, popular em Mato Grosso do Sul;2;llm-rascunho
+Erva-mate;Planta das folhas do chimarrão;2;llm-rascunho
+Cuia;Recipiente de cabaça do chimarrão;2;llm-rascunho
+Bomba;Canudo de metal do chimarrão;2;llm-rascunho
+Cafezinho;Xícara pequena oferecida a toda visita;1;llm-rascunho
+Pingado;Café com um pouco de leite, na padaria;2;llm-rascunho
+Média;Café com leite na xícara grande, com pão na chapa;2;llm-rascunho
+Pão na chapa;Pão francês tostado com manteiga;2;llm-rascunho
+Pão francês;Pão de casca crocante vendido nas padarias;1;llm-rascunho
+Misto-quente;Sanduíche de presunto e queijo na chapa;1;llm-rascunho
+Bauru;Sanduíche de rosbife, queijo derretido, tomate e pepino;3;llm-rascunho
+Mortadela;Embutido do sanduíche gigante do Mercadão paulistano;2;llm-rascunho
+Pirarucu;Gigante dos rios amazônicos, chamado de bacalhau da Amazônia;2;llm-rascunho
+Tambaqui;Peixe amazônico famoso pela costela assada;2;llm-rascunho
+Sururu;Pequeno marisco das lagoas de Alagoas;3;llm-rascunho
+Caranguejo;Crustáceo que se come com martelinho;1;llm-rascunho
+Siri;Crustáceo da casquinha gratinada;1;llm-rascunho
+Camarão;Crustáceo do bobó e do vatapá;1;llm-rascunho
+Panela de barro;Recipiente tradicional da moqueca capixaba;2;llm-rascunho
+Pilão;Utensílio de madeira para socar grãos;2;llm-rascunho
+Cuscuzeira;Panela de vapor usada para o cuscuz;2;llm-rascunho
+Espeto;Haste onde se assa a carne do churrasco;1;llm-rascunho
+Colher de pau;Utensílio de madeira para mexer panelas;1;llm-rascunho
+Tacho;Panela larga de cobre para doces;2;llm-rascunho
+Gamela;Vasilha de madeira escavada;3;llm-rascunho
+Peneira;Utensílio para separar a farinha grossa da fina;1;llm-rascunho
+Fogão a lenha;Fogão rústico das fazendas mineiras;1;llm-rascunho
+Fogo de chão;Assado de costela em estacas fincadas ao redor da fogueira;3;llm-rascunho
+Farinha;Pó de mandioca que acompanha tudo no Norte;1;llm-rascunho
+Melado;Calda grossa de cana;2;llm-rascunho
+Pinhão;Semente da araucária cozida no inverno;2;llm-rascunho
+Pipoca;Milho estourado, não falta em festa junina;1;llm-rascunho
+Amendoim;Grão do pé de moleque e da paçoca;1;llm-rascunho
+Cumbuca;Tigela rústica de barro ou de cabaça;3;llm-rascunho
+Caju;Fruto cuja castanha fica para fora;1;llm-rascunho
+Jabuticaba;Fruta preta que nasce grudada no tronco;1;llm-rascunho
+Goiaba;Fruta da goiabada;1;llm-rascunho
+Coco;Fruto cuja água é vendida gelada na praia;1;llm-rascunho
