@@ -20,9 +20,16 @@ jobs:
       - name: Dependências (workspace)
         run: flutter pub get
 
-      - name: Código gerado (Riverpod)
+      - name: Código gerado (Riverpod e Drift)
         working-directory: apps/cruzatema
         run: dart run build_runner build -d
+
+      - name: Schema do banco tem snapshot (mudou a tabela? suba o schemaVersion)
+        working-directory: apps/cruzatema
+        run: |
+          dart run drift_dev make-migrations
+          git diff --exit-code -- drift_schemas test/drift
+          test -z "$(git status --porcelain -- drift_schemas test/drift)"
 
       - name: Formatação
         run: dart format --output=none --set-exit-if-changed .

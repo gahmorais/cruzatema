@@ -1,11 +1,11 @@
 import 'package:cruzatema/app/app.dart';
 import 'package:cruzatema/app/ports.dart';
-import 'package:cruzatema/features/play/infrastructure/in_memory_progress_repository.dart';
 import 'package:cruzatema/features/play/presentation/play_screen.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/fakes.dart';
+import 'support/in_memory_progress_repository.dart';
 
 void main() {
   Future<void> pumpApp(WidgetTester tester, FakePuzzleRepository repo) async {

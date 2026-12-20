@@ -1,7 +1,6 @@
 import 'package:cruzatema/app/app.dart';
 import 'package:cruzatema/app/ports.dart';
 import 'package:cruzatema/app/router.dart';
-import 'package:cruzatema/features/play/infrastructure/in_memory_progress_repository.dart';
 import 'package:cruzatema/features/play/presentation/grid_cell.dart';
 import 'package:cruzatema/features/play/presentation/play_screen.dart';
 import 'package:flutter/services.dart';
@@ -10,6 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../support/fakes.dart';
+import '../../../support/in_memory_progress_repository.dart';
 
 Future<ProviderContainer> pumpPlay(WidgetTester tester, String id) async {
   final container = ProviderContainer(

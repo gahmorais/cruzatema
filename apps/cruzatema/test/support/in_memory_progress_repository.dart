@@ -2,7 +2,7 @@ import 'package:crossword_domain/crossword_domain.dart';
 
 /// Keeps progress in memory only.
 ///
-/// Temporary until the Drift repository (phase F5); also used in tests.
+/// Test fake.
 final class InMemoryProgressRepository implements ProgressRepository {
   final _store = <String, PuzzleProgress>{};
 

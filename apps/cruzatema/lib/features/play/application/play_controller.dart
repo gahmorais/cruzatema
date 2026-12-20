@@ -12,22 +12,67 @@ part 'play_controller.g.dart';
 /// saves progress and publishes domain events.
 @riverpod
 class PlayController extends _$PlayController {
-  late Duration _elapsedBefore;
+  /// Play time counted before the current run of the clock.
+  Duration _elapsedBefore = Duration.zero;
   late DateTime _sessionStart;
+  bool _paused = false;
+
+  /// Last progress, saved when the screen closes.
+  PuzzleProgress? _latest;
+
+  /// Whether there is anything worth saving: a stored row or a change.
+  /// Opening a puzzle without playing does not mark it as started.
+  bool _worthSaving = false;
 
   Clock get _clock => ref.read(clockProvider);
 
   @override
   Future<PlayState> build(String puzzleId) async {
+    final repository = ref.watch(progressRepositoryProvider);
+    final clock = ref.watch(clockProvider);
     final puzzle = await ref.watch(puzzleRepositoryProvider).byId(puzzleId);
-    final saved = await ref.watch(progressRepositoryProvider).load(puzzleId);
+    final saved = await repository.load(puzzleId);
     final progress = saved ?? PuzzleProgress(puzzleId: puzzleId);
     _elapsedBefore = progress.elapsed;
-    _sessionStart = _clock.now();
+    _sessionStart = clock.now();
+    _latest = progress;
+    _worthSaving = saved != null;
+    ref.onDispose(() {
+      final latest = _latest;
+      if (latest != null && _worthSaving && !latest.isCompleted) {
+        unawaited(repository.save(latest.copyWith(elapsed: _elapsed(clock))));
+      }
+    });
     if (!progress.isCompleted) {
       ref.read(domainEventBusProvider).publish(PuzzleStarted(puzzleId));
     }
     return PlayState.initial(puzzle, progress);
+  }
+
+  Duration _elapsed(Clock clock) => _paused
+      ? _elapsedBefore
+      : _elapsedBefore + clock.now().difference(_sessionStart);
+
+  /// Stops the clock and saves, for example when the app goes to the
+  /// background.
+  void pause() {
+    final s = _current;
+    if (s == null || _paused) return;
+    _elapsedBefore = _elapsed(_clock);
+    _paused = true;
+    final progress = s.progress.copyWith(elapsed: _elapsedBefore);
+    _latest = progress;
+    state = AsyncData(s.copyWith(progress: progress));
+    if (_worthSaving) {
+      unawaited(ref.read(progressRepositoryProvider).save(progress));
+    }
+  }
+
+  /// Restarts the clock after [pause].
+  void resume() {
+    if (!_paused) return;
+    _sessionStart = _clock.now();
+    _paused = false;
   }
 
   PlayState? get _current {
@@ -36,14 +81,16 @@ class PlayController extends _$PlayController {
   }
 
   /// Progress with the play time counted up to now.
-  PuzzleProgress _timed(PlayState s) => s.progress.copyWith(
-    elapsed: _elapsedBefore + _clock.now().difference(_sessionStart),
-  );
+  PuzzleProgress _timed(PlayState s) =>
+      s.progress.copyWith(elapsed: _elapsed(_clock));
 
   void _apply(PlayState s, ProgressUpdate update, {Position? select}) {
     state = AsyncData(
       s.copyWith(progress: update.progress, selected: select ?? s.selected),
     );
+    if (update.progress == s.progress) return;
+    _latest = update.progress;
+    _worthSaving = true;
     unawaited(ref.read(progressRepositoryProvider).save(update.progress));
     final bus = ref.read(domainEventBusProvider);
     update.events.forEach(bus.publish);

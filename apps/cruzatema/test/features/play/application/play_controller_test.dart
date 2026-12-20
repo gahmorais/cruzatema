@@ -3,11 +3,11 @@ import 'package:cruzatema/app/domain_events.dart';
 import 'package:cruzatema/app/ports.dart';
 import 'package:cruzatema/features/play/application/play_controller.dart';
 import 'package:cruzatema/features/play/application/play_state.dart';
-import 'package:cruzatema/features/play/infrastructure/in_memory_progress_repository.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../support/fakes.dart';
+import '../../../support/in_memory_progress_repository.dart';
 
 const americanasId = 'teste-americanas-001';
 const diretasId = 'teste-diretas-001';
@@ -228,5 +228,74 @@ void main() {
       const CellView(kind: CellKind.block).hashCode,
       const CellView(kind: CellKind.block).hashCode,
     );
+  });
+
+  group('play time and saving', () {
+    test('the clock stops while paused', () async {
+      await open(americanasId);
+      final c = controllerOf(americanasId)..typeLetter('M');
+      clock.current = clock.current.add(const Duration(minutes: 1));
+      c.pause();
+      expect(
+        stateOf(americanasId).progress.elapsed,
+        const Duration(minutes: 1),
+      );
+      await pumpEventQueue();
+      expect(
+        (await progress.load(americanasId))?.elapsed,
+        const Duration(minutes: 1),
+      );
+      clock.current = clock.current.add(const Duration(hours: 1));
+      c
+        ..pause()
+        ..resume();
+      clock.current = clock.current.add(const Duration(seconds: 30));
+      c.typeLetter('A');
+      expect(
+        stateOf(americanasId).progress.elapsed,
+        const Duration(minutes: 1, seconds: 30),
+      );
+      c.resume();
+    });
+
+    test('closing the screen saves the time of a started puzzle', () async {
+      final sub = container.listen(
+        playControllerProvider(americanasId),
+        (_, _) {},
+      );
+      await container.read(playControllerProvider(americanasId).future);
+      controllerOf(americanasId).typeLetter('M');
+      clock.current = clock.current.add(const Duration(minutes: 2));
+      sub.close();
+      await pumpEventQueue();
+      expect(
+        (await progress.load(americanasId))?.elapsed,
+        const Duration(minutes: 2),
+      );
+    });
+
+    test('opening without playing does not create progress', () async {
+      final sub = container.listen(
+        playControllerProvider(americanasId),
+        (_, _) {},
+      );
+      await container.read(playControllerProvider(americanasId).future);
+      clock.current = clock.current.add(const Duration(minutes: 2));
+      controllerOf(americanasId)
+        ..pause()
+        ..resume();
+      sub.close();
+      await pumpEventQueue();
+      expect(await progress.load(americanasId), isNull);
+    });
+
+    test('moving the cursor alone saves nothing', () async {
+      await open(americanasId);
+      controllerOf(americanasId)
+        ..tapCell(const Position(0, 2))
+        ..moveToEntry();
+      await pumpEventQueue();
+      expect(await progress.load(americanasId), isNull);
+    });
   });
 }

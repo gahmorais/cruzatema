@@ -12,17 +12,45 @@ import 'package:ui_kit/ui_kit.dart';
 enum _Action { check, revealLetter, revealEntry }
 
 /// Plays one puzzle: grid, clue bar and keyboard.
-class PlayScreen extends ConsumerWidget {
+class PlayScreen extends ConsumerStatefulWidget {
   /// Creates the screen for [puzzleId].
   const new({required this.puzzleId, super.key});
 
   /// Puzzle to play.
   final String puzzleId;
 
+  @override
+  ConsumerState<PlayScreen> createState() => _PlayScreenState();
+}
+
+class _PlayScreenState extends ConsumerState<PlayScreen> {
   static final _letter = RegExp(r'^[a-zA-Z]$');
 
+  late final AppLifecycleListener _lifecycle;
+
+  String get puzzleId => widget.puzzleId;
+
+  PlayController get _controller =>
+      ref.read(playControllerProvider(puzzleId).notifier);
+
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  void initState() {
+    super.initState();
+    // The clock stops while the app is in the background.
+    _lifecycle = AppLifecycleListener(
+      onHide: () => _controller.pause(),
+      onShow: () => _controller.resume(),
+    );
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final provider = playControllerProvider(puzzleId);
     final controller = ref.read(provider.notifier);
@@ -61,7 +89,7 @@ class PlayScreen extends ConsumerWidget {
           PopupMenuButton<_Action>(
             tooltip: l10n.playActions,
             icon: const Icon(Icons.lightbulb_outline),
-            onSelected: (action) => _onAction(context, ref, action),
+            onSelected: (action) => _onAction(context, action),
             itemBuilder: (context) => [
               PopupMenuItem(
                 value: _Action.check,
@@ -129,11 +157,7 @@ class PlayScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _onAction(
-    BuildContext context,
-    WidgetRef ref,
-    _Action action,
-  ) async {
+  Future<void> _onAction(BuildContext context, _Action action) async {
     final controller = ref.read(playControllerProvider(puzzleId).notifier);
     final denied = AppLocalizations.of(context).playHintDenied;
     final messenger = ScaffoldMessenger.of(context);
