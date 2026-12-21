@@ -1,4 +1,5 @@
 import java.util.Base64
+import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -35,6 +36,29 @@ val admobAppId: String =
             admobSampleAppId
         }
 
+// Play Store upload key, read from android/key.properties (outside git;
+// template in android/key.properties.example). Without the file, release
+// builds are signed with the debug key for local testing; a build with real
+// ad units (a store build) requires it.
+val keyProperties: Properties? =
+    rootProject.file("key.properties").takeIf { it.exists() }?.let { file ->
+        Properties().apply { file.inputStream().use { load(it) } }
+    }
+if (keyProperties != null) {
+    val missing =
+        listOf("storeFile", "storePassword", "keyAlias", "keyPassword")
+            .filter { keyProperties.getProperty(it).isNullOrBlank() }
+    if (missing.isNotEmpty()) {
+        throw GradleException("android/key.properties is missing: ${missing.joinToString()}")
+    }
+    val storeFile = rootProject.file(keyProperties.getProperty("storeFile"))
+    if (!storeFile.exists()) {
+        throw GradleException("Keystore not found: $storeFile")
+    }
+} else if (admobUnitsGiven) {
+    throw GradleException("Store build (ad units given) without android/key.properties")
+}
+
 android {
     namespace = "br.com.geasoftware.cruzatema"
     compileSdk = flutter.compileSdkVersion
@@ -46,7 +70,6 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "br.com.geasoftware.cruzatema"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
@@ -61,11 +84,20 @@ android {
         manifestPlaceholders["admobAppId"] = admobAppId
     }
 
+    signingConfigs {
+        if (keyProperties != null) {
+            create("upload") {
+                storeFile = rootProject.file(keyProperties.getProperty("storeFile"))
+                storePassword = keyProperties.getProperty("storePassword")
+                keyAlias = keyProperties.getProperty("keyAlias")
+                keyPassword = keyProperties.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName(if (keyProperties != null) "upload" else "debug")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",

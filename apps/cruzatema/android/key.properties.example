@@ -1,0 +1,8 @@
+# Copy to android/key.properties (outside git) and fill in.
+# storeFile is relative to android/ or absolute. Keep the keystore outside
+# the repository and back it up with its passwords: it is the Play Store
+# upload key (Play App Signing keeps the final signing key).
+storeFile=/home/<user>/.android-keys/cruzatema-upload.jks
+storePassword=
+keyAlias=upload
+keyPassword=

@@ -26,3 +26,7 @@ apps/cruzatema/lib/l10n/gen/
 
 # Código gerado (build_runner); o CI gera antes de analisar
 *.g.dart
+
+# Real build environments (AdMob ids): only the template is versioned.
+apps/cruzatema/env/*.json
+!apps/cruzatema/env/example.json
