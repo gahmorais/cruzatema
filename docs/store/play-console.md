@@ -12,6 +12,7 @@ seção 3 da política.
 - **Tags:** palavras cruzadas, quebra-cabeça de palavras, jogos offline
 - **E-mail de contato:** {{EMAIL}} · **Site:** https://geasoftware.com.br (é o domínio do `app-ads.txt`)
 - **Política de privacidade:** https://geasoftware.com.br/cruzatema/privacidade
+- **Imagens:** ícone `docs/store/play-icon-512.png`, recurso gráfico `docs/store/feature_graphic_1024x500.png`, screenshots de celular em `docs/store/screenshots/android_phone/` (1080×2160). Todos saem de `tool/app_icon/make_icons.py`, menos os screenshots.
 
 ### Descrição completa (até 4.000)
 
