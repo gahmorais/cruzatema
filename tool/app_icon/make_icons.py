@@ -196,7 +196,7 @@ def export():
 
 def feature_graphic():
     """Play Store feature graphic (1024x500): the icon card, the name and
-    the themes on the brand green."""
+    the tagline on the brand green."""
     image = Image.new("RGBA", (1024, 500), BRAND + (255,))
     icon = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
     grid(icon, span=SIZE * 0.92)
@@ -205,10 +205,9 @@ def feature_graphic():
     draw = ImageDraw.Draw(image)
     title = ImageFont.truetype(LETTER_FONT, 92)
     subtitle = ImageFont.truetype(f"{FONTS}/Roboto-Medium.ttf", 40)
-    small = ImageFont.truetype(f"{FONTS}/Roboto-Regular.ttf", 30)
-    draw.text((490, 150), "CruzaTema", font=title, fill=WHITE)
-    draw.text((494, 262), "Palavras cruzadas por tema", font=subtitle, fill=ACTIVE)
-    draw.text((494, 326), "Brasil · Culinária · Fauna e flora", font=small, fill=(0xD8, 0xF0, 0xE7))
+    # No theme names: the image stays valid as themes are added.
+    draw.text((490, 180), "CruzaTema", font=title, fill=WHITE)
+    draw.text((494, 292), "Palavras cruzadas por tema", font=subtitle, fill=ACTIVE)
     return image.convert("RGB")
 
 
