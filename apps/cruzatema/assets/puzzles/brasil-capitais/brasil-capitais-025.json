@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil-capitais-025",
+  "theme": "brasil-capitais",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GUAIBA",
+      "clue": "Lago às margens de Porto Alegre"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "FLORIANOPOLIS",
+      "clue": "Capital de Santa Catarina"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "PAODEACUCAR",
+      "clue": "Morro carioca com bondinho"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "MACAPAENSE",
+      "clue": "Quem nasce em Macapá"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 10,
+      "col": 3,
+      "answer": "PALMENSE",
+      "clue": "Quem nasce em Palmas"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 12,
+      "col": 3,
+      "answer": "VITORIENSE",
+      "clue": "Quem nasce em Vitória, no Espírito Santo"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "LUDOVICENSE",
+      "clue": "Quem nasce em São Luís"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 11,
+      "answer": "CAPIBARIBE",
+      "clue": "Rio que corta o Recife"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RIOBRANCO",
+      "clue": "Capital do Acre"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 2,
+      "col": 0,
+      "answer": "UF",
+      "clue": "Sigla de unidade federativa"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ACRE",
+      "clue": "Estado do Norte que faz fronteira com Peru e Bolívia"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "TCHE",
+      "clue": "Vocativo típico do gaúcho"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "answer": "AMAPA",
+      "clue": "Estado cortado pela linha do Equador, com capital em Macapá"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 8,
+      "col": 4,
+      "answer": "PIAUI",
+      "clue": "Estado nordestino cuja capital é Teresina"
+    }
+  ]
+}

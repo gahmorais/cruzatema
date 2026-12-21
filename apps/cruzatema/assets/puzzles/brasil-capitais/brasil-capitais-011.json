@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil-capitais-011",
+  "theme": "brasil-capitais",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 7,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "CATARINENSE",
+      "clue": "Quem nasce em Santa Catarina"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "GO",
+      "clue": "Sigla de Goiás"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "SERGIPE",
+      "clue": "Menor estado brasileiro em área"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "TCHE",
+      "clue": "Vocativo típico do gaúcho"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "NEGRO",
+      "clue": "Rio de águas escuras que encontra o Solimões perto de Manaus"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "AC",
+      "clue": "Sigla do Acre"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "MA",
+      "clue": "Sigla do Maranhão"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "RN",
+      "clue": "Sigla do Rio Grande do Norte"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "MS",
+      "clue": "Sigla de Mato Grosso do Sul"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AM",
+      "clue": "Sigla do Amazonas"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "RECIFE",
+      "clue": "Capital de Pernambuco"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ES",
+      "clue": "Sigla do Espírito Santo"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "CE",
+      "clue": "Sigla do Ceará"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 3,
+      "col": 10,
+      "answer": "OXE",
+      "clue": "Interjeição de espanto no Nordeste"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "SE",
+      "clue": "Sigla de Sergipe"
+    },
+    {
+      "id": "d13",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "RO",
+      "clue": "Sigla de Rondônia"
+    },
+    {
+      "id": "d14",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TO",
+      "clue": "Sigla do Tocantins"
+    }
+  ]
+}

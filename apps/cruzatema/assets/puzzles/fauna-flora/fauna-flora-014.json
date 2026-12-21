@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-014",
+  "theme": "fauna-flora",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "ORQUIDEA",
+      "clue": "Flor delicada muito cultivada"
+    },
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "MANGUE",
+      "clue": "Vegetação das áreas alagadas pela maré"
+    },
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "BURITI",
+      "clue": "Palmeira das veredas do cerrado"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "GATODOMATO",
+      "clue": "Pequeno felino pintado das matas brasileiras"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "PERERECA",
+      "clue": "Anfíbio pequeno que gruda nas paredes"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "AROEIRA",
+      "clue": "Árvore de madeira dura e frutinhos vermelhos"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "TUCUNARE",
+      "clue": "Peixe amazônico com mancha em forma de olho no rabo"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "OURICO",
+      "clue": "Roedor coberto de espinhos que vive nas árvores"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MICOLEAO",
+      "clue": "Macaquinho de juba dourada da Mata Atlântica"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CANARIO",
+      "clue": "Passarinho amarelo de canto bonito"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "LONTRA",
+      "clue": "Mamífero nadador de pelo marrom e cauda achatada"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "answer": "PACA",
+      "clue": "Roedor noturno de pelo marrom com pintas brancas"
+    }
+  ]
+}

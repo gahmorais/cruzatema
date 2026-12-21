@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-005",
+  "theme": "fauna-flora",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 8,
+  "height": 8,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "PENA",
+      "clue": "Cobre o corpo das aves"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "IPE",
+      "clue": "Árvore de floradas amarelas, roxas ou brancas"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "ANTA",
+      "clue": "Maior mamífero terrestre do Brasil, de focinho em tromba"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BEMTEVI",
+      "clue": "Ave de peito amarelo que parece dizer o próprio nome"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "TUCANO",
+      "clue": "Ave de bico enorme e colorido"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "RAIZ",
+      "clue": "Prende a planta ao solo"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "EMA",
+      "clue": "Maior ave brasileira, que não voa"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SEMENTE",
+      "clue": "Dá origem a uma nova planta"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GAVIAO",
+      "clue": "Ave de rapina de bico curvo"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "TOCA",
+      "clue": "Abrigo cavado por um animal"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-001",
+  "theme": "fauna-flora",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 9,
+  "height": 8,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "answer": "PENA",
+      "clue": "Cobre o corpo das aves"
+    },
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "SAGUI",
+      "clue": "Macaquinho de tufos nas orelhas"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "CASCAVEL",
+      "clue": "Serpente venenosa com chocalho na cauda"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SABIA",
+      "clue": "Ave símbolo nacional, de canto famoso"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "RAIZ",
+      "clue": "Prende a planta ao solo"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "EMA",
+      "clue": "Maior ave brasileira, que não voa"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "TAMANDUA",
+      "clue": "Come formigas e cupins com a língua comprida"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "PICAPAU",
+      "clue": "Ave que bate o bico no tronco das árvores"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "ABELHA",
+      "clue": "Inseto que produz mel"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "IPE",
+      "clue": "Árvore de floradas amarelas, roxas ou brancas"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "RA",
+      "clue": "Anfíbio de pele lisa e pernas longas"
+    }
+  ]
+}

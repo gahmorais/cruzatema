@@ -41,4 +41,6 @@ flutter:
   # (test/content_test.dart fails otherwise).
   assets:
     - assets/puzzles/
-    - assets/puzzles/frutas/
+    - assets/puzzles/brasil-capitais/
+    - assets/puzzles/culinaria-brasileira/
+    - assets/puzzles/fauna-flora/

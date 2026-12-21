@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil-capitais-005",
+  "theme": "brasil-capitais",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 9,
+  "height": 9,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BAIANO",
+      "clue": "Quem nasce na Bahia"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "RIO",
+      "clue": "Forma curta de chamar a Cidade Maravilhosa"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "OLINDA",
+      "clue": "Cidade histórica vizinha do Recife"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "AXE",
+      "clue": "Ritmo do carnaval de Salvador"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "RS",
+      "clue": "Sigla do Rio Grande do Sul"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BAHIA",
+      "clue": "Estado do acarajé e do axé, com capital em Salvador"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "UAI",
+      "clue": "Interjeição típica dos mineiros"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "PARANA",
+      "clue": "Estado das Cataratas do Iguaçu, com capital em Curitiba"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "FORTALEZA",
+      "clue": "Capital do Ceará"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "SAOPAULO",
+      "clue": "Estado mais populoso do país, que tem o mesmo nome da capital"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "GOIAS",
+      "clue": "Estado do Centro-Oeste cuja capital é Goiânia"
+    }
+  ]
+}

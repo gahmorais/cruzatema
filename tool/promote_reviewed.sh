@@ -48,4 +48,4 @@ for theme in "$@"; do
   fi
   echo "$theme: $promoted promoted to words/, $remaining left in drafts/"
 done
-echo "Next: cd tools/crossword-gen && go run ./cmd/crossword-gen --dataset ../../dataset --out \"\$(mktemp -d)\""
+echo "Next: generate the puzzles into the app (cd tools/crossword-gen && go run ./cmd/crossword-gen --dataset ../../dataset --out ../../apps/cruzatema/assets/puzzles --seed 42)"
