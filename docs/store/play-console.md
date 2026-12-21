@@ -43,7 +43,7 @@ O CruzaTema é gratuito, com anúncios. Para jogar sem anúncios e ganhar 3 dica
 
 - **Público-alvo:** 18 anos ou mais (decisão de 2026-12-20). Não é direcionado a crianças; fica fora da Política para Famílias.
 - **Anúncios:** sim, contém anúncios.
-- **Classificação de conteúdo (IARC):** jogo de palavras sem violência, sexo, linguagem imprópria, drogas, jogos de azar ou interação entre usuários. Compras no app: sim. Deve dar **Livre**.
+- **Classificação de conteúdo (IARC):** jogo de palavras sem violência, sexo, linguagem imprópria, jogos de azar ou interação entre usuários. Compras de bens digitais: sim (sem itens aleatórios nem moeda virtual). **Referências a álcool: sim** — o tema de culinária tem cachaça, pinga, caipirinha, quentão, e as dicas de boteco (cerveja) e sagu (vinho). Com isso, a classificação no Brasil deu **14 anos** (2026-12-20).
 - **Acesso ao app:** todo o app funciona sem login.
 - **Apps governamentais / financeiros / saúde / notícias:** não.
 - **ID de publicidade:** sim, usado para publicidade (SDK do AdMob).
