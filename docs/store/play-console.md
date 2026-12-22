@@ -7,12 +7,15 @@ seção 3 da política.
 ## Ficha da loja
 
 - **Nome do app (30):** CruzaTema: Palavras Cruzadas
-- **Descrição curta (80):** Palavras cruzadas por tema: Brasil, culinária, fauna e flora. Funciona offline.
 - **Categoria:** Jogos → Palavras
 - **Tags:** palavras cruzadas, quebra-cabeça de palavras, jogos offline
 - **E-mail de contato:** {{EMAIL}} · **Site:** https://geasoftware.com.br (é o domínio do `app-ads.txt`)
 - **Política de privacidade:** https://geasoftware.com.br/cruzatema/privacidade
-- **Imagens:** ícone `docs/store/play-icon-512.png`, recurso gráfico `docs/store/feature_graphic_1024x500.png`, screenshots de celular em `docs/store/screenshots/android_phone/` (1080×2160). Todos saem de `tool/app_icon/make_icons.py`, menos os screenshots.
+- **Imagens:** ícone `docs/store/play-icon-512.png`, recurso gráfico `docs/store/feature_graphic_1024x500.png`, screenshots de celular em `docs/store/screenshots/android_phone/` (1080×1920, 9:16). Todos saem de `tool/app_icon/make_icons.py`, menos os screenshots.
+
+### Breve descrição (até 80)
+
+Palavras cruzadas por tema: Brasil, ciência, futebol, cinema e mais. Offline.
 
 ### Descrição completa (até 4.000)
 
@@ -23,6 +26,10 @@ Cada tema reúne puzzles com dicas escritas e revisadas por nós, com cuidado de
 • Brasil: capitais, estados, siglas, gentílicos e cartões-postais
 • Culinária brasileira: pratos, doces, ingredientes e utensílios de norte a sul
 • Fauna e flora: bichos e plantas dos nossos biomas
+• Ciência: química, física, biologia e os cientistas que fizeram história
+• Espaço sideral: planetas, estrelas, constelações e a corrida espacial
+• Futebol: posições, regras, dribles e o vocabulário da bola
+• Cinema: gêneros, bastidores, festivais e o cinema brasileiro
 
 Dois jeitos de jogar:
 • Americanas: a grade numerada com a lista de dicas
