@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "cinema-013",
+  "theme": "cinema",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 0,
+      "col": 8,
+      "answer": "SET",
+      "clue": "Local onde se filma"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "CREDITOS",
+      "clue": "Lista de nomes no fim do filme"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "ESTREIA",
+      "clue": "Primeiro dia de exibição"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TRILOGIA",
+      "clue": "Série de três filmes"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "CORTE",
+      "clue": "Passagem seca de um plano para outro"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "ROLO",
+      "clue": "Carretel onde se enrola o filme"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "EPICO",
+      "clue": "Filme grandioso, com batalhas e multidões"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "CENSURA",
+      "clue": "Corte ou proibição imposta a um filme"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "CINECLUBE",
+      "clue": "Grupo que exibe e debate filmes"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "MONTAGEM",
+      "clue": "Etapa de juntar os planos na ordem certa"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "TOMADA",
+      "clue": "Cada vez que se filma uma cena"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "CENARIO",
+      "clue": "Ambiente montado onde se filma"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "answer": "CACHE",
+      "clue": "Pagamento do ator pelo trabalho"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 7,
+      "col": 10,
+      "answer": "ZOOM",
+      "clue": "Aproximação da imagem pela lente"
+    }
+  ]
+}

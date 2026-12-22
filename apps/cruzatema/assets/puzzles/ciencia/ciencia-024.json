@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "id": "ciencia-024",
+  "theme": "ciencia",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "MENDEL",
+      "clue": "Monge que descobriu as leis da hereditariedade cruzando ervilhas"
+    },
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 1,
+      "col": 9,
+      "answer": "AGUA",
+      "clue": "Substância de fórmula H2O"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "OSMOSE",
+      "clue": "Passagem de água por uma membrana, do meio menos para o mais concentrado"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "answer": "MOL",
+      "clue": "Unidade de quantidade de matéria"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 3,
+      "col": 9,
+      "answer": "GELO",
+      "clue": "Água em estado sólido"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "SUBLIMACAO",
+      "clue": "Passagem direta do sólido para o gás"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "GASCARBONICO",
+      "clue": "CO2, liberado na respiração e nas queimadas"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "MICROBIOLOGIA",
+      "clue": "Estudo de bactérias, vírus e fungos"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 12,
+      "col": 1,
+      "answer": "OSWALDOCRUZ",
+      "clue": "Sanitarista que dá nome à fundação de pesquisa do Rio de Janeiro"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "MISTURA",
+      "clue": "Junção de substâncias que não reagem entre si"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "DESTILACAO",
+      "clue": "Separação de líquidos por evaporação e condensação"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "answer": "VAPOR",
+      "clue": "Água em estado gasoso"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ALGORITMO",
+      "clue": "Sequência de passos para resolver um problema"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "MICROSCOPIO",
+      "clue": "Instrumento para ver o que é pequeno demais a olho nu"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 5,
+      "col": 11,
+      "answer": "FOSSIL",
+      "clue": "Resto de ser vivo preservado em rocha"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 8,
+      "col": 1,
+      "answer": "ZINCO",
+      "clue": "Metal que reveste o aço galvanizado"
+    }
+  ]
+}

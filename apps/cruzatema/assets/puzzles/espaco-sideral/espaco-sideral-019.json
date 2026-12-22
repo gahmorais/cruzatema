@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "id": "espaco-sideral-019",
+  "theme": "espaco-sideral",
+  "format": "diretas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 15,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d1",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d4",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a3",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a5",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d6",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d7",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a8",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a9",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d10",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a11",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a12",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "REENTRADA",
+      "clue": "Volta da nave à atmosfera da Terra"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "SPUTNIK",
+      "clue": "Primeiro satélite artificial, lançado em 1957"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ASTEROIDE",
+      "clue": "Pequeno corpo rochoso que orbita o Sol"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "POLARIS",
+      "clue": "Estrela Polar, que indica o norte"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 12,
+      "col": 2,
+      "answer": "MINGUANTE",
+      "clue": "Fase em que a parte iluminada da Lua diminui"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 14,
+      "col": 2,
+      "answer": "MODULO",
+      "clue": "Parte de uma nave, como o lunar da Apollo"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PROPULSAO",
+      "clue": "Força que empurra o foguete"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GANIMEDES",
+      "clue": "Maior lua do Sistema Solar"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ASTROFISICA",
+      "clue": "Ramo que estuda a física das estrelas e das galáxias"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "METEORITO",
+      "clue": "Rocha espacial que chega até o chão"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "COROA",
+      "clue": "Camada externa e brilhante do Sol, visível no eclipse total"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 11,
+      "col": 10,
+      "answer": "WEBB",
+      "clue": "Telescópio espacial lançado em 2021, sucessor do Hubble"
+    }
+  ]
+}

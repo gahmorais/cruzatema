@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "id": "espaco-sideral-011",
+  "theme": "espaco-sideral",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "EUROPA",
+      "clue": "Lua de Júpiter com um oceano sob o gelo"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "TITA",
+      "clue": "Maior lua de Saturno, com atmosfera densa"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "NETUNO",
+      "clue": "Planeta mais distante do Sol"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ASTEROIDE",
+      "clue": "Pequeno corpo rochoso que orbita o Sol"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "ANEL",
+      "clue": "Faixa de gelo e rocha em volta de Saturno"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "TOURO",
+      "clue": "Constelação do zodíaco com as Plêiades"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 10,
+      "col": 6,
+      "answer": "COROA",
+      "clue": "Camada externa e brilhante do Sol, visível no eclipse total"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "LUNETA",
+      "clue": "Telescópio simples, feito de lentes"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "IO",
+      "clue": "Lua de Júpiter cheia de vulcões ativos"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PONTES",
+      "clue": "Sobrenome de Marcos, o primeiro astronauta brasileiro"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TRAJE",
+      "clue": "Roupa pressurizada do astronauta"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "LAIKA",
+      "clue": "Cadela soviética que orbitou a Terra em 1957"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "SIRIUS",
+      "clue": "Estrela mais brilhante do céu noturno"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "answer": "MARTE",
+      "clue": "Planeta vermelho"
+    },
+    {
+      "id": "d13",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "EIXO",
+      "clue": "Linha imaginária em torno da qual o planeta gira"
+    }
+  ]
+}

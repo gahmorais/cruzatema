@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "futebol-005",
+  "theme": "futebol",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 9,
+  "height": 9,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "BOLA",
+      "clue": "Objeto chutado pelos jogadores"
+    },
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "REDE",
+      "clue": "Malha presa atrás da meta"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "EXPULSAO",
+      "clue": "Saída do jogador depois do vermelho"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "APITO",
+      "clue": "Instrumento do juiz"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GOL",
+      "clue": "Bola na rede, objetivo do jogo"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "BARREIRA",
+      "clue": "Jogadores lado a lado para bloquear a cobrança de falta"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "MEIA",
+      "clue": "Jogador de criação no meio de campo"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ESTADIO",
+      "clue": "Local dos jogos, com arquibancadas"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "CAPITAO",
+      "clue": "Líder do time em campo"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "CALCAO",
+      "clue": "Short do uniforme"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "COPA",
+      "clue": "Torneio disputado em jogos eliminatórios"
+    }
+  ]
+}

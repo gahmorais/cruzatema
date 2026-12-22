@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "id": "futebol-009",
+  "theme": "futebol",
+  "format": "diretas",
+  "difficulty": 1,
+  "width": 11,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d1",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d3",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a2",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a4",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d6",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a5",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d8",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a7",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d9",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d11",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a10",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a12",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a13",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "CAMISA",
+      "clue": "Peça do uniforme com o número nas costas"
+    },
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "FUTSAL",
+      "clue": "Futebol de quadra, com cinco por time"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "TECNICO",
+      "clue": "Quem escala e comanda o time"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "EXPULSAO",
+      "clue": "Saída do jogador depois do vermelho"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MATAMATA",
+      "clue": "Fase eliminatória, em que quem perde sai"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 12,
+      "col": 1,
+      "answer": "TETRA",
+      "clue": "Título do Brasil em 1994, o quarto"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 12,
+      "col": 7,
+      "answer": "TACA",
+      "clue": "Troféu da conquista"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BICICLETA",
+      "clue": "Chute acrobático de costas, com o corpo no ar"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CLUBE",
+      "clue": "Associação que mantém um time"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SELECAO",
+      "clue": "Time que representa o país"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "CALCAO",
+      "clue": "Short do uniforme"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "PLACAR",
+      "clue": "Marcador de gols do jogo"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 8,
+      "col": 10,
+      "answer": "FALTA",
+      "clue": "Infração cometida contra o adversário"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 9,
+      "col": 8,
+      "answer": "AREA",
+      "clue": "Região retangular em frente ao gol"
+    }
+  ]
+}

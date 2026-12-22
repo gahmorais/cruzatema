@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "espaco-sideral-001",
+  "theme": "espaco-sideral",
+  "format": "americanas",
+  "difficulty": 1,
+  "width": 8,
+  "height": 9,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "SOL",
+      "clue": "Estrela no centro do nosso sistema planetário"
+    },
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "answer": "MARE",
+      "clue": "Subida e descida do mar causada pela Lua"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "CRATERA",
+      "clue": "Buraco formado pelo impacto de um meteorito"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "UNIVERSO",
+      "clue": "Tudo o que existe: matéria, energia, espaço e tempo"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "NETUNO",
+      "clue": "Planeta mais distante do Sol"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "LUA",
+      "clue": "Satélite natural da Terra"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "AURORA",
+      "clue": "Luz colorida que aparece no céu perto dos polos"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "COMETA",
+      "clue": "Astro de gelo e poeira que forma uma cauda perto do Sol"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "NAVE",
+      "clue": "Veículo espacial"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "VENUS",
+      "clue": "Planeta mais quente do Sistema Solar, a estrela-d'alva"
+    }
+  ]
+}

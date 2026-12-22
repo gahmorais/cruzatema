@@ -45,3 +45,7 @@ flutter:
     - assets/puzzles/brasil-capitais/
     - assets/puzzles/culinaria-brasileira/
     - assets/puzzles/fauna-flora/
+    - assets/puzzles/ciencia/
+    - assets/puzzles/espaco-sideral/
+    - assets/puzzles/futebol/
+    - assets/puzzles/cinema/
