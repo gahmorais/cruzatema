@@ -35,7 +35,12 @@ class PlayController extends _$PlayController {
     final clock = ref.watch(clockProvider);
     final puzzle = await ref.watch(puzzleRepositoryProvider).byId(puzzleId);
     final saved = await repository.load(key);
-    final progress = saved ?? PuzzleProgress(puzzleId: puzzleId);
+    var progress = saved ?? PuzzleProgress(puzzleId: puzzleId);
+    // Wrong marks are not saved: a grid left full of letters but unsolved
+    // gets them back on opening, so the player sees what to fix.
+    if (!progress.isCompleted && isFilled(puzzle, progress)) {
+      progress = const CheckPuzzle()(puzzle, progress).progress;
+    }
     _elapsedBefore = progress.elapsed;
     _sessionStart = clock.now();
     _latest = progress;
@@ -51,7 +56,22 @@ class PlayController extends _$PlayController {
     if (!progress.isCompleted) {
       ref.read(domainEventBusProvider).publish(PuzzleStarted(puzzleId));
     }
-    return PlayState.initial(puzzle, progress);
+    final initial = PlayState.initial(puzzle, progress);
+    return _atFirstWrong(initial) ?? initial;
+  }
+
+  /// [s] with the selection on its first wrong letter, if the grid is full
+  /// with errors; otherwise null.
+  PlayState? _atFirstWrong(PlayState s) {
+    if (!s.isFilledWithErrors) return null;
+    final first = s.puzzle.letterPositions
+        .where(s.progress.wrong.contains)
+        .firstOrNull;
+    if (first == null) return null;
+    final direction = s.puzzle.entryAt(first, s.direction) != null
+        ? s.direction
+        : s.direction.other;
+    return s.copyWith(selected: first, direction: direction);
   }
 
   Duration _elapsed(Clock clock) => _paused
@@ -94,9 +114,14 @@ class PlayController extends _$PlayController {
       s.progress.copyWith(elapsed: _elapsed(_clock));
 
   void _apply(PlayState s, ProgressUpdate update, {Position? select}) {
-    state = AsyncData(
-      s.copyWith(progress: update.progress, selected: select ?? s.selected),
+    final next = s.copyWith(
+      progress: update.progress,
+      selected: select ?? s.selected,
     );
+    // A letter written in a full grid that is still wrong somewhere: go to
+    // the first wrong letter instead of the next entry.
+    final letterChanged = !identical(update.progress.filled, s.progress.filled);
+    state = AsyncData(letterChanged ? _atFirstWrong(next) ?? next : next);
     if (update.progress == s.progress) return;
     _latest = update.progress;
     _worthSaving = true;

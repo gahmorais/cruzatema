@@ -130,6 +130,10 @@ final class PlayState {
   /// Whether the puzzle was solved.
   bool get isCompleted => progress.isCompleted;
 
+  /// Whether every square is filled but the puzzle is not solved: some
+  /// letters are wrong (and marked).
+  bool get isFilledWithErrors => !isCompleted && isFilled(puzzle, progress);
+
   /// Returns a copy with the given fields replaced.
   PlayState copyWith({
     PuzzleProgress? progress,

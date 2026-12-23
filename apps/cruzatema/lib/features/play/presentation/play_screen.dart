@@ -73,6 +73,19 @@ class _PlayScreenState extends ConsumerState<PlayScreen> {
       }
     });
 
+    // Also on opening a puzzle saved full but unsolved: the value is false
+    // while it loads.
+    ref.listen(provider.select((s) => s.value?.isFilledWithErrors ?? false), (
+      previous,
+      filledWithErrors,
+    ) {
+      if (previous == false && filledWithErrors) {
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(l10n.playFilledWithErrors)));
+      }
+    });
+
     final size = ref.watch(
       provider.select(
         (s) => s.whenData((v) => (v.puzzle.grid.width, v.puzzle.grid.height)),

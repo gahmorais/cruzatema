@@ -73,6 +73,10 @@
   "@playCheckEntry": {
     "description": "Marca as letras erradas da palavra ativa."
   },
+  "playFilledWithErrors": "A grade está completa, mas há letras erradas. Elas estão marcadas em vermelho.",
+  "@playFilledWithErrors": {
+    "description": "Aviso quando a última casa é preenchida e o puzzle não está resolvido."
+  },
   "playRevealLetter": "Revelar letra",
   "@playRevealLetter": {
     "description": "Dica: revela a letra selecionada."

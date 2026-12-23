@@ -111,6 +111,25 @@ void main() {
     expect(find.byType(PlayScreen), findsNothing);
   });
 
+  testWidgets('a full grid with errors says so instead of finishing', (
+    tester,
+  ) async {
+    await pumpPlay(tester, 'teste-americanas-001');
+    for (final letter in 'MARUVAEX'.split('')) {
+      await tester.tap(find.text(letter).last);
+      await tester.pump();
+    }
+    await tester.pumpAndSettle();
+    expect(find.text('Parabéns!'), findsNothing);
+    expect(
+      find.text(
+        'A grade está completa, mas há letras erradas. '
+        'Elas estão marcadas em vermelho.',
+      ),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('hints come from the menu', (tester) async {
     await pumpPlay(tester, 'teste-americanas-001');
     await tester.tap(find.byTooltip('Ajuda'));

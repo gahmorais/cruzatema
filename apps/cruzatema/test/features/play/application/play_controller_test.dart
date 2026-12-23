@@ -168,6 +168,46 @@ void main() {
     expect(stateOf(americanasId).progress, s.progress);
   });
 
+  test('a full grid with errors marks them and goes to the first', () async {
+    await open(americanasId);
+    final c = controllerOf(americanasId);
+    'MARUVAEX'.split('').forEach(c.typeLetter);
+    var s = stateOf(americanasId);
+    expect(s.isCompleted, isFalse);
+    expect(s.isFilledWithErrors, isTrue);
+    expect(s.progress.wrong, hasLength(1));
+    expect(s.selected, s.progress.wrong.single);
+    // Fixing the letter solves the puzzle.
+    c.typeLetter(s.puzzle.solutionAt(s.selected));
+    s = stateOf(americanasId);
+    expect(s.isCompleted, isTrue);
+    expect(s.isFilledWithErrors, isFalse);
+  });
+
+  test('a saved full grid with errors opens with them marked', () async {
+    await progress.save(
+      const ProgressKey.puzzle(americanasId),
+      PuzzleProgress(
+        puzzleId: americanasId,
+        filled: {
+          const Position(0, 0): 'M',
+          const Position(0, 1): 'A',
+          const Position(0, 2): 'R',
+          const Position(1, 0): 'E',
+          const Position(1, 2): 'U',
+          const Position(2, 0): 'U',
+          const Position(2, 1): 'X',
+          const Position(2, 2): 'A',
+        },
+      ),
+    );
+    final s = await open(americanasId);
+    expect(s.isFilledWithErrors, isTrue);
+    expect(s.progress.wrong, {const Position(2, 1)});
+    expect(s.selected, const Position(2, 1));
+    expect(s.activeEntry.answer.value, 'UVA');
+  });
+
   test('check marks wrong letters of the active entry', () async {
     await open(americanasId);
     controllerOf(americanasId)

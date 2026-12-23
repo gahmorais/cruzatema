@@ -20,13 +20,15 @@ export 'src/ports/progress_repository.dart';
 export 'src/ports/puzzle_repository.dart';
 export 'src/ports/random_source.dart';
 export 'src/usecases/check_entry.dart';
+export 'src/usecases/check_puzzle.dart';
 export 'src/usecases/clear_cell.dart';
 export 'src/usecases/compute_daily_streak.dart';
 export 'src/usecases/compute_progress.dart';
 export 'src/usecases/fill_cell.dart';
 export 'src/usecases/get_daily_puzzle.dart';
 export 'src/usecases/navigation.dart';
-export 'src/usecases/progress_update.dart' show ProgressUpdate, isSolved;
+export 'src/usecases/progress_update.dart'
+    show ProgressUpdate, isFilled, isSolved;
 export 'src/usecases/reveal_entry.dart';
 export 'src/usecases/reveal_letter.dart';
 export 'src/util/fnv.dart';
