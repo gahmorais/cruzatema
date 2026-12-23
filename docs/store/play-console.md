@@ -80,6 +80,8 @@ Não declarar: informações pessoais, financeiras (a compra é processada pelo 
 - **Nome:** Remover anúncios
 - **Descrição:** Jogue sem anúncios e ganhe 3 dicas grátis por dia. Compra única.
 - **Preço:** R$ 14,90 (decisão de 2026-12-19)
+- **Ícone:** `docs/store/product-remove-ads-512.png` (megafone riscado; PNG 32 bits, 512×512, sem texto, como pede a Play Console). Sai de `tool/app_icon/make_icons.py`.
+- **Opção de compra:** tipo Comprar, marcada como compatível com versões anteriores (o plugin `in_app_purchase` consulta o produto do jeito antigo).
 
 ## AdMob
 

@@ -58,6 +58,8 @@ GRID = [
 SIZE = 1024
 PLAY = "docs/store/play-icon-512.png"
 FEATURE = "docs/store/feature_graphic_1024x500.png"
+PRODUCT = "docs/store/product-remove-ads-512.png"
+MEGAPHONE = 0xF614  # Icons.campaign_rounded
 APP = "apps/cruzatema"
 BRANDING = f"{APP}/assets/branding"
 RES = f"{APP}/android/app/src/main/res"
@@ -159,6 +161,7 @@ def export():
     save(mono, f"{BRANDING}/monochrome_1024.png", SIZE)
     save(full, PLAY, 512)
     feature_graphic().save(FEATURE, optimize=True)
+    save(product_icon(), PRODUCT, 512)
 
     for density, scale in [("mdpi", 1), ("hdpi", 1.5), ("xhdpi", 2),
                            ("xxhdpi", 3), ("xxxhdpi", 4)]:
@@ -192,6 +195,26 @@ def export():
         scale = int(image["scale"].rstrip("x"))
         save(full, f"{IOS}/{image['filename']}", round(points * scale))
     print("icons exported")
+
+
+def product_icon():
+    """Icon of the remove_ads product (Play Console, 32-bit PNG, 1:1): a
+    megaphone crossed out, centered so the hexagon mask of the purchase
+    sheet does not cut it. No text, as the Play Console asks."""
+    image = Image.new("RGBA", (SIZE, SIZE), BACKGROUND + (255,))
+    draw = ImageDraw.Draw(image)
+    icon = ImageFont.truetype(ICON_FONT, int(SIZE * 0.62))
+    center = (SIZE / 2, SIZE / 2)
+    draw.text(center, chr(MEGAPHONE), font=icon, fill=BRAND, anchor="mm")
+    # The slash, with a gap in the background color so it reads over the
+    # megaphone.
+    a, b = SIZE * 0.24, SIZE * 0.76
+    draw.line([(a, a), (b, b)], fill=BACKGROUND, width=int(SIZE * 0.09))
+    draw.line([(a, a), (b, b)], fill=CORAL, width=int(SIZE * 0.05))
+    r = SIZE * 0.025
+    for x, y in ((a, a), (b, b)):
+        draw.ellipse([x - r, y - r, x + r, y + r], fill=CORAL)
+    return image
 
 
 def feature_graphic():
