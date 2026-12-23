@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil-capitais-027",
+  "theme": "brasil-capitais",
+  "format": "diretas",
+  "difficulty": 3,
+  "width": 11,
+  "height": 17,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d1",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d3",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d4",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a4",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d6",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a5",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a7",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d8",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d9",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d10",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a9",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a11",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a12",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "BELEM",
+      "clue": "Capital do Pará, onde fica o mercado Ver-o-Peso"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PARANAENSE",
+      "clue": "Quem nasce no Paraná"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "RORAIMA",
+      "clue": "Estado mais ao norte do país, com capital em Boa Vista"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JOAOPESSOA",
+      "clue": "Capital da Paraíba"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 12,
+      "col": 3,
+      "answer": "UF",
+      "clue": "Sigla de unidade federativa"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 15,
+      "col": 3,
+      "answer": "SERTAO",
+      "clue": "Interior semiárido do Nordeste"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AMAPA",
+      "clue": "Estado cortado pela linha do Equador, com capital em Macapá"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "EGUA",
+      "clue": "Interjeição típica do paraense"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "OLINDA",
+      "clue": "Cidade histórica vizinha do Recife"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BOAVISTENSE",
+      "clue": "Quem nasce em Boa Vista"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "RIOBRANQUENSE",
+      "clue": "Quem nasce em Rio Branco"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 8,
+      "col": 10,
+      "answer": "CAPIXABA",
+      "clue": "Quem nasce no Espírito Santo"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 9,
+      "col": 1,
+      "answer": "JALAPAO",
+      "clue": "Região de dunas e fervedouros no Tocantins"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 9,
+      "col": 8,
+      "answer": "SALVADOR",
+      "clue": "Primeira capital do Brasil, hoje capital da Bahia"
+    }
+  ]
+}

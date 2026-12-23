@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-019",
+  "theme": "fauna-flora",
+  "format": "diretas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 15,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d3",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d4",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a1",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a5",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a6",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d7",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d9",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a8",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d10",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a11",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a12",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a13",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GAMBA",
+      "clue": "Marsupial de cheiro forte, também chamado saruê"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JABUTI",
+      "clue": "Quelônio terrestre de casco alto"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DOURADO",
+      "clue": "Peixe brigador de escamas amareladas, chamado rei do rio"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ARAUCARIA",
+      "clue": "Pinheiro do Sul que dá pinhão"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 10,
+      "col": 1,
+      "answer": "ARIRANHA",
+      "clue": "Lontra gigante dos rios do Pantanal e da Amazônia"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 12,
+      "col": 5,
+      "answer": "TUCANO",
+      "clue": "Ave de bico enorme e colorido"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 14,
+      "col": 1,
+      "answer": "TUCUNARE",
+      "clue": "Peixe amazônico com mancha em forma de olho no rabo"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BROMELIA",
+      "clue": "Planta que acumula água no centro das folhas"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SAPOCURURU",
+      "clue": "Sapo grande e comum, de cantiga infantil"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "QUEROQUERO",
+      "clue": "Ave dos gramados que defende o ninho aos gritos"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "CARNAUBA",
+      "clue": "Palmeira da cera, árvore da vida do Nordeste"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 8,
+      "col": 8,
+      "answer": "IGARAPE",
+      "clue": "Riacho estreito da Amazônia"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 9,
+      "col": 10,
+      "answer": "JIBOIA",
+      "clue": "Serpente que mata as presas por constrição"
+    }
+  ]
+}

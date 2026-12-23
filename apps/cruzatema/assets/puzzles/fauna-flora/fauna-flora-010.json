@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-010",
+  "theme": "fauna-flora",
+  "format": "diretas",
+  "difficulty": 1,
+  "width": 11,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d2",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d3",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a1",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d5",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a4",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a6",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a7",
+          "arrow": "right"
+        },
+        {
+          "entry": "d8",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d9",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d11",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "d12",
+          "arrow": "down"
+        }
+      ]
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a10",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "C",
+      "clues": [
+        {
+          "entry": "a13",
+          "arrow": "right"
+        }
+      ]
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ESCORPIAO",
+      "clue": "Animal de ferrão venenoso na cauda"
+    },
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SEMENTE",
+      "clue": "Dá origem a uma nova planta"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "MORCEGO",
+      "clue": "Único mamífero que voa"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "TAMANDUA",
+      "clue": "Come formigas e cupins com a língua comprida"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ARARA",
+      "clue": "Papagaio grande de cauda longa, azul ou vermelha"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 12,
+      "col": 3,
+      "answer": "AMAZONIA",
+      "clue": "Maior floresta tropical do mundo"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SAMAMBAIA",
+      "clue": "Planta sem flor de folhas recortadas"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ACEROLA",
+      "clue": "Fruta vermelha cheia de vitamina C"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "TUCANO",
+      "clue": "Ave de bico enorme e colorido"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 8,
+      "col": 1,
+      "answer": "SAGUI",
+      "clue": "Macaquinho de tufos nas orelhas"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 8,
+      "col": 10,
+      "answer": "SABIA",
+      "clue": "Ave símbolo nacional, de canto famoso"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 9,
+      "col": 5,
+      "answer": "ANTA",
+      "clue": "Maior mamífero terrestre do Brasil, de focinho em tromba"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 9,
+      "col": 7,
+      "answer": "BOTO",
+      "clue": "Golfinho de rio, rosado na Amazônia"
+    }
+  ]
+}

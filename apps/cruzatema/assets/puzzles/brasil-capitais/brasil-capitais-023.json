@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil-capitais-023",
+  "theme": "brasil-capitais",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a3",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "ARACAJUANO",
+      "clue": "Quem nasce em Aracaju"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "ALAGOANO",
+      "clue": "Quem nasce em Alagoas"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 5,
+      "col": 11,
+      "answer": "UF",
+      "clue": "Sigla de unidade federativa"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MINASGERAIS",
+      "clue": "Estado do pão de queijo, com capital em Belo Horizonte"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "answer": "EGUA",
+      "clue": "Interjeição típica do paraense"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 11,
+      "col": 5,
+      "answer": "POTIGUAR",
+      "clue": "Quem nasce no Rio Grande do Norte"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 12,
+      "col": 2,
+      "answer": "TCHE",
+      "clue": "Vocativo típico do gaúcho"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "MACAPAENSE",
+      "clue": "Quem nasce em Macapá"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "NORONHA",
+      "clue": "Arquipélago que pertence a Pernambuco"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RORAIMENSE",
+      "clue": "Quem nasce em Roraima"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CANDANGO",
+      "clue": "Trabalhador que ajudou a construir Brasília"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 1,
+      "col": 11,
+      "answer": "MANAUS",
+      "clue": "Capital do Amazonas, famosa pelo Teatro Amazonas"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "SERGIPE",
+      "clue": "Menor estado brasileiro em área"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 6,
+      "col": 10,
+      "answer": "IGUACU",
+      "clue": "Cataratas na fronteira do Paraná com a Argentina"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 8,
+      "col": 12,
+      "answer": "SERRA",
+      "clue": "Gramado e Canela ficam na ___ Gaúcha"
+    }
+  ]
+}

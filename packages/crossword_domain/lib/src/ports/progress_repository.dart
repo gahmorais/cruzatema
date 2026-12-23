@@ -1,13 +1,14 @@
+import 'package:crossword_domain/src/model/progress_key.dart';
 import 'package:crossword_domain/src/model/puzzle_progress.dart';
 
 /// Persistence of the player's progress.
 abstract interface class ProgressRepository {
-  /// Progress in [puzzleId], or `null` if never started.
-  Future<PuzzleProgress?> load(String puzzleId);
+  /// Progress stored under [key], or `null` if never started.
+  Future<PuzzleProgress?> load(ProgressKey key);
 
-  /// Saves [progress], replacing any previous state of the same puzzle.
-  Future<void> save(PuzzleProgress progress);
+  /// Saves [progress] under [key], replacing any previous state.
+  Future<void> save(ProgressKey key, PuzzleProgress progress);
 
-  /// Progress of every started puzzle.
-  Future<List<PuzzleProgress>> all();
+  /// Every stored progress, by key.
+  Future<Map<ProgressKey, PuzzleProgress>> all();
 }

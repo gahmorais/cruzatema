@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "id": "ciencia-022",
+  "theme": "ciencia",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "DARWIN",
+      "clue": "Naturalista inglês da evolução por seleção natural"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "INERCIA",
+      "clue": "Tendência de um corpo de manter seu estado de repouso ou movimento"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PETROLEO",
+      "clue": "Óleo fóssil de onde vêm a gasolina e o plástico"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MAGNETISMO",
+      "clue": "Propriedade de atrair metais, como a da bússola"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "IODO",
+      "clue": "Elemento adicionado ao sal para prevenir o bócio"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "OSMOSE",
+      "clue": "Passagem de água por uma membrana, do meio menos para o mais concentrado"
+    },
+    {
+      "id": "a16",
+      "direction": "across",
+      "row": 11,
+      "col": 2,
+      "answer": "MENDEL",
+      "clue": "Monge que descobriu as leis da hereditariedade cruzando ervilhas"
+    },
+    {
+      "id": "a17",
+      "direction": "across",
+      "row": 12,
+      "col": 8,
+      "answer": "CLONE",
+      "clue": "Cópia genética idêntica de um ser vivo"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "REFLEXAO",
+      "clue": "Volta da luz ao bater numa superfície"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "NITROGENIO",
+      "clue": "Gás que forma cerca de 78% do ar"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "DIFUSAO",
+      "clue": "Espalhamento de partículas do meio mais para o menos concentrado"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "RIBOSSOMO",
+      "clue": "Organela que fabrica proteínas"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "answer": "PRISMA",
+      "clue": "Peça de vidro que decompõe a luz branca em cores"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 7,
+      "col": 12,
+      "answer": "MEIOSE",
+      "clue": "Divisão celular que forma os gametas"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 8,
+      "col": 3,
+      "answer": "NOBEL",
+      "clue": "Prêmio sueco dado a cientistas desde 1901"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 8,
+      "col": 10,
+      "answer": "FERRO",
+      "clue": "Metal de símbolo Fe, presente no sangue"
+    },
+    {
+      "id": "d15",
+      "direction": "down",
+      "row": 9,
+      "col": 7,
+      "answer": "MOL",
+      "clue": "Unidade de quantidade de matéria"
+    }
+  ]
+}

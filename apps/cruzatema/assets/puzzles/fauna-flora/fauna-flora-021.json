@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "id": "fauna-flora-021",
+  "theme": "fauna-flora",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "MURIQUI",
+      "clue": "Maior primata das Américas, da Mata Atlântica"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 2,
+      "col": 8,
+      "answer": "SAIRA",
+      "clue": "Passarinho de plumagem muito colorida"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CARNAUBA",
+      "clue": "Palmeira da cera, árvore da vida do Nordeste"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 4,
+      "col": 8,
+      "answer": "NINHO",
+      "clue": "Casa que a ave constrói para os ovos"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PANTANAL",
+      "clue": "Maior planície alagável do mundo"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "UMBUZEIRO",
+      "clue": "Árvore da caatinga que guarda água nas raízes"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "JATAI",
+      "clue": "Abelha nativa sem ferrão, de mel fino"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 10,
+      "col": 9,
+      "answer": "TEIU",
+      "clue": "Lagarto grande de pele listrada"
+    },
+    {
+      "id": "a16",
+      "direction": "across",
+      "row": 12,
+      "col": 3,
+      "answer": "RESTINGA",
+      "clue": "Vegetação sobre areia, junto ao litoral"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "INGA",
+      "clue": "Árvore de vagens com polpa branca e doce"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "JACU",
+      "clue": "Ave das matas que come frutos e sementes do palmito"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 1,
+      "col": 12,
+      "answer": "SAPOCURURU",
+      "clue": "Sapo grande e comum, de cantiga infantil"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ARARAJUBA",
+      "clue": "Ave amarela e verde, as cores da bandeira"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "SANHACO",
+      "clue": "Passarinho azul-acinzentado que gosta de frutas"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "UACARI",
+      "clue": "Macaco amazônico de cara vermelha"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 5,
+      "col": 0,
+      "answer": "MUTUM",
+      "clue": "Ave grande e preta das matas, de crista enrolada"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 7,
+      "col": 10,
+      "answer": "VEREDA",
+      "clue": "Área úmida do cerrado marcada por buritis"
+    }
+  ]
+}

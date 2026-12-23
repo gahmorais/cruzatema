@@ -28,6 +28,7 @@ type config struct {
 	formats      []puzzle.Format
 	dailyPool    int
 	theme        string
+	maxUses      int
 	validateOnly bool
 }
 
@@ -56,7 +57,7 @@ func run(args []string, stdout, stderr io.Writer) error {
 	}
 	res, err := generate.Run(ds, generate.Config{
 		Seed: cfg.seed, Count: cfg.count, Formats: cfg.formats,
-		DailyPool: cfg.dailyPool, Theme: cfg.theme,
+		DailyPool: cfg.dailyPool, Theme: cfg.theme, MaxUses: cfg.maxUses,
 	})
 	if err != nil {
 		return err
@@ -87,10 +88,11 @@ func parseFlags(args []string, stderr io.Writer) (config, error) {
 	fs.StringVar(&cfg.datasetDir, "dataset", "", "path to the dataset directory (required unless --validate-only)")
 	fs.StringVar(&cfg.outDir, "out", "", "output directory for puzzle JSON files (required)")
 	fs.Uint64Var(&cfg.seed, "seed", 42, "seed for deterministic generation")
-	fs.IntVar(&cfg.count, "count", 10, "puzzles per theme, format and difficulty")
+	fs.IntVar(&cfg.count, "count", 5, "puzzles per theme, format and difficulty")
 	fs.StringVar(&formats, "formats", "americanas,diretas", "comma-separated formats to generate")
 	fs.IntVar(&cfg.dailyPool, "daily-pool", 60, "size of the daily-challenge pool")
 	fs.StringVar(&cfg.theme, "theme", "", "generate only this theme")
+	fs.IntVar(&cfg.maxUses, "max-uses", 4, "puzzles of a theme that may use the same word (0 = no cap)")
 	fs.BoolVar(&cfg.validateOnly, "validate-only", false, "only validate the content already in --out")
 	if err := fs.Parse(args); err != nil {
 		return config{}, err
@@ -112,6 +114,9 @@ func parseFlags(args []string, stderr io.Writer) (config, error) {
 	}
 	if cfg.dailyPool < 0 {
 		return config{}, errors.New("--daily-pool must not be negative")
+	}
+	if cfg.maxUses < 0 {
+		return config{}, errors.New("--max-uses must not be negative")
 	}
 	for f := range strings.SplitSeq(formats, ",") {
 		switch format := puzzle.Format(strings.TrimSpace(f)); format {

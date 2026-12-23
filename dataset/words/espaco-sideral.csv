@@ -1,0 +1,135 @@
+palavra;dica;dificuldade;fonte
+Sol;Estrela no centro do nosso sistema planetário;1;llm-revisada
+Lua;Satélite natural da Terra;1;llm-revisada
+Terra;Terceiro planeta a partir do Sol;1;llm-revisada
+Mercúrio;Planeta mais próximo do Sol;1;llm-revisada
+Vênus;Planeta mais quente do Sistema Solar, a estrela-d'alva;1;llm-revisada
+Marte;Planeta vermelho;1;llm-revisada
+Júpiter;Maior planeta do Sistema Solar;1;llm-revisada
+Saturno;Planeta famoso pelos anéis brilhantes;1;llm-revisada
+Urano;Planeta que gira deitado, de lado;2;llm-revisada
+Netuno;Planeta mais distante do Sol;1;llm-revisada
+Plutão;Planeta-anão, rebaixado de planeta em 2006;1;llm-revisada
+Ceres;Planeta-anão do cinturão de asteroides;3;llm-revisada
+Éris;Planeta-anão um pouco mais massivo que Plutão;3;llm-revisada
+Estrela;Astro com luz própria;1;llm-revisada
+Planeta;Astro que orbita uma estrela e limpa a sua órbita;1;llm-revisada
+Satélite;Corpo que orbita um planeta;1;llm-revisada
+Cometa;Astro de gelo e poeira que forma uma cauda perto do Sol;1;llm-revisada
+Asteroide;Pequeno corpo rochoso que orbita o Sol;1;llm-revisada
+Meteoro;Risco de luz de uma rocha queimando na atmosfera, a estrela cadente;1;llm-revisada
+Meteorito;Rocha espacial que chega até o chão;2;llm-revisada
+Bólido;Meteoro muito brilhante;3;llm-revisada
+Galáxia;Sistema de bilhões de estrelas, gás e poeira;1;llm-revisada
+Via Láctea;Galáxia onde fica o nosso sistema planetário;1;llm-revisada
+Andrômeda;Grande galáxia vizinha, que se aproxima da nossa;2;llm-revisada
+Nebulosa;Nuvem de gás e poeira onde nascem estrelas;2;llm-revisada
+Supernova;Explosão de uma estrela gigante no fim da vida;2;llm-revisada
+Buraco negro;Região de gravidade tão forte que nem a luz escapa;1;llm-revisada
+Pulsar;Estrela de nêutrons que gira emitindo pulsos;3;llm-revisada
+Quasar;Núcleo de galáxia distante e extremamente brilhante;3;llm-revisada
+Anã branca;O que sobra de uma estrela como o Sol quando o combustível acaba;3;llm-revisada
+Constelação;Grupo de estrelas que forma uma figura no céu;1;llm-revisada
+Órion;Constelação das Três Marias;2;llm-revisada
+Três Marias;Três estrelas alinhadas no cinturão do caçador Órion;1;llm-revisada
+Cruzeiro do Sul;Constelação da bandeira do Brasil que aponta para o polo sul;1;llm-revisada
+Ursa Maior;Constelação do norte que tem a figura da Grande Carroça;2;llm-revisada
+Escorpião;Constelação do zodíaco com a estrela Antares;2;llm-revisada
+Touro;Constelação do zodíaco com as Plêiades;2;llm-revisada
+Sagitário;Constelação do zodíaco na direção do centro da Via Láctea;3;llm-revisada
+Sirius;Estrela mais brilhante do céu noturno;2;llm-revisada
+Canopo;Segunda estrela mais brilhante do céu noturno;3;llm-revisada
+Antares;Estrela vermelha do Escorpião;3;llm-revisada
+Betelgeuse;Supergigante vermelha de Órion;3;llm-revisada
+Rigel;Estrela azulada e brilhante de Órion;3;llm-revisada
+Aldebarã;Olho vermelho da constelação de Touro;3;llm-revisada
+Vega;Estrela brilhante da constelação de Lira;3;llm-revisada
+Polaris;Estrela Polar, que indica o norte;2;llm-revisada
+Alfa Centauri;Sistema estelar mais próximo do Sol;2;llm-revisada
+Plêiades;Aglomerado das Sete Irmãs, em Touro;3;llm-revisada
+Zodíaco;Faixa do céu com as constelações por onde o Sol passa ao longo do ano;2;llm-revisada
+Eclíptica;Caminho aparente do Sol no céu ao longo do ano;3;llm-revisada
+Órbita;Caminho de um astro em torno de outro;1;llm-revisada
+Rotação;Giro do planeta em torno do próprio eixo;1;llm-revisada
+Translação;Volta do planeta em torno do Sol;1;llm-revisada
+Eixo;Linha imaginária em torno da qual o planeta gira;2;llm-revisada
+Periélio;Ponto da órbita mais próximo do Sol;3;llm-revisada
+Afélio;Ponto da órbita mais distante do Sol;3;llm-revisada
+Eclipse;Quando um astro encobre outro, como a Lua tapando o Sol;1;llm-revisada
+Equinócio;Data em que o dia e a noite têm quase a mesma duração;2;llm-revisada
+Solstício;Data do dia mais longo ou mais curto do ano;2;llm-revisada
+Ano-luz;Distância percorrida pela luz em 365 dias;1;llm-revisada
+Parsec;Unidade de distância de cerca de 3,26 anos-luz;3;llm-revisada
+Telescópio;Instrumento para observar astros distantes;1;llm-revisada
+Luneta;Telescópio simples, feito de lentes;2;llm-revisada
+Observatório;Lugar com telescópios para estudar o céu;1;llm-revisada
+Planetário;Cúpula onde se projeta o céu estrelado;1;llm-revisada
+Hubble;Telescópio espacial lançado em 1990;2;llm-revisada
+Webb;Telescópio espacial lançado em 2021, sucessor do Hubble;2;llm-revisada
+Astronauta;Pessoa treinada para viajar ao espaço;1;llm-revisada
+Cosmonauta;Astronauta russo;2;llm-revisada
+Tripulação;Equipe de bordo de uma nave;2;llm-revisada
+Foguete;Veículo que sobe ao espaço por propulsão;1;llm-revisada
+Nave;Veículo espacial;1;llm-revisada
+Sonda;Nave sem tripulantes enviada para explorar outros astros;2;llm-revisada
+Cápsula;Módulo onde viajam os astronautas;2;llm-revisada
+Módulo;Parte de uma nave, como o lunar da Apollo;2;llm-revisada
+Traje;Roupa pressurizada do astronauta;2;llm-revisada
+Capacete;Proteção da cabeça do astronauta;1;llm-revisada
+Estação;___ Espacial Internacional, laboratório em órbita;2;llm-revisada
+Lançamento;Momento em que o foguete sai da base;1;llm-revisada
+Propulsão;Força que empurra o foguete;2;llm-revisada
+Reentrada;Volta da nave à atmosfera da Terra;2;llm-revisada
+Lixo espacial;Restos de foguetes e satélites que ficam em órbita;2;llm-revisada
+Alcântara;Cidade maranhense com base de lançamento de foguetes;2;llm-revisada
+Gagarin;Primeiro ser humano no espaço, em 1961;1;llm-revisada
+Armstrong;Primeiro homem a pisar na Lua;1;llm-revisada
+Aldrin;Segundo homem a pisar na Lua, na Apollo 11;2;llm-revisada
+Pontes;Sobrenome de Marcos, o primeiro astronauta brasileiro;2;llm-revisada
+Laika;Cadela soviética que orbitou a Terra em 1957;2;llm-revisada
+Sputnik;Primeiro satélite artificial, lançado em 1957;2;llm-revisada
+Apollo;Programa americano que levou o homem à Lua;2;llm-revisada
+Copérnico;Astrônomo que pôs o Sol no centro do sistema planetário;2;llm-revisada
+Kepler;Astrônomo das leis das órbitas elípticas;3;llm-revisada
+Hawking;Físico britânico que estudou os buracos negros;2;llm-revisada
+Sagan;Astrônomo americano do 'Pálido Ponto Azul';3;llm-revisada
+Universo;Tudo o que existe: matéria, energia, espaço e tempo;1;llm-revisada
+Cosmos;O universo visto como um todo ordenado;2;llm-revisada
+Big Bang;Expansão inicial do universo, há 13,8 bilhões de anos;1;llm-revisada
+Matéria escura;Matéria invisível que só se percebe pela gravidade;3;llm-revisada
+Exoplaneta;Planeta que orbita outra estrela;2;llm-revisada
+Astronomia;Ciência que estuda os astros;1;llm-revisada
+Astrofísica;Ramo que estuda a física das estrelas e das galáxias;2;llm-revisada
+Cosmologia;Estudo da origem e da evolução do universo;3;llm-revisada
+Astro;Qualquer corpo celeste;1;llm-revisada
+Firmamento;Abóbada do céu;2;llm-revisada
+Zênite;Ponto do céu bem acima da cabeça do observador;3;llm-revisada
+Horizonte;Linha onde o céu parece encontrar a terra;1;llm-revisada
+Cratera;Buraco formado pelo impacto de um meteorito;1;llm-revisada
+Anel;Faixa de gelo e rocha em volta de Saturno;1;llm-revisada
+Cinturão;Faixa de asteroides entre Marte e Júpiter;2;llm-revisada
+Kuiper;Cinturão gelado além de Netuno;3;llm-revisada
+Oort;Nuvem de cometas na borda do Sistema Solar;3;llm-revisada
+Halley;Cometa que volta a cada 76 anos;1;llm-revisada
+Atmosfera;Camada de gases em volta de um planeta;1;llm-revisada
+Aurora;Luz colorida que aparece no céu perto dos polos;1;llm-revisada
+Vento solar;Fluxo de partículas que sai da estrela central do sistema;2;llm-revisada
+Coroa;Camada externa e brilhante do Sol, visível no eclipse total;2;llm-revisada
+Fase;Aspecto da Lua visto da Terra, como cheia ou nova;1;llm-revisada
+Crescente;Fase em que a parte iluminada da Lua aumenta;1;llm-revisada
+Minguante;Fase em que a parte iluminada da Lua diminui;1;llm-revisada
+Luar;Claridade da Lua à noite;1;llm-revisada
+Maré;Subida e descida do mar causada pela Lua;1;llm-revisada
+Titã;Maior lua de Saturno, com atmosfera densa;2;llm-revisada
+Europa;Lua de Júpiter com um oceano sob o gelo;2;llm-revisada
+Io;Lua de Júpiter cheia de vulcões ativos;2;llm-revisada
+Ganimedes;Maior lua do Sistema Solar;2;llm-revisada
+Calisto;Lua de Júpiter coberta de crateras;3;llm-revisada
+Fobos;Maior das duas luas de Marte;3;llm-revisada
+Deimos;Menor das duas luas de Marte;3;llm-revisada
+Tritão;Maior lua de Netuno, que gira ao contrário;3;llm-revisada
+Caronte;Maior lua de Plutão;3;llm-revisada
+Olimpo;Monte de Marte, o maior vulcão conhecido;3;llm-revisada
+Alienígena;Ser de outro planeta;1;llm-revisada
+Óvni;Objeto voador não identificado;1;llm-revisada
+Marciano;Habitante imaginário do planeta vermelho;1;llm-revisada

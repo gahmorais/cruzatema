@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "futebol-014",
+  "theme": "futebol",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a4",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "ESCANTEIO",
+      "clue": "Cobrança feita do canto do campo"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "CARTOLA",
+      "clue": "Dirigente de clube"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "CRUZAMENTO",
+      "clue": "Bola levantada da ponta para a área"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "TRI",
+      "clue": "Título do Brasil em 1970, o terceiro"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "RESERVA",
+      "clue": "Jogador que começa no banco"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "CHAPEU",
+      "clue": "Drible em que a bola passa por cima da cabeça do adversário"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "TECNICO",
+      "clue": "Quem escala e comanda o time"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "REBOTE",
+      "clue": "Bola que sobra depois da defesa do goleiro"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "VOLANTE",
+      "clue": "Meio-campista de marcação, à frente da defesa"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "NARRADOR",
+      "clue": "Quem descreve o jogo no rádio ou na TV"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "CHUTEIRA",
+      "clue": "Calçado com travas"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "answer": "CERA",
+      "clue": "Enrolação para gastar o tempo"
+    },
+    {
+      "id": "d9",
+      "direction": "down",
+      "row": 7,
+      "col": 10,
+      "answer": "BASE",
+      "clue": "Categorias de formação de jovens jogadores"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "culinaria-brasileira-011",
+  "theme": "culinaria-brasileira",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a2",
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "TROPEIRO",
+      "clue": "Feijão com farinha, torresmo e linguiça"
+    },
+    {
+      "id": "a5",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "TACHO",
+      "clue": "Panela larga de cobre para doces"
+    },
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "FEIJAO",
+      "clue": "Grão que acompanha o arroz de todo dia"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MARIAMOLE",
+      "clue": "Doce fofo coberto de coco ralado"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BOBO",
+      "clue": "Creme de mandioca com camarão"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "ARROZ",
+      "clue": "Grão branco de todo prato feito"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "TERERE",
+      "clue": "Mate gelado, popular em Mato Grosso do Sul"
+    },
+    {
+      "id": "a11",
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "JAMBU",
+      "clue": "Erva amazônica que deixa a boca dormente"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "TUTU",
+      "clue": "Pasta de feijão engrossada com farinha"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "TACACA",
+      "clue": "Caldo paraense de tucupi, goma e jambu servido na cuia"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "OVOFRITO",
+      "clue": "Vai por cima do bife no prato feito"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "OLHODESOGRA",
+      "clue": "Ameixa recheada com doce de coco"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "BROA",
+      "clue": "Pão rústico de fubá"
+    }
+  ]
+}

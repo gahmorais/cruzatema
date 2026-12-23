@@ -1,0 +1,165 @@
+palavra;dica;dificuldade;fonte
+Acre;Estado do Norte que faz fronteira com Peru e Bolívia;2;llm-revisada
+Alagoas;Estado nordestino cuja capital é Maceió;2;llm-revisada
+Amapá;Estado cortado pela linha do Equador, com capital em Macapá;2;llm-revisada
+Amazonas;Maior estado brasileiro em área;1;llm-revisada
+Bahia;Estado do acarajé e do axé, com capital em Salvador;1;llm-revisada
+Ceará;Estado nordestino cuja capital é Fortaleza;1;llm-revisada
+Espírito Santo;Estado do Sudeste cuja capital é Vitória;2;llm-revisada
+Goiás;Estado do Centro-Oeste cuja capital é Goiânia;1;llm-revisada
+Maranhão;Estado dos Lençóis, com capital em São Luís;2;llm-revisada
+Mato Grosso;Estado do Centro-Oeste cuja capital é Cuiabá;2;llm-revisada
+Minas Gerais;Estado do pão de queijo, com capital em Belo Horizonte;1;llm-revisada
+Pará;Estado do açaí e do tacacá, com capital em Belém;1;llm-revisada
+Paraíba;Estado onde fica o ponto mais oriental das Américas;2;llm-revisada
+Paraná;Estado das Cataratas do Iguaçu, com capital em Curitiba;1;llm-revisada
+Pernambuco;Estado do frevo, com capital no Recife;1;llm-revisada
+Piauí;Estado nordestino cuja capital é Teresina;2;llm-revisada
+Rio de Janeiro;Estado e capital da chamada Cidade Maravilhosa;1;llm-revisada
+Rondônia;Estado do Norte cuja capital é Porto Velho;2;llm-revisada
+Roraima;Estado mais ao norte do país, com capital em Boa Vista;2;llm-revisada
+Santa Catarina;Estado do Sul cuja capital fica numa ilha;2;llm-revisada
+São Paulo;Estado mais populoso do país, que tem o mesmo nome da capital;1;llm-revisada
+Sergipe;Menor estado brasileiro em área;2;llm-revisada
+Tocantins;Estado mais novo do país, criado em 1988;2;llm-revisada
+Rio Branco;Capital do Acre;2;llm-revisada
+Maceió;Capital de Alagoas;2;llm-revisada
+Macapá;Capital do Amapá, à beira do rio Amazonas;2;llm-revisada
+Manaus;Capital do Amazonas, famosa pelo Teatro Amazonas;1;llm-revisada
+Salvador;Primeira capital do Brasil, hoje capital da Bahia;1;llm-revisada
+Fortaleza;Capital do Ceará;1;llm-revisada
+Vitória;Capital capixaba, construída numa ilha;2;llm-revisada
+Goiânia;Capital de Goiás;1;llm-revisada
+São Luís;Capital do Maranhão, fundada por franceses;2;llm-revisada
+Cuiabá;Capital de Mato Grosso;2;llm-revisada
+Campo Grande;Capital de Mato Grosso do Sul;2;llm-revisada
+Belo Horizonte;Capital mineira;1;llm-revisada
+Belém;Capital do Pará, onde fica o mercado Ver-o-Peso;1;llm-revisada
+João Pessoa;Capital da Paraíba;2;llm-revisada
+Curitiba;Capital do Paraná;1;llm-revisada
+Recife;Capital de Pernambuco;1;llm-revisada
+Teresina;Capital do Piauí, única capital nordestina longe do mar;2;llm-revisada
+Natal;Capital do Rio Grande do Norte;1;llm-revisada
+Porto Alegre;Capital gaúcha;1;llm-revisada
+Porto Velho;Capital de Rondônia;2;llm-revisada
+Boa Vista;Capital de Roraima;2;llm-revisada
+Florianópolis;Capital de Santa Catarina;1;llm-revisada
+Aracaju;Capital de Sergipe;2;llm-revisada
+Palmas;Capital do Tocantins;2;llm-revisada
+Brasília;Capital federal, inaugurada em 1960;1;llm-revisada
+AC;Sigla do Acre;2;llm-revisada
+AL;Sigla de Alagoas;2;llm-revisada
+AP;Sigla do Amapá;2;llm-revisada
+AM;Sigla do Amazonas;2;llm-revisada
+CE;Sigla do Ceará;2;llm-revisada
+DF;Sigla do Distrito Federal;1;llm-revisada
+ES;Sigla do Espírito Santo;2;llm-revisada
+GO;Sigla de Goiás;2;llm-revisada
+MA;Sigla do Maranhão;2;llm-revisada
+MT;Sigla de Mato Grosso;2;llm-revisada
+MS;Sigla de Mato Grosso do Sul;2;llm-revisada
+PA;Sigla do Pará;2;llm-revisada
+PB;Sigla da Paraíba;2;llm-revisada
+PR;Sigla do Paraná;2;llm-revisada
+PE;Sigla de Pernambuco;2;llm-revisada
+PI;Sigla do Piauí;2;llm-revisada
+RN;Sigla do Rio Grande do Norte;2;llm-revisada
+RS;Sigla do Rio Grande do Sul;1;llm-revisada
+RO;Sigla de Rondônia;2;llm-revisada
+RR;Sigla de Roraima;2;llm-revisada
+SC;Sigla de Santa Catarina;2;llm-revisada
+SE;Sigla de Sergipe;2;llm-revisada
+TO;Sigla do Tocantins;2;llm-revisada
+UF;Sigla de unidade federativa;3;llm-revisada
+Acriano;Quem nasce no Acre;2;llm-revisada
+Alagoano;Quem nasce em Alagoas;2;llm-revisada
+Amapaense;Quem nasce no Amapá;3;llm-revisada
+Amazonense;Quem nasce no Amazonas;2;llm-revisada
+Baiano;Quem nasce na Bahia;1;llm-revisada
+Cearense;Quem nasce no Ceará;1;llm-revisada
+Capixaba;Quem nasce no Espírito Santo;2;llm-revisada
+Goiano;Quem nasce em Goiás;1;llm-revisada
+Maranhense;Quem nasce no Maranhão;2;llm-revisada
+Mato-grossense;Quem nasce em Mato Grosso;2;llm-revisada
+Mineiro;Quem nasce em Minas Gerais;1;llm-revisada
+Paraense;Quem nasce no Pará;2;llm-revisada
+Paraibano;Quem nasce na Paraíba;2;llm-revisada
+Paranaense;Quem nasce no Paraná;2;llm-revisada
+Pernambucano;Quem nasce em Pernambuco;2;llm-revisada
+Piauiense;Quem nasce no Piauí;2;llm-revisada
+Fluminense;Quem nasce no estado do Rio de Janeiro;2;llm-revisada
+Potiguar;Quem nasce no Rio Grande do Norte;2;llm-revisada
+Gaúcho;Quem nasce no Rio Grande do Sul;1;llm-revisada
+Rondoniense;Quem nasce em Rondônia;3;llm-revisada
+Roraimense;Quem nasce em Roraima;3;llm-revisada
+Catarinense;Quem nasce em Santa Catarina;2;llm-revisada
+Paulista;Quem nasce no estado de São Paulo;1;llm-revisada
+Sergipano;Quem nasce em Sergipe;2;llm-revisada
+Tocantinense;Quem nasce no Tocantins;3;llm-revisada
+Brasiliense;Quem nasce em Brasília;2;llm-revisada
+Candango;Trabalhador que ajudou a construir Brasília;3;llm-revisada
+Carioca;Quem nasce na cidade do Rio de Janeiro;1;llm-revisada
+Paulistano;Quem nasce na cidade de São Paulo;1;llm-revisada
+Recifense;Quem nasce no Recife;2;llm-revisada
+Fortalezense;Quem nasce em Fortaleza;3;llm-revisada
+Curitibano;Quem nasce em Curitiba;2;llm-revisada
+Manauara;Quem nasce em Manaus;2;llm-revisada
+Belenense;Quem nasce em Belém;3;llm-revisada
+Goianiense;Quem nasce em Goiânia;2;llm-revisada
+Ludovicense;Quem nasce em São Luís;3;llm-revisada
+Teresinense;Quem nasce em Teresina;3;llm-revisada
+Natalense;Quem nasce em Natal;3;llm-revisada
+Pessoense;Quem nasce em João Pessoa;3;llm-revisada
+Maceioense;Quem nasce em Maceió;3;llm-revisada
+Aracajuano;Quem nasce em Aracaju;3;llm-revisada
+Vitoriense;Quem nasce em Vitória, no Espírito Santo;3;llm-revisada
+Cuiabano;Quem nasce em Cuiabá;2;llm-revisada
+Palmense;Quem nasce em Palmas;3;llm-revisada
+Macapaense;Quem nasce em Macapá;3;llm-revisada
+Boa-vistense;Quem nasce em Boa Vista;3;llm-revisada
+Rio-branquense;Quem nasce em Rio Branco;3;llm-revisada
+Porto-velhense;Quem nasce em Porto Velho;3;llm-revisada
+Manezinho;Apelido carinhoso de quem nasce em Florianópolis;3;llm-revisada
+Norte;Região que reúne Amazonas, Pará e Acre;1;llm-revisada
+Nordeste;Região com nove estados, de Maranhão a Bahia;1;llm-revisada
+Sudeste;Região de São Paulo, Rio, Minas e Espírito Santo;1;llm-revisada
+Sul;Região do chimarrão, com três estados;1;llm-revisada
+Centro-Oeste;Região de Goiás, Mato Grosso, Mato Grosso do Sul e Distrito Federal;2;llm-revisada
+Sampa;Apelido da cidade de São Paulo;2;llm-revisada
+Floripa;Apelido de Florianópolis;2;llm-revisada
+Planalto;Palácio sede da Presidência, em Brasília;2;llm-revisada
+Pelourinho;Centro histórico colorido de Salvador;2;llm-revisada
+Ver-o-Peso;Mercado à beira da baía de Guajará, em Belém;3;llm-revisada
+Pampulha;Lagoa de Belo Horizonte com igreja projetada por Niemeyer;3;llm-revisada
+Ibirapuera;Parque mais famoso da capital paulista;2;llm-revisada
+Copacabana;Praia carioca da virada do ano;1;llm-revisada
+Corcovado;Morro onde fica o Cristo Redentor;1;llm-revisada
+Pão de Açúcar;Morro carioca com bondinho;1;llm-revisada
+Boa Viagem;Praia mais famosa do Recife;2;llm-revisada
+Iracema;Praia de Fortaleza com nome de romance de José de Alencar;2;llm-revisada
+Noronha;Arquipélago que pertence a Pernambuco;2;llm-revisada
+Bonito;Cidade sul-mato-grossense de rios de água cristalina;2;llm-revisada
+Iguaçu;Cataratas na fronteira do Paraná com a Argentina;1;llm-revisada
+Jalapão;Região de dunas e fervedouros no Tocantins;3;llm-revisada
+Gramado;Cidade serrana gaúcha do Natal Luz;2;llm-revisada
+Ouro Preto;Cidade histórica que já foi capital de Minas;2;llm-revisada
+Uai;Interjeição típica dos mineiros;1;llm-revisada
+Bah;Interjeição típica dos gaúchos;2;llm-revisada
+Oxe;Interjeição de espanto no Nordeste;2;llm-revisada
+Tchê;Vocativo típico do gaúcho;2;llm-revisada
+Égua;Interjeição típica do paraense;3;llm-revisada
+Rio;Forma curta de chamar a Cidade Maravilhosa;1;llm-revisada
+Tietê;Rio que atravessa a capital paulista;2;llm-revisada
+Negro;Rio de águas escuras que encontra o Solimões perto de Manaus;2;llm-revisada
+Xingu;Rio amazônico que dá nome a um parque indígena;2;llm-revisada
+Capibaribe;Rio que corta o Recife;3;llm-revisada
+Guaíba;Lago às margens de Porto Alegre;2;llm-revisada
+Frevo;Dança de sombrinhas coloridas do carnaval do Recife;1;llm-revisada
+Axé;Ritmo do carnaval de Salvador;1;llm-revisada
+Boi-bumbá;Festa folclórica de Parintins, no Amazonas;2;llm-revisada
+Lapa;Bairro boêmio carioca dos Arcos;2;llm-revisada
+Olinda;Cidade histórica vizinha do Recife;1;llm-revisada
+Paraty;Cidade colonial do litoral fluminense;2;llm-revisada
+Sertão;Interior semiárido do Nordeste;1;llm-revisada
+Ilha;Florianópolis e Vitória ficam numa;1;llm-revisada
+Serra;Gramado e Canela ficam na ___ Gaúcha;1;llm-revisada

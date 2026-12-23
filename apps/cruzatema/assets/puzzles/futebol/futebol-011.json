@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "futebol-011",
+  "theme": "futebol",
+  "format": "americanas",
+  "difficulty": 2,
+  "width": 11,
+  "height": 11,
+  "cells": [
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a6",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "INTERVALO",
+      "clue": "Pausa entre os dois tempos"
+    },
+    {
+      "id": "a8",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "TABELA",
+      "clue": "Troca rápida de passes entre dois jogadores"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CLASSICO",
+      "clue": "Jogo entre grandes rivais"
+    },
+    {
+      "id": "a13",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "MARCACAO",
+      "clue": "Vigiar o adversário de perto"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 10,
+      "col": 3,
+      "answer": "PENEIRA",
+      "clue": "Seletiva para escolher novos jogadores"
+    },
+    {
+      "id": "d1",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "FINAL",
+      "clue": "Jogo que decide o título"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "TRI",
+      "clue": "Título do Brasil em 1970, o terceiro"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "PARADINHA",
+      "clue": "Pausa na corrida antes de bater o pênalti"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "VOLEIO",
+      "clue": "Chute na bola antes que ela toque o chão"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "answer": "DESARME",
+      "clue": "Tirada da bola do adversário"
+    },
+    {
+      "id": "d7",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TIROLIVRE",
+      "clue": "Cobrança de falta"
+    },
+    {
+      "id": "d10",
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "answer": "CAMPO",
+      "clue": "Retângulo de grama onde se joga"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "BASE",
+      "clue": "Categorias de formação de jovens jogadores"
+    },
+    {
+      "id": "d12",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "CERA",
+      "clue": "Enrolação para gastar o tempo"
+    }
+  ]
+}

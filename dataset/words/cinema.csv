@@ -1,0 +1,128 @@
+palavra;dica;dificuldade;fonte
+Filme;Obra contada em imagens em movimento;1;llm-revisada
+Cinema;Sala escura onde se projetam filmes;1;llm-revisada
+Sétima arte;Apelido do cinema;1;llm-revisada
+Tela;Superfície onde o filme é projetado;1;llm-revisada
+Projetor;Aparelho que lança a imagem na tela;1;llm-revisada
+Projecionista;Operador da máquina na cabine de projeção;2;llm-revisada
+Rolo;Carretel onde se enrola o filme;2;llm-revisada
+Película;Fita fotográfica do cinema antigo;2;llm-revisada
+Celuloide;Material das antigas películas;3;llm-revisada
+Pipoca;Petisco clássico da sessão;1;llm-revisada
+Poltrona;Assento da sala de exibição;1;llm-revisada
+Plateia;Público da sala;1;llm-revisada
+Aplauso;Palmas ao fim da sessão;1;llm-revisada
+Lanterninha;Funcionário que guiava o público com uma luz no escuro;2;llm-revisada
+Ingresso;Bilhete para entrar na sessão;1;llm-revisada
+Bilheteria;Guichê de ingressos, e também a renda de um filme;1;llm-revisada
+Sessão;Cada exibição do filme na sala;1;llm-revisada
+Matinê;Sessão no começo da tarde;1;llm-revisada
+Estreia;Primeiro dia de exibição;1;llm-revisada
+Pré-estreia;Exibição especial antes do lançamento;2;llm-revisada
+Trailer;Prévia com cenas do filme;1;llm-revisada
+Cartaz;Pôster de divulgação do filme;1;llm-revisada
+Sinopse;Resumo da história;1;llm-revisada
+Spoiler;Revelação que estraga a surpresa;1;llm-revisada
+Crítica;Avaliação publicada sobre um filme;2;llm-revisada
+Roteiro;Texto com as cenas e falas do filme;1;llm-revisada
+Roteirista;Autor do texto do filme;1;llm-revisada
+Storyboard;Roteiro desenhado quadro a quadro;3;llm-revisada
+Diretor;Quem comanda as filmagens e a visão do filme;1;llm-revisada
+Produtor;Quem cuida do dinheiro e da organização do filme;2;llm-revisada
+Ator;Quem interpreta um papel;1;llm-revisada
+Atriz;Intérprete feminina;1;llm-revisada
+Elenco;Conjunto dos atores do filme;1;llm-revisada
+Figurante;Ator sem fala que compõe o fundo da cena;1;llm-revisada
+Dublê;Quem substitui o ator nas cenas perigosas;1;llm-revisada
+Cachê;Pagamento do ator pelo trabalho;2;llm-revisada
+Protagonista;Personagem principal;1;llm-revisada
+Coadjuvante;Personagem de apoio ao principal;2;llm-revisada
+Personagem;Figura que vive a história;1;llm-revisada
+Papel;Personagem que o ator interpreta;1;llm-revisada
+Vilão;Antagonista malvado;1;llm-revisada
+Mocinho;Herói da história;1;llm-revisada
+Câmera;Aparelho que capta as imagens;1;llm-revisada
+Cinegrafista;Quem opera a câmera;2;llm-revisada
+Claquete;Placa batida antes de cada tomada;1;llm-revisada
+Tomada;Cada vez que se filma uma cena;2;llm-revisada
+Ação;Ordem do diretor para começar a cena;1;llm-revisada
+Corta;Ordem do diretor para parar de filmar;1;llm-revisada
+Cena;Trecho contínuo da história num mesmo lugar;1;llm-revisada
+Plano;Imagem contínua entre dois cortes;3;llm-revisada
+Close;Plano bem fechado no rosto;2;llm-revisada
+Zoom;Aproximação da imagem pela lente;2;llm-revisada
+Enquadramento;O que entra e o que fica fora da imagem;3;llm-revisada
+Corte;Passagem seca de um plano para outro;2;llm-revisada
+Montagem;Etapa de juntar os planos na ordem certa;2;llm-revisada
+Fotografia;Direção de ___: luz e enquadramento do filme;2;llm-revisada
+Microfone;Aparelho que capta a voz dos atores;1;llm-revisada
+Estúdio;Local fechado de filmagem;1;llm-revisada
+Set;Local onde se filma;2;llm-revisada
+Locação;Lugar real escolhido para filmar;2;llm-revisada
+Bastidores;O que acontece por trás das câmeras;1;llm-revisada
+Ensaio;Treino da cena antes de filmar;1;llm-revisada
+Cenário;Ambiente montado onde se filma;1;llm-revisada
+Cenógrafo;Quem projeta os ambientes do filme;2;llm-revisada
+Figurino;Roupas dos personagens;1;llm-revisada
+Figurinista;Quem cria as roupas dos personagens;2;llm-revisada
+Maquiagem;Pintura no rosto do ator para a cena;1;llm-revisada
+Contrarregra;Quem cuida dos objetos de cena;3;llm-revisada
+Maquete;Modelo em miniatura usado nas filmagens;2;llm-revisada
+Trilha;___ sonora, a música do filme;1;llm-revisada
+Dublagem;Troca das vozes originais por outra língua;1;llm-revisada
+Legenda;Texto da fala no pé da tela;1;llm-revisada
+Diálogo;Conversa entre personagens;1;llm-revisada
+Monólogo;Fala longa de um personagem sozinho;2;llm-revisada
+Narração;Voz que conta a história de fora da cena;2;llm-revisada
+Flashback;Volta ao passado no meio da história;2;llm-revisada
+Clímax;Momento de maior tensão da trama;2;llm-revisada
+Desfecho;Final da história;2;llm-revisada
+Trama;Enredo do filme;1;llm-revisada
+Enredo;História contada pelo filme;1;llm-revisada
+Créditos;Lista de nomes no fim do filme;1;llm-revisada
+Abertura;Sequência inicial com o título;2;llm-revisada
+Continuação;Filme que segue a história de outro;1;llm-revisada
+Remake;Nova versão de um filme antigo;2;llm-revisada
+Trilogia;Série de três filmes;1;llm-revisada
+Franquia;Série de filmes de um mesmo universo;2;llm-revisada
+Gênero;Categoria como drama, comédia ou terror;1;llm-revisada
+Comédia;Gênero feito para fazer rir;1;llm-revisada
+Drama;Gênero de conflitos sérios e emoção;1;llm-revisada
+Terror;Gênero de medo e sustos;1;llm-revisada
+Suspense;Gênero que prende pela tensão;1;llm-revisada
+Faroeste;Gênero de caubóis no oeste americano;1;llm-revisada
+Musical;Gênero em que os personagens cantam e dançam;1;llm-revisada
+Romance;Gênero de histórias de amor;1;llm-revisada
+Fantasia;Gênero de magia e mundos imaginários;1;llm-revisada
+Aventura;Gênero de viagens e perigos;1;llm-revisada
+Policial;Gênero de crimes e investigação;1;llm-revisada
+Épico;Filme grandioso, com batalhas e multidões;2;llm-revisada
+Noir;Filme ___, policial sombrio dos anos 40;3;llm-revisada
+Ficção;Obra inventada, o oposto do documentário;2;llm-revisada
+Documentário;Filme sobre fatos reais;1;llm-revisada
+Cinebiografia;Filme sobre a vida de uma pessoa real;2;llm-revisada
+Animação;Filme feito com desenhos ou bonecos;1;llm-revisada
+Desenho;___ animado;1;llm-revisada
+Stop-motion;Animação feita foto a foto com bonecos;2;llm-revisada
+Curta;Filme de poucos minutos;1;llm-revisada
+Longa;Filme de mais de uma hora;1;llm-revisada
+Mudo;Cinema sem falas, como o do início do século 20;1;llm-revisada
+Zumbi;Morto-vivo dos filmes de terror;1;llm-revisada
+Vampiro;Monstro que bebe sangue;1;llm-revisada
+Super-herói;Personagem de poderes extraordinários;1;llm-revisada
+Chanchada;Comédia popular brasileira dos anos 40 e 50;2;llm-revisada
+Cinema Novo;Movimento brasileiro de 'uma câmera na mão e uma ideia na cabeça';2;llm-revisada
+Retomada;Fase de renascimento do cinema brasileiro nos anos 90;3;llm-revisada
+Hollywood;Bairro de Los Angeles símbolo do cinema americano;1;llm-revisada
+Festival;Mostra de filmes com premiação, como a de Cannes;1;llm-revisada
+Cannes;Cidade francesa do festival da Palma de Ouro;2;llm-revisada
+Palma;___ de Ouro, prêmio máximo de Cannes;3;llm-revisada
+Urso;___ de Ouro, prêmio máximo de Berlim;3;llm-revisada
+Leão;___ de Ouro, prêmio máximo de Veneza;3;llm-revisada
+Gramado;Cidade gaúcha com festival de cinema;2;llm-revisada
+Kikito;Troféu do festival de Gramado;3;llm-revisada
+Cinéfilo;Apaixonado por filmes;1;llm-revisada
+Cineclube;Grupo que exibe e debate filmes;2;llm-revisada
+Drive-in;Cinema ao ar livre, assistido de dentro do carro;2;llm-revisada
+Óculos;Acessório para ver filme em 3D;1;llm-revisada
+Censura;Corte ou proibição imposta a um filme;2;llm-revisada

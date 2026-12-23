@@ -25,6 +25,11 @@ type Config struct {
 	DailyPool int
 	// Theme, if set, limits generation to one theme.
 	Theme string
+	// MaxUses caps how many puzzles of a theme may use the same word, so
+	// short words that cross easily (siglas, RA, EMA) do not fill every
+	// grid. A puzzle that cannot be laid out within the cap is retried with
+	// the cap one higher, until the whole pool is allowed. 0 means no cap.
+	MaxUses int
 }
 
 // Result is the generated content.
@@ -110,7 +115,7 @@ func themePuzzles(theme dataset.Theme, words []dataset.Word, cfg Config) ([]*puz
 			for range cfg.Count {
 				seq++
 				id := fmt.Sprintf("%s-%03d", theme.ID, seq)
-				p, err := build(id, theme.ID, format, difficulty, pool, uses, cfg.Seed)
+				p, err := buildCapped(id, theme.ID, format, difficulty, pool, uses, cfg)
 				if err != nil {
 					return nil, err
 				}
@@ -122,6 +127,36 @@ func themePuzzles(theme dataset.Theme, words []dataset.Word, cfg Config) ([]*puz
 		}
 	}
 	return out, nil
+}
+
+// buildCapped builds a puzzle from the words used fewer than cfg.MaxUses
+// times, raising the cap one at a time while the layout fails.
+func buildCapped(id, theme string, format puzzle.Format, difficulty int, pool []dataset.Word, uses map[string]int, cfg Config) (*puzzle.Puzzle, error) {
+	if cfg.MaxUses <= 0 {
+		return build(id, theme, format, difficulty, pool, uses, cfg.Seed)
+	}
+	for limit := cfg.MaxUses; ; limit++ {
+		words := fresh(pool, uses, limit)
+		p, err := build(id, theme, format, difficulty, words, uses, cfg.Seed)
+		if err == nil || len(words) == len(pool) {
+			return p, err
+		}
+	}
+}
+
+// fresh returns the words of pool used fewer than maxUses times; all of
+// pool when maxUses is 0.
+func fresh(pool []dataset.Word, uses map[string]int, maxUses int) []dataset.Word {
+	if maxUses <= 0 {
+		return pool
+	}
+	var out []dataset.Word
+	for _, w := range pool {
+		if uses[w.Answer] < maxUses {
+			out = append(out, w)
+		}
+	}
+	return out
 }
 
 func cmpString(a, b string) int {

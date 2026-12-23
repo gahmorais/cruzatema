@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "id": "espaco-sideral-022",
+  "theme": "espaco-sideral",
+  "format": "americanas",
+  "difficulty": 3,
+  "width": 13,
+  "height": 13,
+  "cells": [
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "B"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    },
+    {
+      "t": "L"
+    }
+  ],
+  "entries": [
+    {
+      "id": "a1",
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "ERIS",
+      "clue": "Planeta-anão um pouco mais massivo que Plutão"
+    },
+    {
+      "id": "a7",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "AFELIO",
+      "clue": "Ponto da órbita mais distante do Sol"
+    },
+    {
+      "id": "a9",
+      "direction": "across",
+      "row": 4,
+      "col": 8,
+      "answer": "FOBOS",
+      "clue": "Maior das duas luas de Marte"
+    },
+    {
+      "id": "a10",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MARCIANO",
+      "clue": "Habitante imaginário do planeta vermelho"
+    },
+    {
+      "id": "a12",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "answer": "COSMOS",
+      "clue": "O universo visto como um todo ordenado"
+    },
+    {
+      "id": "a14",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "TRITAO",
+      "clue": "Maior lua de Netuno, que gira ao contrário"
+    },
+    {
+      "id": "a15",
+      "direction": "across",
+      "row": 10,
+      "col": 1,
+      "answer": "SAGAN",
+      "clue": "Astrônomo americano do 'Pálido Ponto Azul'"
+    },
+    {
+      "id": "a16",
+      "direction": "across",
+      "row": 12,
+      "col": 2,
+      "answer": "VEGA",
+      "clue": "Estrela brilhante da constelação de Lira"
+    },
+    {
+      "id": "a17",
+      "direction": "across",
+      "row": 12,
+      "col": 7,
+      "answer": "OLIMPO",
+      "clue": "Monte de Marte, o maior vulcão conhecido"
+    },
+    {
+      "id": "d2",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "SAGITARIO",
+      "clue": "Constelação do zodíaco na direção do centro da Via Láctea"
+    },
+    {
+      "id": "d3",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "PERIELIO",
+      "clue": "Ponto da órbita mais próximo do Sol"
+    },
+    {
+      "id": "d4",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "COSMOLOGIA",
+      "clue": "Estudo da origem e da evolução do universo"
+    },
+    {
+      "id": "d5",
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "answer": "CERES",
+      "clue": "Planeta-anão do cinturão de asteroides"
+    },
+    {
+      "id": "d6",
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "ANABRANCA",
+      "clue": "O que sobra de uma estrela como o Sol quando o combustível acaba"
+    },
+    {
+      "id": "d8",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "DEIMOS",
+      "clue": "Menor das duas luas de Marte"
+    },
+    {
+      "id": "d11",
+      "direction": "down",
+      "row": 7,
+      "col": 12,
+      "answer": "BOLIDO",
+      "clue": "Meteoro muito brilhante"
+    },
+    {
+      "id": "d13",
+      "direction": "down",
+      "row": 8,
+      "col": 5,
+      "answer": "SONDA",
+      "clue": "Nave sem tripulantes enviada para explorar outros astros"
+    },
+    {
+      "id": "d14",
+      "direction": "down",
+      "row": 8,
+      "col": 7,
+      "answer": "TOURO",
+      "clue": "Constelação do zodíaco com as Plêiades"
+    }
+  ]
+}

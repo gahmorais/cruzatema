@@ -172,3 +172,34 @@ func TestRunFailsWithTooFewWords(t *testing.T) {
 		t.Error("want an error when no puzzle can be built")
 	}
 }
+
+func TestMaxUses(t *testing.T) {
+	maxUse := func(cfg Config) int {
+		t.Helper()
+		res, err := Run(load(t), cfg)
+		if err != nil {
+			t.Fatal(err)
+		}
+		uses := map[string]int{}
+		top := 0
+		for _, p := range res.Puzzles {
+			for _, e := range p.Entries {
+				uses[e.Answer]++
+				top = max(top, uses[e.Answer])
+			}
+		}
+		return top
+	}
+	cfg := Config{Seed: 42, Count: 3, Formats: both}
+	uncapped := maxUse(cfg)
+	cfg.MaxUses = 3
+	capped := maxUse(cfg)
+	if capped >= uncapped {
+		t.Errorf("cap did not spread words: most used word in %d puzzles, %d without cap", capped, uncapped)
+	}
+	// A cap too small to lay out a grid is raised until one fits.
+	cfg.MaxUses = 1
+	if got := maxUse(cfg); got <= 1 {
+		t.Errorf("most used word in %d puzzles; want the cap raised to reuse words", got)
+	}
+}

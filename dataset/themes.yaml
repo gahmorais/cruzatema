@@ -10,3 +10,15 @@ themes:
   - id: fauna-flora
     name: Fauna e flora
     description: Animais e plantas do Brasil.
+  - id: ciencia
+    name: Ciência
+    description: Química, física, biologia e os cientistas que fizeram história.
+  - id: espaco-sideral
+    name: Espaço sideral
+    description: Planetas, estrelas, constelações e a exploração do espaço.
+  - id: futebol
+    name: Futebol
+    description: Posições, regras, dribles e o vocabulário da bola.
+  - id: cinema
+    name: Cinema
+    description: Gêneros, bastidores e o vocabulário da sétima arte.

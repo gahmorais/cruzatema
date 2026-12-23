@@ -1,0 +1,133 @@
+palavra;dica;dificuldade;fonte
+Gol;Bola na rede, objetivo do jogo;1;llm-revisada
+Bola;Objeto chutado pelos jogadores;1;llm-revisada
+Trave;Poste vertical da meta;1;llm-revisada
+Travessão;Barra horizontal da meta;1;llm-revisada
+Rede;Malha presa atrás da meta;1;llm-revisada
+Goleiro;Único jogador que pode usar as mãos dentro da área;1;llm-revisada
+Zagueiro;Defensor que joga pelo centro;1;llm-revisada
+Zaga;Linha de defesa do time;1;llm-revisada
+Lateral;Jogador que defende e ataca pelos lados do campo;1;llm-revisada
+Volante;Meio-campista de marcação, à frente da defesa;2;llm-revisada
+Meia;Jogador de criação no meio de campo;1;llm-revisada
+Atacante;Jogador que fica mais perto do gol adversário;1;llm-revisada
+Centroavante;Camisa 9, o homem-gol da área;1;llm-revisada
+Ponta;Atacante que joga aberto pelos lados;2;llm-revisada
+Líbero;Zagueiro que joga na sobra, atrás da linha de defesa;3;llm-revisada
+Árbitro;Juiz da partida;1;llm-revisada
+Bandeirinha;Auxiliar que sinaliza o impedimento erguendo uma flâmula;1;llm-revisada
+Apito;Instrumento do juiz;1;llm-revisada
+Cartão;Amarelo ou vermelho, mostrado pelo juiz;1;llm-revisada
+Expulsão;Saída do jogador depois do vermelho;1;llm-revisada
+Suspensão;Punição que tira o jogador das próximas partidas;2;llm-revisada
+Súmula;Relatório do árbitro sobre a partida;3;llm-revisada
+VAR;Árbitro de vídeo;1;llm-revisada
+Falta;Infração cometida contra o adversário;1;llm-revisada
+Pênalti;Cobrança da marca a onze metros;1;llm-revisada
+Paradinha;Pausa na corrida antes de bater o pênalti;2;llm-revisada
+Escanteio;Cobrança feita do canto do campo;1;llm-revisada
+Impedimento;Posição irregular do atacante no momento do passe;1;llm-revisada
+Tiro de meta;Reposição do goleiro depois que a bola sai pela linha de fundo;2;llm-revisada
+Tiro livre;Cobrança de falta;2;llm-revisada
+Barreira;Jogadores lado a lado para bloquear a cobrança de falta;1;llm-revisada
+Gramado;Tapete verde onde se joga;1;llm-revisada
+Campo;Retângulo de grama onde se joga;1;llm-revisada
+Área;Região retangular em frente ao gol;1;llm-revisada
+Meio-campo;Setor central do gramado;1;llm-revisada
+Estádio;Local dos jogos, com arquibancadas;1;llm-revisada
+Arquibancada;Degraus onde fica o público;1;llm-revisada
+Vestiário;Onde os jogadores trocam de roupa;1;llm-revisada
+Torcida;Grupo que canta e apoia o time no estádio;1;llm-revisada
+Gandula;Quem devolve a bola que sai de campo;1;llm-revisada
+Narrador;Quem descreve o jogo no rádio ou na TV;1;llm-revisada
+Comentarista;Quem analisa a partida durante a transmissão;2;llm-revisada
+Mascote;Bicho ou boneco que simboliza o time;1;llm-revisada
+Chuteira;Calçado com travas;1;llm-revisada
+Caneleira;Proteção que vai por baixo do meião;1;llm-revisada
+Meião;Meia comprida do uniforme;2;llm-revisada
+Calção;Short do uniforme;1;llm-revisada
+Camisa;Peça do uniforme com o número nas costas;1;llm-revisada
+Uniforme;Camisa, calção e meião do time;1;llm-revisada
+Braçadeira;Faixa no braço do capitão;2;llm-revisada
+Capitão;Líder do time em campo;1;llm-revisada
+Técnico;Quem escala e comanda o time;1;llm-revisada
+Escalação;Lista dos titulares do time;1;llm-revisada
+Reserva;Jogador que começa no banco;1;llm-revisada
+Esquema;Disposição tática dos jogadores, como o 4-4-2;2;llm-revisada
+Tática;Plano de jogo do treinador;2;llm-revisada
+Treino;Sessão de preparação dos jogadores;1;llm-revisada
+Olheiro;Quem observa jovens talentos para os clubes;2;llm-revisada
+Base;Categorias de formação de jovens jogadores;2;llm-revisada
+Peneira;Seletiva para escolher novos jogadores;2;llm-revisada
+Craque;Jogador excepcional;1;llm-revisada
+Perna de pau;Jogador muito ruim;1;llm-revisada
+Cartola;Dirigente de clube;2;llm-revisada
+Clube;Associação que mantém um time;1;llm-revisada
+Transferência;Passagem de um jogador de um clube para outro;2;llm-revisada
+Drible;Jogada para passar pelo marcador com a bola dominada;1;llm-revisada
+Chapéu;Drible em que a bola passa por cima da cabeça do adversário;2;llm-revisada
+Caneta;Drible com a bola entre as pernas do adversário;2;llm-revisada
+Pedalada;Drible de passar os pés por cima da bola;2;llm-revisada
+Elástico;Drible de levar a bola para um lado e puxar para o outro;3;llm-revisada
+Bicicleta;Chute acrobático de costas, com o corpo no ar;1;llm-revisada
+Voleio;Chute na bola antes que ela toque o chão;2;llm-revisada
+Cabeçada;Toque na bola com a cabeça;1;llm-revisada
+Peixinho;Cabeçada mergulhando para a frente;2;llm-revisada
+Trivela;Chute com a parte de fora do pé;3;llm-revisada
+Folha seca;Chute que sobe e cai de repente, como uma folha;3;llm-revisada
+Cavadinha;Toque por baixo da bola para encobrir o goleiro;2;llm-revisada
+Letra;Chute cruzando uma perna por trás da outra;3;llm-revisada
+Calcanhar;Toque com a parte de trás do pé;1;llm-revisada
+Chute;Golpe na bola com o pé;1;llm-revisada
+Embaixadinha;Malabarismo de manter a bola no ar sem deixá-la cair;1;llm-revisada
+Cruzamento;Bola levantada da ponta para a área;1;llm-revisada
+Passe;Bola entregue a um companheiro;1;llm-revisada
+Assistência;Passe que resulta em gol;2;llm-revisada
+Lançamento;Passe longo para o companheiro correr;2;llm-revisada
+Tabela;Troca rápida de passes entre dois jogadores;2;llm-revisada
+Finalização;Chute a gol;2;llm-revisada
+Rebote;Bola que sobra depois da defesa do goleiro;2;llm-revisada
+Contra-ataque;Ataque rápido logo depois de recuperar a bola;1;llm-revisada
+Marcação;Vigiar o adversário de perto;2;llm-revisada
+Desarme;Tirada da bola do adversário;2;llm-revisada
+Carrinho;Entrada deslizando no chão para tirar a bola;1;llm-revisada
+Retranca;Time todo fechado na defesa;2;llm-revisada
+Simulação;Fingir uma falta para enganar o juiz;2;llm-revisada
+Cera;Enrolação para gastar o tempo;2;llm-revisada
+Catimba;Malandragem para irritar o rival e ganhar tempo;3;llm-revisada
+Firula;Enfeite desnecessário com a bola;3;llm-revisada
+Frango;Bola fácil que o goleiro deixa entrar;1;llm-revisada
+Golaço;Gol muito bonito;1;llm-revisada
+Gol olímpico;Gol direto da cobrança de escanteio;2;llm-revisada
+Goleada;Vitória por muitos gols de diferença;1;llm-revisada
+Empate;Resultado igual para os dois times;1;llm-revisada
+Virada;Vitória de quem estava perdendo;1;llm-revisada
+Zebra;Resultado inesperado;1;llm-revisada
+Placar;Marcador de gols do jogo;1;llm-revisada
+Saldo;Diferença entre gols feitos e sofridos;2;llm-revisada
+Intervalo;Pausa entre os dois tempos;1;llm-revisada
+Acréscimo;Minutos a mais no fim de cada tempo;2;llm-revisada
+Prorrogação;Tempo extra depois de um empate no mata-mata;1;llm-revisada
+Mata-mata;Fase eliminatória, em que quem perde sai;1;llm-revisada
+Clássico;Jogo entre grandes rivais;1;llm-revisada
+Campeonato;Competição com vários times;1;llm-revisada
+Rodada;Conjunto de jogos de uma etapa do campeonato;2;llm-revisada
+Turno;Metade do campeonato de pontos corridos;2;llm-revisada
+Lanterna;Último colocado;1;llm-revisada
+Invicto;Sem nenhuma derrota;2;llm-revisada
+Rebaixamento;Queda para a divisão inferior;2;llm-revisada
+Artilheiro;Jogador que mais marcou no campeonato;1;llm-revisada
+Final;Jogo que decide o título;1;llm-revisada
+Taça;Troféu da conquista;1;llm-revisada
+Copa;Torneio disputado em jogos eliminatórios;1;llm-revisada
+Seleção;Time que representa o país;1;llm-revisada
+Tri;Título do Brasil em 1970, o terceiro;2;llm-revisada
+Tetra;Título do Brasil em 1994, o quarto;1;llm-revisada
+Penta;Título do Brasil em 2002, o quinto;1;llm-revisada
+Maracanã;Estádio carioca da final de 1950;1;llm-revisada
+Maracanaço;Derrota do Brasil para o Uruguai na final de 1950, em casa;2;llm-revisada
+Pacaembu;Estádio paulistano que abriga o Museu do Futebol;2;llm-revisada
+Mineirão;Grande estádio de Belo Horizonte;2;llm-revisada
+Várzea;Futebol amador de campo de terra;2;llm-revisada
+Pelada;Jogo informal entre amigos;1;llm-revisada
+Futsal;Futebol de quadra, com cinco por time;1;llm-revisada

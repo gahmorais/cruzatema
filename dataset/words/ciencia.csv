@@ -1,0 +1,202 @@
+palavra;dica;dificuldade;fonte
+Átomo;Menor partícula de um elemento químico que mantém suas propriedades;1;llm-revisada
+Próton;Partícula de carga positiva do núcleo atômico;1;llm-revisada
+Nêutron;Partícula sem carga do núcleo atômico;1;llm-revisada
+Elétron;Partícula de carga negativa que gira em torno do núcleo;1;llm-revisada
+Núcleo;Centro do átomo e também a parte da célula que guarda o DNA;1;llm-revisada
+Molécula;Conjunto de átomos unidos por ligações químicas;1;llm-revisada
+Célula;Unidade básica de todo ser vivo;1;llm-revisada
+Gene;Trecho de DNA com a receita de uma característica hereditária;1;llm-revisada
+DNA;Molécula em dupla hélice que guarda a informação genética;1;llm-revisada
+RNA;Ácido nucleico que leva a mensagem do DNA para fabricar proteínas;2;llm-revisada
+Proteína;Nutriente formado por cadeias de aminoácidos;1;llm-revisada
+Enzima;Proteína que acelera reações no organismo;2;llm-revisada
+Vírus;Agente infeccioso que só se reproduz dentro de células;1;llm-revisada
+Bactéria;Ser vivo unicelular sem núcleo definido;1;llm-revisada
+Fungo;Reino do bolor, do cogumelo e do fermento;1;llm-revisada
+Mitose;Divisão celular que gera duas células iguais;2;llm-revisada
+Meiose;Divisão celular que forma os gametas;3;llm-revisada
+Gameta;Célula reprodutiva, como o óvulo ou o espermatozoide;2;llm-revisada
+Óvulo;Gameta feminino;1;llm-revisada
+Clorofila;Pigmento verde que capta a luz nas plantas;1;llm-revisada
+Fotossíntese;Processo em que a planta produz açúcar com luz, água e gás carbônico;1;llm-revisada
+Oxigênio;Gás que respiramos, de símbolo O;1;llm-revisada
+Hidrogênio;Elemento mais leve e mais abundante do universo;1;llm-revisada
+Carbono;Elemento base da química orgânica, de símbolo C;1;llm-revisada
+Nitrogênio;Gás que forma cerca de 78% do ar;2;llm-revisada
+Hélio;Gás nobre que faz o balão de festa subir;1;llm-revisada
+Neônio;Gás nobre dos letreiros luminosos vermelhos;2;llm-revisada
+Ferro;Metal de símbolo Fe, presente no sangue;1;llm-revisada
+Ouro;Metal precioso de símbolo Au;1;llm-revisada
+Prata;Metal precioso de símbolo Ag;1;llm-revisada
+Cobre;Metal avermelhado dos fios elétricos, de símbolo Cu;1;llm-revisada
+Sódio;Metal do sal de cozinha, de símbolo Na;2;llm-revisada
+Potássio;Elemento de símbolo K, abundante na banana;2;llm-revisada
+Cálcio;Elemento dos ossos e dentes, de símbolo Ca;1;llm-revisada
+Mercúrio;Metal líquido dos termômetros antigos;2;llm-revisada
+Urânio;Elemento radioativo usado em usinas nucleares;2;llm-revisada
+Chumbo;Metal pesado de símbolo Pb;2;llm-revisada
+Zinco;Metal que reveste o aço galvanizado;2;llm-revisada
+Silício;Elemento dos chips de computador, de símbolo Si;2;llm-revisada
+Enxofre;Elemento amarelo de símbolo S;2;llm-revisada
+Cloro;Elemento usado para tratar a água da piscina;1;llm-revisada
+Flúor;Elemento adicionado à pasta de dente;1;llm-revisada
+Iodo;Elemento adicionado ao sal para prevenir o bócio;2;llm-revisada
+Fósforo;Elemento de símbolo P, e também o palito de acender fogo;1;llm-revisada
+Ácido;Substância com pH abaixo de 7;1;llm-revisada
+Base;Substância com pH acima de 7;2;llm-revisada
+Sal;Produto da reação entre um ácido e uma base;2;llm-revisada
+pH;Escala de acidez que vai de 0 a 14;2;llm-revisada
+Neutro;Com pH 7, nem ácido nem básico;2;llm-revisada
+Íon;Átomo com carga elétrica;2;llm-revisada
+Isótopo;Átomo do mesmo elemento com número diferente de nêutrons;3;llm-revisada
+Mol;Unidade de quantidade de matéria;3;llm-revisada
+Catalisador;Substância que acelera uma reação sem ser consumida;2;llm-revisada
+Oxidação;Reação em que se perdem elétrons;2;llm-revisada
+Ferrugem;Óxido avermelhado que se forma no ferro exposto à umidade;1;llm-revisada
+Fusão;Passagem do sólido para o líquido;1;llm-revisada
+Ebulição;Passagem do líquido para o gás, com formação de bolhas;2;llm-revisada
+Sublimação;Passagem direta do sólido para o gás;2;llm-revisada
+Condensação;Passagem do vapor para o líquido;2;llm-revisada
+Evaporação;Passagem lenta da água líquida para vapor, sem ferver;1;llm-revisada
+Gravidade;Força que atrai os corpos para o chão;1;llm-revisada
+Inércia;Tendência de um corpo de manter seu estado de repouso ou movimento;2;llm-revisada
+Força;Grandeza medida em newtons;1;llm-revisada
+Energia;Capacidade de realizar trabalho;1;llm-revisada
+Massa;Quantidade de matéria de um corpo, medida em quilos;1;llm-revisada
+Peso;Força com que a gravidade puxa um corpo;2;llm-revisada
+Velocidade;Distância percorrida por unidade de tempo;1;llm-revisada
+Aceleração;Variação da velocidade ao longo do tempo;2;llm-revisada
+Atrito;Força que se opõe ao deslizamento entre superfícies;1;llm-revisada
+Pressão;Força dividida pela área;2;llm-revisada
+Densidade;Massa dividida pelo volume;2;llm-revisada
+Volume;Espaço ocupado por um corpo;1;llm-revisada
+Temperatura;Medida do grau de agitação das partículas;2;llm-revisada
+Calor;Energia térmica que passa do corpo quente para o frio;1;llm-revisada
+Luz;Radiação visível ao olho humano;1;llm-revisada
+Som;Onda mecânica que se propaga pelo ar até o ouvido;1;llm-revisada
+Onda;Perturbação que transporta energia sem transportar matéria;2;llm-revisada
+Eco;Som refletido que volta a quem o emitiu;1;llm-revisada
+Frequência;Número de oscilações por segundo;2;llm-revisada
+Hertz;Unidade de frequência;2;llm-revisada
+Watt;Unidade de potência;2;llm-revisada
+Volt;Unidade de tensão elétrica;2;llm-revisada
+Ampere;Unidade de corrente elétrica;3;llm-revisada
+Joule;Unidade de energia;2;llm-revisada
+Kelvin;Escala de temperatura que começa no zero absoluto;2;llm-revisada
+Celsius;Escala em que a água ferve a 100 graus;1;llm-revisada
+Ímã;Objeto que atrai o ferro;1;llm-revisada
+Magnetismo;Propriedade de atrair metais, como a da bússola;2;llm-revisada
+Circuito;Caminho fechado por onde passa a corrente elétrica;2;llm-revisada
+Prisma;Peça de vidro que decompõe a luz branca em cores;2;llm-revisada
+Lente;Vidro curvo que desvia a luz, como a dos óculos;1;llm-revisada
+Espelho;Superfície que reflete imagens;1;llm-revisada
+Refração;Desvio da luz ao mudar de meio, como no lápis dentro do copo d'água;3;llm-revisada
+Reflexão;Volta da luz ao bater numa superfície;2;llm-revisada
+Arco-íris;Faixa de cores formada pela luz do sol nas gotas de chuva;1;llm-revisada
+Microscópio;Instrumento para ver o que é pequeno demais a olho nu;1;llm-revisada
+Termômetro;Instrumento que mede a temperatura;1;llm-revisada
+Barômetro;Instrumento que mede a pressão do ar;2;llm-revisada
+Balança;Instrumento que mede a massa;1;llm-revisada
+Laboratório;Lugar onde se fazem experimentos;1;llm-revisada
+Hipótese;Explicação provisória que o experimento vai testar;2;llm-revisada
+Teoria;Explicação bem testada de um conjunto de fatos;2;llm-revisada
+Experimento;Teste controlado para verificar uma hipótese;1;llm-revisada
+Cientista;Pessoa que pesquisa usando o método científico;1;llm-revisada
+Einstein;Físico da teoria da relatividade;1;llm-revisada
+Newton;Físico inglês da gravitação universal e das três leis do movimento;1;llm-revisada
+Darwin;Naturalista inglês da evolução por seleção natural;1;llm-revisada
+Galileu;Italiano que apontou a luneta para o céu e defendeu que a Terra gira em torno do Sol;2;llm-revisada
+Curie;Sobrenome de Marie, pioneira da radioatividade e duas vezes Nobel;2;llm-revisada
+Pasteur;Cientista francês da vacina antirrábica;2;llm-revisada
+Mendel;Monge que descobriu as leis da hereditariedade cruzando ervilhas;2;llm-revisada
+Lavoisier;Químico francês do 'nada se cria, nada se perde, tudo se transforma';2;llm-revisada
+Fleming;Escocês que descobriu a penicilina;2;llm-revisada
+Chagas;Médico brasileiro que descreveu a doença transmitida pelo barbeiro;2;llm-revisada
+Oswaldo Cruz;Sanitarista que dá nome à fundação de pesquisa do Rio de Janeiro;2;llm-revisada
+Santos Dumont;Inventor brasileiro do 14-Bis;1;llm-revisada
+Penicilina;Primeiro antibiótico, extraído de um fungo;2;llm-revisada
+Antibiótico;Remédio que combate bactérias;1;llm-revisada
+Vacina;Preparado que ensina o corpo a se defender de uma doença;1;llm-revisada
+Anticorpo;Proteína de defesa que reconhece invasores;2;llm-revisada
+Imunidade;Capacidade do corpo de se defender de doenças;2;llm-revisada
+Evolução;Mudança das espécies ao longo das gerações;1;llm-revisada
+Fóssil;Resto de ser vivo preservado em rocha;1;llm-revisada
+Dinossauro;Réptil gigante extinto há cerca de 66 milhões de anos;1;llm-revisada
+Espécie;Grupo de seres que se cruzam entre si e têm filhos férteis;2;llm-revisada
+Ecossistema;Conjunto de seres vivos e do ambiente em que interagem;2;llm-revisada
+Habitat;Lugar onde vive uma espécie;2;llm-revisada
+Predador;Animal que caça outros para comer;1;llm-revisada
+Herbívoro;Animal que só come plantas;1;llm-revisada
+Carnívoro;Animal que se alimenta de carne;1;llm-revisada
+Onívoro;Animal que come de tudo;2;llm-revisada
+Mamífero;Animal que amamenta os filhotes;1;llm-revisada
+Réptil;Animal de pele com escamas, como o lagarto;1;llm-revisada
+Anfíbio;Animal que vive entre a água e a terra, como o sapo;1;llm-revisada
+Vertebrado;Animal com esqueleto interno e coluna;2;llm-revisada
+Esqueleto;Conjunto dos ossos do corpo;1;llm-revisada
+Neurônio;Célula do sistema nervoso;1;llm-revisada
+Cérebro;Órgão que comanda o sistema nervoso;1;llm-revisada
+Coração;Órgão que bombeia o sangue;1;llm-revisada
+Pulmão;Órgão da respiração;1;llm-revisada
+Fígado;Maior glândula do corpo, que produz a bile;2;llm-revisada
+Rim;Órgão que filtra o sangue e produz a urina;1;llm-revisada
+Estômago;Órgão em forma de bolsa onde o alimento é digerido pelo suco gástrico;1;llm-revisada
+Intestino;Tubo onde se absorvem os nutrientes;1;llm-revisada
+Hemácia;Glóbulo vermelho do sangue;2;llm-revisada
+Plaqueta;Fragmento de célula que ajuda o sangue a coagular;2;llm-revisada
+Hormônio;Mensageiro químico do corpo, como a adrenalina;2;llm-revisada
+Insulina;Hormônio que controla o açúcar no sangue;2;llm-revisada
+Glicose;Açúcar que é a principal fonte de energia das células;2;llm-revisada
+Vitamina;Nutriente que o corpo precisa em pequena quantidade;1;llm-revisada
+Caloria;Unidade de energia dos alimentos;1;llm-revisada
+Mitocôndria;Organela que produz energia na célula;2;llm-revisada
+Ribossomo;Organela que fabrica proteínas;3;llm-revisada
+Cromossomo;Estrutura que carrega os genes, 46 nas células humanas;2;llm-revisada
+Genoma;Conjunto completo do DNA de um ser vivo;2;llm-revisada
+Mutação;Alteração no material genético;2;llm-revisada
+Clone;Cópia genética idêntica de um ser vivo;2;llm-revisada
+Osmose;Passagem de água por uma membrana, do meio menos para o mais concentrado;3;llm-revisada
+Difusão;Espalhamento de partículas do meio mais para o menos concentrado;3;llm-revisada
+Radiação;Energia emitida em ondas ou partículas;2;llm-revisada
+Raio-X;Radiação usada para ver os ossos;1;llm-revisada
+Laser;Feixe de luz concentrada de uma só cor;2;llm-revisada
+Relatividade;Teoria de Einstein sobre espaço, tempo e gravidade;2;llm-revisada
+Vácuo;Espaço sem matéria;2;llm-revisada
+Quark;Partícula que forma prótons e nêutrons;3;llm-revisada
+Fóton;Partícula de luz;2;llm-revisada
+Bóson;Tipo de partícula, como a de Higgs;3;llm-revisada
+Química;Ciência que estuda a matéria e suas transformações;1;llm-revisada
+Física;Ciência que estuda matéria, energia e movimento;1;llm-revisada
+Biologia;Ciência que estuda os seres vivos;1;llm-revisada
+Geologia;Ciência que estuda as rochas e a estrutura da Terra;1;llm-revisada
+Genética;Ramo da biologia que estuda a hereditariedade;2;llm-revisada
+Botânica;Ciência que estuda as plantas;1;llm-revisada
+Zoologia;Ciência que estuda os animais;1;llm-revisada
+Ecologia;Ciência das relações entre os seres vivos e o ambiente;2;llm-revisada
+Microbiologia;Estudo de bactérias, vírus e fungos;3;llm-revisada
+Paleontologia;Ciência que estuda os fósseis;2;llm-revisada
+Magma;Rocha derretida no interior da Terra;1;llm-revisada
+Lava;Magma que sai pela cratera;1;llm-revisada
+Vulcão;Montanha por onde sai rocha derretida;1;llm-revisada
+Terremoto;Tremor causado pelo movimento das placas tectônicas;1;llm-revisada
+Mineral;Sólido natural de composição química definida, como o quartzo;2;llm-revisada
+Quartzo;Mineral mais comum na areia;2;llm-revisada
+Diamante;Forma mais dura do carbono;1;llm-revisada
+Grafite;Forma do carbono usada no lápis;2;llm-revisada
+Polímero;Molécula gigante de unidades repetidas, como a do plástico;3;llm-revisada
+Petróleo;Óleo fóssil de onde vêm a gasolina e o plástico;1;llm-revisada
+Combustão;Queima, reação com oxigênio que libera calor;2;llm-revisada
+Ozônio;Gás da camada que filtra os raios ultravioleta;2;llm-revisada
+Gás carbônico;CO2, liberado na respiração e nas queimadas;1;llm-revisada
+Água;Substância de fórmula H2O;1;llm-revisada
+Vapor;Água em estado gasoso;1;llm-revisada
+Gelo;Água em estado sólido;1;llm-revisada
+Mistura;Junção de substâncias que não reagem entre si;2;llm-revisada
+Solução;Mistura homogênea, como água com açúcar;2;llm-revisada
+Solvente;Líquido que dissolve outra substância;2;llm-revisada
+Filtração;Separação de um sólido de um líquido com papel ou pano;2;llm-revisada
+Destilação;Separação de líquidos por evaporação e condensação;3;llm-revisada
+Nobel;Prêmio sueco dado a cientistas desde 1901;1;llm-revisada
+Robô;Máquina programável que executa tarefas;1;llm-revisada
+Algoritmo;Sequência de passos para resolver um problema;2;llm-revisada

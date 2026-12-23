@@ -94,7 +94,7 @@ Offline: `pool[hash(dataLocal YYYY-MM-DD) % pool.length]`, com o pool sendo um c
 ### Regras do dataset
 - Nunca copiar dicas de revistas ou apps concorrentes (copyright).
 - Fontes abertas (Wiktionary PT, CC BY-SA; Dicionário Aberto) exigem atribuição. Registre a fonte em cada linha e mantenha `dataset/ATTRIBUTION.md` atualizado.
-- Dicas geradas com auxílio de LLM passam por revisão humana antes de entrar no dataset.
+- Dicas geradas com auxílio de LLM passam por revisão humana antes de entrar no dataset: nascem em `dataset/drafts/<tema>.csv` com fonte `llm-rascunho`, e só as linhas marcadas `llm-revisada` (ou `autoral`) vão para `dataset/words/` com `tool/promote_reviewed.sh <tema>`. O gerador recusa `llm-rascunho` e fontes fora do `ATTRIBUTION.md`.
 - Temas não usam marcas, escudos ou imagens de terceiros.
 
 ## Convenções

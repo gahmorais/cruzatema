@@ -35,7 +35,11 @@ func TestParseWords(t *testing.T) {
 				"Figo;Fruta;1; \n" +
 				"Caju;Fruta;1;autoral\n" +
 				"caju;Outra;2;autoral\n" +
-				"Coco;Fruta;1\n",
+				"Coco;Fruta;1\n" +
+				"Cajá-manga do Pará;Fruta;1;autoral\n" +
+				"Cajá;O cajá é amarelo;1;autoral\n" +
+				"São Paulo;Estado de São-Paulo;1;autoral\n" +
+				"SP;Sigla paulista;1;autoral\n",
 			wantErr: []string{
 				`:2: word "R2D2"`,
 				`:3: word "A" is too short`,
@@ -45,6 +49,9 @@ func TestParseWords(t *testing.T) {
 				`:7: word "Figo" has no source`,
 				`:9: CAJU repeats line 8`,
 				"wrong number of fields",
+				`:11: word "Cajá-manga do Pará" is longer than 13 letters`,
+				`:12: clue of "Cajá" contains the answer`,
+				`:13: clue of "São Paulo" contains the answer`,
 			},
 		},
 	}
@@ -123,6 +130,7 @@ func TestLoad(t *testing.T) {
 	write(t, filepath.Join(dir, "themes.yaml"),
 		"themes:\n  - id: frutas\n    name: Frutas\n    description: d\n  - id: vazio\n    name: Vazio\n    description: d\n")
 	write(t, filepath.Join(dir, "words", "frutas.csv"), "palavra;dica;dificuldade;fonte\nUva;Fruta do vinho;1;teste\n")
+	write(t, filepath.Join(dir, "ATTRIBUTION.md"), "| Fonte | Licença |\n|---|---|\n| `teste` | CC0 |\n")
 
 	ds, err := Load(dir)
 	if err != nil {
@@ -144,5 +152,73 @@ func TestLoad(t *testing.T) {
 	}
 	if _, err := Load(filepath.Join(dir, "missing")); err == nil {
 		t.Error("want error for a missing dataset")
+	}
+}
+
+func TestLoadSources(t *testing.T) {
+	csv := "palavra;dica;dificuldade;fonte\n" +
+		"Uva;Fruta do vinho;1;autoral\n" +
+		"Pera;Fruta de inverno;1;llm-revisada\n" +
+		"Figo;Fruta da figueira;1;wiktionary-pt\n" +
+		"Kiwi;Fruta peluda;1;llm-rascunho\n" +
+		"Caju;Fruta do cajueiro;1;revista\n"
+	tests := []struct {
+		name        string
+		attribution string
+		wantErr     []string
+	}{
+		{
+			name:        "declared open source",
+			attribution: "| Fonte | Licença |\n|---|---|\n| `wiktionary-pt` | CC BY-SA |\n",
+			wantErr: []string{
+				`:5: "Kiwi" is an unreviewed draft (llm-rascunho)`,
+				`:6: source "revista" of "Caju" is not in ATTRIBUTION.md`,
+			},
+		},
+		{
+			name: "no ATTRIBUTION.md",
+			wantErr: []string{
+				`:4: source "wiktionary-pt" of "Figo"`,
+				`:5: "Kiwi" is an unreviewed draft`,
+			},
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			dir := t.TempDir()
+			write(t, filepath.Join(dir, "themes.yaml"), "themes:\n  - id: frutas\n    name: Frutas\n")
+			write(t, filepath.Join(dir, "words", "frutas.csv"), csv)
+			if tt.attribution != "" {
+				write(t, filepath.Join(dir, "ATTRIBUTION.md"), tt.attribution)
+			}
+			_, err := Load(dir)
+			if err == nil {
+				t.Fatalf("want errors %q, got none", tt.wantErr)
+			}
+			for _, want := range tt.wantErr {
+				if !strings.Contains(err.Error(), want) {
+					t.Errorf("error %q does not mention %q", err, want)
+				}
+			}
+			for _, ok := range []string{`"Uva"`, `"Pera"`} {
+				if strings.Contains(err.Error(), ok) {
+					t.Errorf("error %q should accept %s", err, ok)
+				}
+			}
+		})
+	}
+}
+
+func TestLoadAttribution(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "ATTRIBUTION.md")
+	write(t, path, "# Atribuições\n\n| Fonte | Licença |\n|---|---|\n"+
+		"| `wiktionary-pt` | CC BY-SA 4.0 |\n|  `dicionario-aberto`  | CC BY-SA |\n"+
+		"| Fonte sem id | x |\n`solto` fora da tabela\n")
+	got, err := LoadAttribution(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(got) != 2 || !got["wiktionary-pt"] || !got["dicionario-aberto"] {
+		t.Errorf("got %v", got)
 	}
 }

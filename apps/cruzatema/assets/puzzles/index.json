@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "brasil-capitais",
+      "name": "Brasil – capitais e estados",
+      "description": "Capitais, estados e siglas do Brasil.",
+      "puzzles": [
+        {
+          "id": "brasil-capitais-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-001.json"
+        },
+        {
+          "id": "brasil-capitais-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-002.json"
+        },
+        {
+          "id": "brasil-capitais-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-003.json"
+        },
+        {
+          "id": "brasil-capitais-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-004.json"
+        },
+        {
+          "id": "brasil-capitais-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-005.json"
+        },
+        {
+          "id": "brasil-capitais-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-006.json"
+        },
+        {
+          "id": "brasil-capitais-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-007.json"
+        },
+        {
+          "id": "brasil-capitais-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-008.json"
+        },
+        {
+          "id": "brasil-capitais-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-009.json"
+        },
+        {
+          "id": "brasil-capitais-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "brasil-capitais/brasil-capitais-010.json"
+        },
+        {
+          "id": "brasil-capitais-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-011.json"
+        },
+        {
+          "id": "brasil-capitais-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-012.json"
+        },
+        {
+          "id": "brasil-capitais-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-013.json"
+        },
+        {
+          "id": "brasil-capitais-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-014.json"
+        },
+        {
+          "id": "brasil-capitais-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-015.json"
+        },
+        {
+          "id": "brasil-capitais-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-016.json"
+        },
+        {
+          "id": "brasil-capitais-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-017.json"
+        },
+        {
+          "id": "brasil-capitais-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-018.json"
+        },
+        {
+          "id": "brasil-capitais-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-019.json"
+        },
+        {
+          "id": "brasil-capitais-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "brasil-capitais/brasil-capitais-020.json"
+        },
+        {
+          "id": "brasil-capitais-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-021.json"
+        },
+        {
+          "id": "brasil-capitais-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-022.json"
+        },
+        {
+          "id": "brasil-capitais-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-023.json"
+        },
+        {
+          "id": "brasil-capitais-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-024.json"
+        },
+        {
+          "id": "brasil-capitais-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-025.json"
+        },
+        {
+          "id": "brasil-capitais-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-026.json"
+        },
+        {
+          "id": "brasil-capitais-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-027.json"
+        },
+        {
+          "id": "brasil-capitais-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-028.json"
+        },
+        {
+          "id": "brasil-capitais-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-029.json"
+        },
+        {
+          "id": "brasil-capitais-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "brasil-capitais/brasil-capitais-030.json"
+        }
+      ]
+    },
+    {
+      "id": "culinaria-brasileira",
+      "name": "Culinária brasileira",
+      "description": "Pratos, ingredientes e utensílios da cozinha brasileira.",
+      "puzzles": [
+        {
+          "id": "culinaria-brasileira-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-001.json"
+        },
+        {
+          "id": "culinaria-brasileira-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-002.json"
+        },
+        {
+          "id": "culinaria-brasileira-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-003.json"
+        },
+        {
+          "id": "culinaria-brasileira-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-004.json"
+        },
+        {
+          "id": "culinaria-brasileira-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-005.json"
+        },
+        {
+          "id": "culinaria-brasileira-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-006.json"
+        },
+        {
+          "id": "culinaria-brasileira-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-007.json"
+        },
+        {
+          "id": "culinaria-brasileira-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-008.json"
+        },
+        {
+          "id": "culinaria-brasileira-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-009.json"
+        },
+        {
+          "id": "culinaria-brasileira-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "culinaria-brasileira/culinaria-brasileira-010.json"
+        },
+        {
+          "id": "culinaria-brasileira-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-011.json"
+        },
+        {
+          "id": "culinaria-brasileira-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-012.json"
+        },
+        {
+          "id": "culinaria-brasileira-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-013.json"
+        },
+        {
+          "id": "culinaria-brasileira-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-014.json"
+        },
+        {
+          "id": "culinaria-brasileira-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-015.json"
+        },
+        {
+          "id": "culinaria-brasileira-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-016.json"
+        },
+        {
+          "id": "culinaria-brasileira-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-017.json"
+        },
+        {
+          "id": "culinaria-brasileira-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-018.json"
+        },
+        {
+          "id": "culinaria-brasileira-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-019.json"
+        },
+        {
+          "id": "culinaria-brasileira-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "culinaria-brasileira/culinaria-brasileira-020.json"
+        },
+        {
+          "id": "culinaria-brasileira-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-021.json"
+        },
+        {
+          "id": "culinaria-brasileira-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-022.json"
+        },
+        {
+          "id": "culinaria-brasileira-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-023.json"
+        },
+        {
+          "id": "culinaria-brasileira-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-024.json"
+        },
+        {
+          "id": "culinaria-brasileira-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-025.json"
+        },
+        {
+          "id": "culinaria-brasileira-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-026.json"
+        },
+        {
+          "id": "culinaria-brasileira-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-027.json"
+        },
+        {
+          "id": "culinaria-brasileira-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-028.json"
+        },
+        {
+          "id": "culinaria-brasileira-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-029.json"
+        },
+        {
+          "id": "culinaria-brasileira-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "culinaria-brasileira/culinaria-brasileira-030.json"
+        }
+      ]
+    },
+    {
+      "id": "fauna-flora",
+      "name": "Fauna e flora",
+      "description": "Animais e plantas do Brasil.",
+      "puzzles": [
+        {
+          "id": "fauna-flora-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-001.json"
+        },
+        {
+          "id": "fauna-flora-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-002.json"
+        },
+        {
+          "id": "fauna-flora-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-003.json"
+        },
+        {
+          "id": "fauna-flora-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-004.json"
+        },
+        {
+          "id": "fauna-flora-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-005.json"
+        },
+        {
+          "id": "fauna-flora-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-006.json"
+        },
+        {
+          "id": "fauna-flora-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-007.json"
+        },
+        {
+          "id": "fauna-flora-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-008.json"
+        },
+        {
+          "id": "fauna-flora-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-009.json"
+        },
+        {
+          "id": "fauna-flora-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "fauna-flora/fauna-flora-010.json"
+        },
+        {
+          "id": "fauna-flora-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-011.json"
+        },
+        {
+          "id": "fauna-flora-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-012.json"
+        },
+        {
+          "id": "fauna-flora-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-013.json"
+        },
+        {
+          "id": "fauna-flora-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-014.json"
+        },
+        {
+          "id": "fauna-flora-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-015.json"
+        },
+        {
+          "id": "fauna-flora-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-016.json"
+        },
+        {
+          "id": "fauna-flora-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-017.json"
+        },
+        {
+          "id": "fauna-flora-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-018.json"
+        },
+        {
+          "id": "fauna-flora-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-019.json"
+        },
+        {
+          "id": "fauna-flora-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "fauna-flora/fauna-flora-020.json"
+        },
+        {
+          "id": "fauna-flora-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-021.json"
+        },
+        {
+          "id": "fauna-flora-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-022.json"
+        },
+        {
+          "id": "fauna-flora-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-023.json"
+        },
+        {
+          "id": "fauna-flora-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-024.json"
+        },
+        {
+          "id": "fauna-flora-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-025.json"
+        },
+        {
+          "id": "fauna-flora-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-026.json"
+        },
+        {
+          "id": "fauna-flora-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-027.json"
+        },
+        {
+          "id": "fauna-flora-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-028.json"
+        },
+        {
+          "id": "fauna-flora-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-029.json"
+        },
+        {
+          "id": "fauna-flora-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "fauna-flora/fauna-flora-030.json"
+        }
+      ]
+    },
+    {
+      "id": "ciencia",
+      "name": "Ciência",
+      "description": "Química, física, biologia e os cientistas que fizeram história.",
+      "puzzles": [
+        {
+          "id": "ciencia-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-001.json"
+        },
+        {
+          "id": "ciencia-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-002.json"
+        },
+        {
+          "id": "ciencia-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-003.json"
+        },
+        {
+          "id": "ciencia-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-004.json"
+        },
+        {
+          "id": "ciencia-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-005.json"
+        },
+        {
+          "id": "ciencia-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-006.json"
+        },
+        {
+          "id": "ciencia-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-007.json"
+        },
+        {
+          "id": "ciencia-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-008.json"
+        },
+        {
+          "id": "ciencia-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-009.json"
+        },
+        {
+          "id": "ciencia-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "ciencia/ciencia-010.json"
+        },
+        {
+          "id": "ciencia-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-011.json"
+        },
+        {
+          "id": "ciencia-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-012.json"
+        },
+        {
+          "id": "ciencia-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-013.json"
+        },
+        {
+          "id": "ciencia-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-014.json"
+        },
+        {
+          "id": "ciencia-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-015.json"
+        },
+        {
+          "id": "ciencia-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-016.json"
+        },
+        {
+          "id": "ciencia-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-017.json"
+        },
+        {
+          "id": "ciencia-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-018.json"
+        },
+        {
+          "id": "ciencia-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-019.json"
+        },
+        {
+          "id": "ciencia-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "ciencia/ciencia-020.json"
+        },
+        {
+          "id": "ciencia-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-021.json"
+        },
+        {
+          "id": "ciencia-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-022.json"
+        },
+        {
+          "id": "ciencia-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-023.json"
+        },
+        {
+          "id": "ciencia-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-024.json"
+        },
+        {
+          "id": "ciencia-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-025.json"
+        },
+        {
+          "id": "ciencia-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-026.json"
+        },
+        {
+          "id": "ciencia-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-027.json"
+        },
+        {
+          "id": "ciencia-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-028.json"
+        },
+        {
+          "id": "ciencia-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-029.json"
+        },
+        {
+          "id": "ciencia-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "ciencia/ciencia-030.json"
+        }
+      ]
+    },
+    {
+      "id": "espaco-sideral",
+      "name": "Espaço sideral",
+      "description": "Planetas, estrelas, constelações e a exploração do espaço.",
+      "puzzles": [
+        {
+          "id": "espaco-sideral-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-001.json"
+        },
+        {
+          "id": "espaco-sideral-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-002.json"
+        },
+        {
+          "id": "espaco-sideral-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-003.json"
+        },
+        {
+          "id": "espaco-sideral-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-004.json"
+        },
+        {
+          "id": "espaco-sideral-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-005.json"
+        },
+        {
+          "id": "espaco-sideral-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-006.json"
+        },
+        {
+          "id": "espaco-sideral-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-007.json"
+        },
+        {
+          "id": "espaco-sideral-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-008.json"
+        },
+        {
+          "id": "espaco-sideral-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-009.json"
+        },
+        {
+          "id": "espaco-sideral-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "espaco-sideral/espaco-sideral-010.json"
+        },
+        {
+          "id": "espaco-sideral-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-011.json"
+        },
+        {
+          "id": "espaco-sideral-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-012.json"
+        },
+        {
+          "id": "espaco-sideral-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-013.json"
+        },
+        {
+          "id": "espaco-sideral-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-014.json"
+        },
+        {
+          "id": "espaco-sideral-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-015.json"
+        },
+        {
+          "id": "espaco-sideral-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-016.json"
+        },
+        {
+          "id": "espaco-sideral-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-017.json"
+        },
+        {
+          "id": "espaco-sideral-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-018.json"
+        },
+        {
+          "id": "espaco-sideral-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-019.json"
+        },
+        {
+          "id": "espaco-sideral-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "espaco-sideral/espaco-sideral-020.json"
+        },
+        {
+          "id": "espaco-sideral-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-021.json"
+        },
+        {
+          "id": "espaco-sideral-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-022.json"
+        },
+        {
+          "id": "espaco-sideral-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-023.json"
+        },
+        {
+          "id": "espaco-sideral-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-024.json"
+        },
+        {
+          "id": "espaco-sideral-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-025.json"
+        },
+        {
+          "id": "espaco-sideral-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-026.json"
+        },
+        {
+          "id": "espaco-sideral-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-027.json"
+        },
+        {
+          "id": "espaco-sideral-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-028.json"
+        },
+        {
+          "id": "espaco-sideral-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-029.json"
+        },
+        {
+          "id": "espaco-sideral-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "espaco-sideral/espaco-sideral-030.json"
+        }
+      ]
+    },
+    {
+      "id": "futebol",
+      "name": "Futebol",
+      "description": "Posições, regras, dribles e o vocabulário da bola.",
+      "puzzles": [
+        {
+          "id": "futebol-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "futebol/futebol-001.json"
+        },
+        {
+          "id": "futebol-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "futebol/futebol-002.json"
+        },
+        {
+          "id": "futebol-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "futebol/futebol-003.json"
+        },
+        {
+          "id": "futebol-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "futebol/futebol-004.json"
+        },
+        {
+          "id": "futebol-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "futebol/futebol-005.json"
+        },
+        {
+          "id": "futebol-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "futebol/futebol-006.json"
+        },
+        {
+          "id": "futebol-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "futebol/futebol-007.json"
+        },
+        {
+          "id": "futebol-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "futebol/futebol-008.json"
+        },
+        {
+          "id": "futebol-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "futebol/futebol-009.json"
+        },
+        {
+          "id": "futebol-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "futebol/futebol-010.json"
+        },
+        {
+          "id": "futebol-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "futebol/futebol-011.json"
+        },
+        {
+          "id": "futebol-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "futebol/futebol-012.json"
+        },
+        {
+          "id": "futebol-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "futebol/futebol-013.json"
+        },
+        {
+          "id": "futebol-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "futebol/futebol-014.json"
+        },
+        {
+          "id": "futebol-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "futebol/futebol-015.json"
+        },
+        {
+          "id": "futebol-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "futebol/futebol-016.json"
+        },
+        {
+          "id": "futebol-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "futebol/futebol-017.json"
+        },
+        {
+          "id": "futebol-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "futebol/futebol-018.json"
+        },
+        {
+          "id": "futebol-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "futebol/futebol-019.json"
+        },
+        {
+          "id": "futebol-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "futebol/futebol-020.json"
+        },
+        {
+          "id": "futebol-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "futebol/futebol-021.json"
+        },
+        {
+          "id": "futebol-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "futebol/futebol-022.json"
+        },
+        {
+          "id": "futebol-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "futebol/futebol-023.json"
+        },
+        {
+          "id": "futebol-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "futebol/futebol-024.json"
+        },
+        {
+          "id": "futebol-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "futebol/futebol-025.json"
+        },
+        {
+          "id": "futebol-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "futebol/futebol-026.json"
+        },
+        {
+          "id": "futebol-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "futebol/futebol-027.json"
+        },
+        {
+          "id": "futebol-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "futebol/futebol-028.json"
+        },
+        {
+          "id": "futebol-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "futebol/futebol-029.json"
+        },
+        {
+          "id": "futebol-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "futebol/futebol-030.json"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "name": "Cinema",
+      "description": "Gêneros, bastidores e o vocabulário da sétima arte.",
+      "puzzles": [
+        {
+          "id": "cinema-001",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "cinema/cinema-001.json"
+        },
+        {
+          "id": "cinema-002",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "cinema/cinema-002.json"
+        },
+        {
+          "id": "cinema-003",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "cinema/cinema-003.json"
+        },
+        {
+          "id": "cinema-004",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "cinema/cinema-004.json"
+        },
+        {
+          "id": "cinema-005",
+          "format": "americanas",
+          "difficulty": 1,
+          "path": "cinema/cinema-005.json"
+        },
+        {
+          "id": "cinema-006",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "cinema/cinema-006.json"
+        },
+        {
+          "id": "cinema-007",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "cinema/cinema-007.json"
+        },
+        {
+          "id": "cinema-008",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "cinema/cinema-008.json"
+        },
+        {
+          "id": "cinema-009",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "cinema/cinema-009.json"
+        },
+        {
+          "id": "cinema-010",
+          "format": "diretas",
+          "difficulty": 1,
+          "path": "cinema/cinema-010.json"
+        },
+        {
+          "id": "cinema-011",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "cinema/cinema-011.json"
+        },
+        {
+          "id": "cinema-012",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "cinema/cinema-012.json"
+        },
+        {
+          "id": "cinema-013",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "cinema/cinema-013.json"
+        },
+        {
+          "id": "cinema-014",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "cinema/cinema-014.json"
+        },
+        {
+          "id": "cinema-015",
+          "format": "americanas",
+          "difficulty": 2,
+          "path": "cinema/cinema-015.json"
+        },
+        {
+          "id": "cinema-016",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "cinema/cinema-016.json"
+        },
+        {
+          "id": "cinema-017",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "cinema/cinema-017.json"
+        },
+        {
+          "id": "cinema-018",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "cinema/cinema-018.json"
+        },
+        {
+          "id": "cinema-019",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "cinema/cinema-019.json"
+        },
+        {
+          "id": "cinema-020",
+          "format": "diretas",
+          "difficulty": 2,
+          "path": "cinema/cinema-020.json"
+        },
+        {
+          "id": "cinema-021",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "cinema/cinema-021.json"
+        },
+        {
+          "id": "cinema-022",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "cinema/cinema-022.json"
+        },
+        {
+          "id": "cinema-023",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "cinema/cinema-023.json"
+        },
+        {
+          "id": "cinema-024",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "cinema/cinema-024.json"
+        },
+        {
+          "id": "cinema-025",
+          "format": "americanas",
+          "difficulty": 3,
+          "path": "cinema/cinema-025.json"
+        },
+        {
+          "id": "cinema-026",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "cinema/cinema-026.json"
+        },
+        {
+          "id": "cinema-027",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "cinema/cinema-027.json"
+        },
+        {
+          "id": "cinema-028",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "cinema/cinema-028.json"
+        },
+        {
+          "id": "cinema-029",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "cinema/cinema-029.json"
+        },
+        {
+          "id": "cinema-030",
+          "format": "diretas",
+          "difficulty": 3,
+          "path": "cinema/cinema-030.json"
+        }
+      ]
+    }
+  ],
+  "dailyPool": [
+    "ciencia-022",
+    "cinema-028",
+    "espaco-sideral-019",
+    "ciencia-017",
+    "futebol-012",
+    "futebol-020",
+    "ciencia-003",
+    "cinema-030",
+    "ciencia-024",
+    "cinema-008",
+    "fauna-flora-013",
+    "brasil-capitais-003",
+    "culinaria-brasileira-001",
+    "brasil-capitais-013",
+    "futebol-014",
+    "brasil-capitais-002",
+    "espaco-sideral-006",
+    "ciencia-025",
+    "espaco-sideral-030",
+    "cinema-022",
+    "culinaria-brasileira-005",
+    "fauna-flora-010",
+    "futebol-028",
+    "cinema-019",
+    "cinema-013",
+    "brasil-capitais-014",
+    "fauna-flora-005",
+    "culinaria-brasileira-027",
+    "futebol-021",
+    "culinaria-brasileira-017",
+    "fauna-flora-023",
+    "futebol-004",
+    "cinema-003",
+    "ciencia-027",
+    "brasil-capitais-005",
+    "brasil-capitais-008",
+    "espaco-sideral-020",
+    "cinema-009",
+    "fauna-flora-017",
+    "fauna-flora-021",
+    "brasil-capitais-016",
+    "fauna-flora-006",
+    "cinema-014",
+    "fauna-flora-030",
+    "futebol-019",
+    "ciencia-013",
+    "ciencia-014",
+    "culinaria-brasileira-014",
+    "fauna-flora-015",
+    "espaco-sideral-009",
+    "brasil-capitais-022",
+    "fauna-flora-008",
+    "espaco-sideral-022",
+    "espaco-sideral-011",
+    "ciencia-020",
+    "brasil-capitais-004",
+    "futebol-007",
+    "futebol-030",
+    "espaco-sideral-028",
+    "fauna-flora-003"
+  ]
+}

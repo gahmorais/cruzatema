@@ -1,0 +1,15 @@
+# Native splash: the icon's crossword grid (tool/app_icon/make_icons.py) on
+# the icon card color, light and dark. After changing this file or the image:
+#   dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#FAFDFB"
+  image: assets/branding/adaptive_foreground_1024.png
+
+  # Android 12+ uses the system splash API: same color and image.
+  android_12:
+    color: "#FAFDFB"
+    image: assets/branding/adaptive_foreground_1024.png
+
+  android: true
+  ios: true
+  web: false

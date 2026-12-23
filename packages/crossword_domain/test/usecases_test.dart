@@ -42,11 +42,38 @@ void main() {
       ]);
     });
 
-    test('does not complete with a wrong last letter', () {
+    test('does not complete with a wrong last letter, and marks it', () {
       final almost = filledExcept(puzzle, {const Position(2, 2)});
       final update = FillCell(clock)(puzzle, almost, const Position(2, 2), 'X');
       expect(update.progress.isCompleted, isFalse);
+      expect(update.progress.wrong, {const Position(2, 2)});
       expect(update.events, isEmpty);
+    });
+
+    test('filling the last square marks every wrong letter of the grid', () {
+      final almost = filledExcept(puzzle, {const Position(2, 2)}).copyWith(
+        filled: {
+          ...filledExcept(puzzle, {const Position(2, 2)}).filled,
+          const Position(0, 0): 'X',
+          const Position(2, 0): 'Y',
+        },
+      );
+      final update = FillCell(clock)(puzzle, almost, const Position(2, 2), 'A');
+      expect(update.progress.isCompleted, isFalse);
+      expect(update.progress.wrong, {
+        const Position(0, 0),
+        const Position(2, 0),
+      });
+      expect(update.events, isEmpty);
+    });
+
+    test('does not mark wrong letters while squares are empty', () {
+      final start = filledExcept(puzzle, {
+        const Position(2, 1),
+        const Position(2, 2),
+      });
+      final update = FillCell(clock)(puzzle, start, const Position(2, 2), 'X');
+      expect(update.progress.wrong, isEmpty);
     });
 
     test('ignores revealed squares and completed puzzles', () {
@@ -151,6 +178,35 @@ void main() {
     });
   });
 
+  group('CheckPuzzle', () {
+    const check = CheckPuzzle();
+
+    test('marks every wrong letter and leaves empty squares alone', () {
+      final start = empty.copyWith(
+        filled: {
+          const Position(0, 0): 'X',
+          const Position(0, 1): 'A',
+          const Position(2, 2): 'Y',
+        },
+        wrong: {const Position(0, 1)},
+      );
+      expect(check(puzzle, start).progress.wrong, {
+        const Position(0, 0),
+        const Position(2, 2),
+      });
+      expect(check(puzzle, start).events, isEmpty);
+    });
+
+    test('ignores completed puzzles and rejects other puzzles', () {
+      final done = filledExcept(puzzle, {}).copyWith(completedAt: now);
+      expect(check(puzzle, done).progress, done);
+      expect(
+        () => check(puzzle, PuzzleProgress(puzzleId: 'other')),
+        throwsArgumentError,
+      );
+    });
+  });
+
   group('RevealLetter', () {
     test('writes, locks and counts one hint', () {
       final start = empty.copyWith(
@@ -170,6 +226,16 @@ void main() {
       expect(update.progress.isCompleted, isTrue);
       expect(update.events.single, isA<PuzzleCompleted>());
       expect((update.events.single as PuzzleCompleted).hintsUsed, 1);
+    });
+
+    test('filling the last square marks the wrong letters elsewhere', () {
+      final almost = filledExcept(puzzle, {const Position(2, 1)});
+      final start = almost.copyWith(
+        filled: {...almost.filled, const Position(0, 0): 'X'},
+      );
+      final update = RevealLetter(clock)(puzzle, start, const Position(2, 1));
+      expect(update.progress.isCompleted, isFalse);
+      expect(update.progress.wrong, {const Position(0, 0)});
     });
 
     test('ignores revealed squares and completed puzzles', () {
@@ -259,6 +325,11 @@ void main() {
       expect(s.solvedEntryIds, {'a1', 'a3', 'd1', 'd2'});
       expect(isSolved(puzzle, filledExcept(puzzle, {})), isTrue);
       expect(isSolved(puzzle, empty), isFalse);
+      expect(isFilled(puzzle, filledExcept(puzzle, {})), isTrue);
+      expect(
+        isFilled(puzzle, filledExcept(puzzle, {const Position(0, 0)})),
+        isFalse,
+      );
     });
 
     test('summary equality', () {

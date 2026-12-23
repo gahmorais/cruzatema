@@ -1,6 +1,3 @@
-import 'package:cruzatema/app/app.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:cruzatema/bootstrap/bootstrap.dart';
 
-void main() {
-  runApp(const CruzaTemaApp());
-}
+Future<void> main() => bootstrap();
